@@ -15,7 +15,6 @@
       --accent-gold: #d4af37;
       --text-white: #ffffff;
       --text-gold: #f3e5ab;
-      --border-grad: linear-gradient(90deg, #d4af37, #ffd700, #d4af37);
     }
 
     body {
@@ -302,17 +301,18 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
     }
     .song-badge {
       background: var(--accent-red);
       color: var(--accent-gold);
       border: 1px solid var(--accent-gold);
-      padding: 4px 12px;
+      padding: 6px 16px;
       border-radius: 20px;
-      font-size: 12px;
+      font-size: 14px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
+      margin: 0 auto;
     }
 
     .tabs-container {
@@ -344,25 +344,68 @@
     }
 
     .lyrics-box {
-      background: #fcf8ee;
+      background: #fdfaf3;
       color: #2a1f10;
-      border: 2px solid var(--accent-gold);
+      border: 8px solid;
+      border-image: repeating-linear-gradient(
+        -45deg,
+        #b81d24,
+        #b81d24 15px,
+        #ffffff 15px,
+        #ffffff 30px,
+        #008037 30px,
+        #008037 45px,
+        #ffffff 45px,
+        #ffffff 60px
+      ) 10;
       border-radius: 20px;
-      padding: 24px;
-      text-align: left;
+      padding: 30px 24px;
+      text-align: center;
       white-space: pre-wrap;
-      line-height: 1.9;
-      font-size: 16px;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.5), inset 0 0 15px rgba(230, 200, 150, 0.3);
-      min-height: 300px;
+      line-height: 2.0;
+      font-size: 17px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6), inset 0 0 15px rgba(230, 200, 150, 0.4);
+      min-height: 350px;
+      font-weight: 500;
+    }
+
+    .bracket-highlight {
+      color: #cc0000;
+      font-weight: bold;
     }
 
     .song-title-display {
       font-family: 'Cinzel', serif;
-      font-size: 22px;
+      font-size: 24px;
       color: #ffd700;
-      margin: 0 0 15px 0;
-      text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+      margin: 10px 0 20px 0;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.9);
+      font-weight: 700;
+    }
+
+    .navigation-buttons {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      margin-top: 25px;
+    }
+    .nav-btn.secondary {
+      flex: 1;
+      padding: 14px 20px;
+      border-radius: 30px;
+      border: 1.5px solid var(--accent-gold);
+      background: var(--accent-red);
+      color: var(--text-gold);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      transition: all 0.2s;
+    }
+    .nav-btn.secondary:hover {
+      background: #600000;
+      transform: translateY(-2px);
     }
 
     .footer {
@@ -463,7 +506,7 @@
       </div>
 
       <div class="lyrics-header">
-        <span class="song-badge" id="songBadge">Song</span>
+        <span class="song-badge" id="songBadge">SONG 1</span>
       </div>
 
       <h2 id="songTitle" class="song-title-display"></h2>
@@ -473,8 +516,13 @@
         <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
       </div>
 
-      <div id="tab-ml" class="lyrics-box active" style="font-family: 'Noto Serif Malayalam', serif;"></div>
+      <div id="tab-ml" class="lyrics-box" style="font-family: 'Noto Serif Malayalam', serif;"></div>
       <div id="tab-en" class="lyrics-box" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
+
+      <div class="navigation-buttons">
+        <button class="nav-btn secondary" onclick="prevSong()">← മുമ്പത്തെ പാട്ട്</button>
+        <button class="nav-btn secondary" onclick="nextSong()">അടുത്ത പാട്ട് →</button>
+      </div>
 
       <div class="footer">
         ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
@@ -521,9 +569,12 @@
       }
     }
 
+    const songsKeys = ['song1', 'song2', 'song3'];
+    let currentSongIndex = 0;
+
     const songsData = {
       song1: {
-        number: "SONG 1",
+        number: "SONG 1 / 3",
         title: "ദൈവം പിറക്കുന്നു",
         ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ
 മഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ
@@ -570,12 +621,12 @@ Prethavamodinneshu naathan ×2
 (Daivam pirakkunnu)`
       },
       song2: {
-        number: "SONG 2",
+        number: "SONG 2 / 3",
         title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
         ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി
 കാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്
 
-കണ്ണും കണ്ണും കാത്തിരുന്ന്
+(കണ്ണും കണ്ണും കാത്തിരുന്ന്)
 
 ആകാശവീഥിയിൽ മാലാഖമാരവർ സ്നേഹത്തിൻ
 നിറകുടമായി
@@ -623,7 +674,7 @@ Melle raavil paadi sthuthikkaam
 (Kannum kannum)`
       },
       song3: {
-        number: "SONG 3",
+        number: "SONG 3 / 3",
         title: "ഗോശാലയതിൽ",
         ml: `ഗോശാലയതിൽ
 (ലലല)
@@ -664,16 +715,42 @@ Avane vaazhthiduvin ×2
       }
     };
 
+    function highlightBrackets(text) {
+      return text.replace(/\(([^)]+)\)/g, '<span class="bracket-highlight">($1)</span>');
+    }
+
     function loadSong(songKey) {
+      currentSongIndex = songsKeys.indexOf(songKey);
+      renderSong();
+    }
+
+    function renderSong() {
+      const songKey = songsKeys[currentSongIndex];
       const song = songsData[songKey];
+      
       document.getElementById('navSongNo').innerText = song.number;
       document.getElementById('songBadge').innerText = song.number;
       document.getElementById('songTitle').innerText = song.title;
-      document.getElementById('tab-ml').innerText = song.ml;
-      document.getElementById('tab-en').innerText = song.en;
+      
+      document.getElementById('tab-ml').innerHTML = highlightBrackets(song.ml);
+      document.getElementById('tab-en').innerHTML = highlightBrackets(song.en);
       
       switchTab('ml');
       showPage('lyricsPage');
+    }
+
+    function prevSong() {
+      if (currentSongIndex > 0) {
+        currentSongIndex--;
+        renderSong();
+      }
+    }
+
+    function nextSong() {
+      if (currentSongIndex < songsKeys.length - 1) {
+        currentSongIndex++;
+        renderSong();
+      }
     }
 
     function switchTab(lang) {
