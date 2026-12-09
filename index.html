@@ -3,167 +3,246 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Christmas Carol House Visit 2026 - Song Book</title>
+  <title>Christmas Carol House Visit 2026</title>
   <style>
-    body { 
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-      background: #0b132b; 
-      color: #fff; 
-      margin: 0; 
-      padding: 20px; 
-      text-align: center; 
+    body {
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #050b14 0%, #0f1c3f 50%, #1e1330 100%);
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
     }
-    .container { 
-      max-width: 500px; 
-      margin: 0 auto; 
+    
+    /* Christmas Snow Animation */
+    .snow-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
     }
-    .page { 
-      display: none; 
+    .snowflake {
+      position: absolute;
+      background: #ffffff;
+      border-radius: 50%;
+      opacity: 0.85;
+      animation: fall linear infinite;
     }
-    .page.active { 
-      display: block; 
+    @keyframes fall {
+      0% { transform: translateY(-10vh); }
+      100% { transform: translateY(115vh); }
     }
-    .poster { 
-      width: 100%; 
-      border-radius: 12px; 
-      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
-      margin-bottom: 25px; 
+
+    .content-wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 500px;
+      margin: 0 auto;
+      padding: 20px;
+      text-align: center;
     }
-    .btn { 
-      background: linear-gradient(135deg, #ffd700, #f39c12); 
-      color: #000; 
-      border: none; 
-      padding: 14px 40px; 
-      font-size: 18px; 
-      font-weight: bold; 
-      border-radius: 30px; 
-      cursor: pointer; 
-      text-decoration: none; 
-      display: inline-block; 
-      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+
+    .page { display: none; }
+    .page.active { display: block; }
+
+    .poster {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6), 0 0 20px rgba(212, 175, 55, 0.3);
+      margin-bottom: 30px;
+      border: 3px solid #d4af37;
+    }
+
+    .btn {
+      background: linear-gradient(145deg, #ffd700, #b8860b);
+      color: #050505;
+      border: none;
+      padding: 16px 45px;
+      font-size: 20px;
+      font-weight: bold;
+      border-radius: 40px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s;
     }
     .btn:hover {
-      opacity: 0.9;
+      transform: scale(1.05);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
     }
-    ul { 
-      list-style: none; 
-      padding: 0; 
-    }
-    li { 
-      background: #1e293b; 
-      border: 1px solid #334155; 
-      margin: 12px 0; 
-      padding: 16px; 
-      border-radius: 10px; 
-      cursor: pointer; 
+
+    ul { list-style: none; padding: 0; margin-top: 20px; }
+    li {
+      background: rgba(20, 35, 68, 0.85);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      margin: 15px 0;
+      padding: 18px 20px;
+      border-radius: 14px;
+      cursor: pointer;
       font-size: 18px;
-      font-weight: 500;
-      transition: background 0.2s;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: all 0.3s;
+      backdrop-filter: blur(8px);
     }
-    li:hover { 
-      background: #334155; 
+    li:hover {
+      background: rgba(30, 55, 105, 0.95);
       border-color: #d4af37;
+      transform: translateY(-3px);
     }
-    .tabs { 
-      display: flex; 
-      gap: 10px; 
-      margin-bottom: 20px; 
+    .song-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
     }
-    .tab-btn { 
-      flex: 1; 
-      padding: 12px; 
-      background: #1e293b; 
-      border: 1px solid #4b5563; 
-      color: #fff; 
-      cursor: pointer; 
-      border-radius: 8px; 
+    .icon-badge {
+      font-size: 26px;
+      background: rgba(212, 175, 55, 0.15);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+    }
+    .heart-btn {
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: #475569;
+      transition: transform 0.3s, color 0.3s;
+    }
+    .heart-btn.liked {
+      color: #ff2a5f;
+      transform: scale(1.25);
+    }
+
+    .tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+    .tab-btn {
+      flex: 1; padding: 12px; background: rgba(20, 35, 68, 0.9);
+      border: 1px solid rgba(212, 175, 55, 0.4); color: #fff;
+      cursor: pointer; border-radius: 10px; font-weight: bold; font-size: 15px;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, #d4af37, #aa7c11);
+      color: #000;
+      border-color: #ffd700;
+    }
+    .tab-content {
+      display: none;
+      background: rgba(12, 22, 45, 0.92);
+      padding: 24px;
+      border-radius: 16px;
+      text-align: left;
+      white-space: pre-wrap;
+      line-height: 1.8;
       font-size: 16px;
-      font-weight: bold; 
+      border: 1px solid rgba(212, 175, 55, 0.25);
     }
-    .tab-btn.active { 
-      background: #d4af37; 
-      color: #000; 
-      border-color: #d4af37;
-    }
-    .tab-content { 
-      display: none; 
-      background: #1e293b; 
-      padding: 20px; 
-      border-radius: 10px; 
-      text-align: left; 
-      white-space: pre-wrap; 
-      line-height: 1.8; 
-      font-size: 16px;
-      border: 1px solid #334155;
-    }
-    .tab-content.active { 
-      display: block; 
-    }
-    .back-btn { 
-      background: transparent; 
-      border: 1px solid #d4af37; 
-      color: #d4af37; 
-      padding: 8px 18px;
-      font-size: 15px; 
-      cursor: pointer; 
-      margin-bottom: 15px; 
-      border-radius: 20px;
-      display: inline-block; 
-      box-shadow: none;
+    .tab-content.active { display: block; }
+
+    .back-btn {
+      background: transparent; border: 1px solid #d4af37; color: #d4af37;
+      padding: 10px 18px; border-radius: 20px; cursor: pointer; display: inline-block; margin-bottom: 20px; font-weight: 600;
+      transition: all 0.2s;
     }
     .back-btn:hover {
-      background: rgba(212, 175, 55, 0.1);
+      background: rgba(212, 175, 55, 0.15);
     }
   </style>
 </head>
 <body>
 
-<div class="container">
+  <div class="snow-container" id="snowContainer"></div>
 
-  <!-- 1. Home Page -->
-  <div id="home" class="page active">
-    <!-- നിങ്ങളുടെ പോസ്റ്റർ ഫയലിന്റെ പേര് ഇവിടെ നൽകുക -->
-    <img src="Kayamkulamcarol.png" alt="Christmas Carol Poster" class="poster">
-    <div>
-      <button class="btn" onclick="showPage('index')">Start / തുടങ്ങാം</button>
+  <div class="content-wrapper">
+    <!-- Home Page -->
+    <div id="home" class="page active">
+      <img src="Kayamkulamcarol.png" alt="Christmas Poster" class="poster">
+      <div>
+        <button class="btn" onclick="showPage('index')">തുടങ്ങാം / Start</button>
+      </div>
+    </div>
+
+    <!-- Index Page -->
+    <div id="index" class="page">
+      <button class="back-btn" onclick="showPage('home')">← Back</button>
+      <h2 style="color: #ffd700; margin-bottom: 25px; font-size: 24px;">Carol Songs</h2>
+      <ul>
+        <li onclick="loadSong('song1')">
+          <div class="song-title-group">
+            <span class="icon-badge">🔔</span>
+            <span>1. ദൈവം പിറക്കുന്നു</span>
+          </div>
+          <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
+        </li>
+        <li onclick="loadSong('song2')">
+          <div class="song-title-group">
+            <span class="icon-badge">🎅</span>
+            <span>2. കണ്ണും കണ്ണും കാത്തിരുന്നു</span>
+          </div>
+          <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
+        </li>
+        <li onclick="loadSong('song3')">
+          <div class="song-title-group">
+            <span class="icon-badge">⭐</span>
+            <span>3. ഗോശാലയതിൽ</span>
+          </div>
+          <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Lyrics Page -->
+    <div id="lyrics" class="page">
+      <button class="back-btn" onclick="showPage('index')">← Back to List</button>
+      <h2 id="songTitle" style="color: #ffd700; margin-bottom: 20px;"></h2>
+      
+      <div class="tabs">
+        <button id="btn-ml" class="tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
+        <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
+      </div>
+
+      <div id="tab-ml" class="tab-content active"></div>
+      <div id="tab-en" class="tab-content"></div>
     </div>
   </div>
 
-  <!-- 2. Index Page -->
-  <div id="index" class="page">
-    <button class="back-btn" onclick="showPage('home')">← ഹോം പേജിലേക്ക്</button>
-    <h2 style="color: #d4af37; margin-bottom: 20px;">കരോൾ ഗാനങ്ങൾ (Song List)</h2>
-    <ul>
-      <li onclick="loadSong('song1')">1. ദൈവം പിറക്കുന്നു (Daivam Pirakkunnu)</li>
-      <li onclick="loadSong('song2')">2. കണ്ണും കണ്ണും കാത്തിരുന്നു (Kannum Kannum Kaathirunnu)</li>
-      <li onclick="loadSong('song3')">3. ഗോശാലയതിൽ (Goshalayathil)</li>
-    </ul>
-  </div>
+  <script>
+    // Christmas Snow Effect
+    function createSnow() {
+      const container = document.getElementById('snowContainer');
+      for (let i = 0; i < 60; i++) {
+        const flake = document.createElement('div');
+        flake.className = 'snowflake';
+        flake.style.left = Math.random() * 100 + 'vw';
+        flake.style.width = flake.style.height = Math.random() * 7 + 3 + 'px';
+        flake.style.animationDuration = Math.random() * 6 + 6 + 's';
+        flake.style.animationDelay = Math.random() * 5 + 's';
+        container.appendChild(flake);
+      }
+    }
+    createSnow();
 
-  <!-- 3. Lyrics Page -->
-  <div id="lyrics" class="page">
-    <button class="back-btn" onclick="showPage('index')">← തിരികെ ലിസ്റ്റിലേക്ക്</button>
-    
-    <h2 id="songTitle" style="color: #d4af37; margin-bottom: 20px;">ഗാനം</h2>
+    function toggleHeart(event) {
+      event.stopPropagation();
+      event.currentTarget.classList.toggle('liked');
+    }
 
-    <!-- Tabs -->
-    <div class="tabs">
-      <button id="btn-ml" class="tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
-      <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
-    </div>
-
-    <!-- Tab Content -->
-    <div id="tab-ml" class="tab-content active"></div>
-    <div id="tab-en" class="tab-content"></div>
-  </div>
-
-</div>
-
-<script>
-  const songsData = {
-    song1: {
-      title: "ദൈവം പിറക്കുന്നു",
-      ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ
+    const songsData = {
+      song1: {
+        title: "ദൈവം പിറക്കുന്നു",
+        ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ
 മഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ
 ഹല്ലേലൂയാ... ഹല്ലേലൂയാ...
 മണ്ണിലും വിണ്ണിലും മന്ദഹാസം പെയ്യും
@@ -185,7 +264,7 @@
 പ്രതാപമോടിന്നേശുനാഥൻ ×2
 
 (ദൈവം പിറക്കുന്നു)`,
-      en: `Daivam pirakkunnu manushyanaayi bethlehemil
+        en: `Daivam pirakkunnu manushyanaayi bethlehemil
 Manju peyyunna malamadakkil
 Hallelujah hallelujah
 Mannilum vinnilum mandhahaasam peyyum
@@ -206,10 +285,10 @@ Thriyeka soonuvam udhaya sooryan
 Praabhava poornanay uyarunnitha
 Prethavamodinneshu naathan ×2
 (Daivam pirakkunnu)`
-    },
-    song2: {
-      title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
-      ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി
+      },
+      song2: {
+        title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
+        ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി
 കാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്
 
 കണ്ണും കണ്ണും കാത്തിരുന്ന്
@@ -235,7 +314,7 @@ Prethavamodinneshu naathan ×2
 മെല്ലെ രാവിൽ പാടി സ്തുതിക്കാം ×2
 
 (കണ്ണും കണ്ണും കാത്തിരുന്ന്)`,
-      en: `Kannum kannum kaathirunnu
+        en: `Kannum kannum kaathirunnu
 Manniloru paithalinaay
 Kaathodu kaathoram kettirunnoo
 Daivaputhran pirakkumennu ×2
@@ -255,13 +334,13 @@ Karunaardramalinja dinam
 Aalolam meetti laalicheeduvanaayi
 Kripayil niranjirunnoo ×2
 
-Ithra nalla snehathe thanna nalla naathane
+Ithra nalla snehathe thanna naathane
 Melle raavil paadi sthuthikkaam
 (Kannum kannum)`
-    },
-    song3: {
-      title: "ഗോശാലയതിൽ",
-      ml: `ഗോശാലയതിൽ
+      },
+      song3: {
+        title: "ഗോശാലയതിൽ",
+        ml: `ഗോശാലയതിൽ
 (ലലല)
 
 ചിരിതൂകും പൈതലിതാ ×2
@@ -279,7 +358,7 @@ Melle raavil paadi sthuthikkaam
 അവൻ ലോകപാലകൻ അവൻ ലോകരക്ഷകൻ
 അവനെ വാഴ്ത്തിടുവിൻ ×2
 (ഗോശാലയതിൽ)`,
-      en: `Goshaalayathil
+        en: `Goshaalayathil
 (Lalalaa)
 
 Chirithookum paithalithaa lalalaa ×2
@@ -294,44 +373,34 @@ Innee paarin rakshakkaay avan vannu pirannu ×2
 Manujarkku bhoovil santhosham nalkaan
 Rakshakanavatharichu ×2
 
-Avan loka paalakan avan loka rakshakan
+Avan loka paalakan avan loka rakശകൻ
 Avane vaazhthiduvin ×2
 (Goshaalayathil)`
+      }
+    };
+
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      window.scrollTo(0, 0);
     }
-  };
 
-  function showPage(pageId) {
-    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-    document.getElementById(pageId).classList.add('active');
-    window.scrollTo(0, 0);
-  }
-
-  function loadSong(songKey) {
-    const song = songsData[songKey];
-    document.getElementById('songTitle').innerText = song.title;
-    document.getElementById('tab-ml').innerText = song.ml;
-    document.getElementById('tab-en').innerText = song.en;
-    
-    // എപ്പോഴും പാട്ട് തുറക്കുമ്പോൾ മലയാളം ടാബ് ആദ്യം കാണിക്കാൻ
-    switchTab('ml');
-    showPage('lyrics');
-  }
-
-  function switchTab(lang) {
-    document.getElementById('btn-ml').classList.remove('active');
-    document.getElementById('btn-en').classList.remove('active');
-    document.getElementById('tab-ml').classList.remove('active');
-    document.getElementById('tab-en').classList.remove('active');
-
-    if (lang === 'ml') {
-      document.getElementById('btn-ml').classList.add('active');
-      document.getElementById('tab-ml').classList.add('active');
-    } else {
-      document.getElementById('btn-en').classList.add('active');
-      document.getElementById('tab-en').classList.add('active');
+    function loadSong(songKey) {
+      const song = songsData[songKey];
+      document.getElementById('songTitle').innerText = song.title;
+      document.getElementById('tab-ml').innerText = song.ml;
+      document.getElementById('tab-en').innerText = song.en;
+      
+      switchTab('ml');
+      showPage('lyrics');
     }
-  }
-</script>
 
+    function switchTab(lang) {
+      document.getElementById('btn-ml').classList.toggle('active', lang === 'ml');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('tab-ml').classList.toggle('active', lang === 'ml');
+      document.getElementById('tab-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
 </body>
 </html>
