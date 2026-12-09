@@ -1,53 +1,337 @@
 <!DOCTYPE html>
 <html lang="ml">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ക്രിസ്മസ് കരോൾ 2026</title>
-    <style>
-        body {
-            background-color: #0d1b2a;
-            color: #ffffff;
-            font-family: sans-serif;
-            text-align: center;
-            padding: 20px;
-            margin: 0;
-        }
-        .container {
-            max-width: 500px;
-            margin: 0 auto;
-        }
-        .main-poster {
-            width: 100%;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            margin-bottom: 25px;
-        }
-        .btn-start {
-            background: linear-gradient(135deg, #ffd700, #ff8c00);
-            color: #000;
-            border: none;
-            padding: 15px 40px;
-            font-size: 20px;
-            font-weight: bold;
-            border-radius: 30px;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Carol House Visit 2026 - Song Book</title>
+  <style>
+    body { 
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+      background: #0b132b; 
+      color: #fff; 
+      margin: 0; 
+      padding: 20px; 
+      text-align: center; 
+    }
+    .container { 
+      max-width: 500px; 
+      margin: 0 auto; 
+    }
+    .page { 
+      display: none; 
+    }
+    .page.active { 
+      display: block; 
+    }
+    .poster { 
+      width: 100%; 
+      border-radius: 12px; 
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+      margin-bottom: 25px; 
+    }
+    .btn { 
+      background: linear-gradient(135deg, #ffd700, #f39c12); 
+      color: #000; 
+      border: none; 
+      padding: 14px 40px; 
+      font-size: 18px; 
+      font-weight: bold; 
+      border-radius: 30px; 
+      cursor: pointer; 
+      text-decoration: none; 
+      display: inline-block; 
+      box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+    ul { 
+      list-style: none; 
+      padding: 0; 
+    }
+    li { 
+      background: #1e293b; 
+      border: 1px solid #334155; 
+      margin: 12px 0; 
+      padding: 16px; 
+      border-radius: 10px; 
+      cursor: pointer; 
+      font-size: 18px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    li:hover { 
+      background: #334155; 
+      border-color: #d4af37;
+    }
+    .tabs { 
+      display: flex; 
+      gap: 10px; 
+      margin-bottom: 20px; 
+    }
+    .tab-btn { 
+      flex: 1; 
+      padding: 12px; 
+      background: #1e293b; 
+      border: 1px solid #4b5563; 
+      color: #fff; 
+      cursor: pointer; 
+      border-radius: 8px; 
+      font-size: 16px;
+      font-weight: bold; 
+    }
+    .tab-btn.active { 
+      background: #d4af37; 
+      color: #000; 
+      border-color: #d4af37;
+    }
+    .tab-content { 
+      display: none; 
+      background: #1e293b; 
+      padding: 20px; 
+      border-radius: 10px; 
+      text-align: left; 
+      white-space: pre-wrap; 
+      line-height: 1.8; 
+      font-size: 16px;
+      border: 1px solid #334155;
+    }
+    .tab-content.active { 
+      display: block; 
+    }
+    .back-btn { 
+      background: transparent; 
+      border: 1px solid #d4af37; 
+      color: #d4af37; 
+      padding: 8px 18px;
+      font-size: 15px; 
+      cursor: pointer; 
+      margin-bottom: 15px; 
+      border-radius: 20px;
+      display: inline-block; 
+      box-shadow: none;
+    }
+    .back-btn:hover {
+      background: rgba(212, 175, 55, 0.1);
+    }
+  </style>
 </head>
 <body>
 
 <div class="container">
-    <!-- നിങ്ങളുടെ പോസ്റ്റർ ചിത്രം -->
-    <img src="Kayamkulamcarol.png" alt="ക്രിസ്മസ് കരോൾ പോസ്റ്റർ" class="main-poster">
-    
+
+  <!-- 1. Home Page -->
+  <div id="home" class="page active">
+    <!-- നിങ്ങളുടെ പോസ്റ്റർ ഫയലിന്റെ പേര് ഇവിടെ നൽകുക -->
+    <img src="Kayamkulamcarol.png" alt="Christmas Carol Poster" class="poster">
     <div>
-        <a href="#songs" class="btn-start">തുടങ്ങാം</a>
+      <button class="btn" onclick="showPage('index')">Start / തുടങ്ങാം</button>
     </div>
+  </div>
+
+  <!-- 2. Index Page -->
+  <div id="index" class="page">
+    <button class="back-btn" onclick="showPage('home')">← ഹോം പേജിലേക്ക്</button>
+    <h2 style="color: #d4af37; margin-bottom: 20px;">കരോൾ ഗാനങ്ങൾ (Song List)</h2>
+    <ul>
+      <li onclick="loadSong('song1')">1. ദൈവം പിറക്കുന്നു (Daivam Pirakkunnu)</li>
+      <li onclick="loadSong('song2')">2. കണ്ണും കണ്ണും കാത്തിരുന്നു (Kannum Kannum Kaathirunnu)</li>
+      <li onclick="loadSong('song3')">3. ഗോശാലയതിൽ (Goshalayathil)</li>
+    </ul>
+  </div>
+
+  <!-- 3. Lyrics Page -->
+  <div id="lyrics" class="page">
+    <button class="back-btn" onclick="showPage('index')">← തിരികെ ലിസ്റ്റിലേക്ക്</button>
+    
+    <h2 id="songTitle" style="color: #d4af37; margin-bottom: 20px;">ഗാനം</h2>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button id="btn-ml" class="tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
+      <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
+    </div>
+
+    <!-- Tab Content -->
+    <div id="tab-ml" class="tab-content active"></div>
+    <div id="tab-en" class="tab-content"></div>
+  </div>
+
 </div>
+
+<script>
+  const songsData = {
+    song1: {
+      title: "ദൈവം പിറക്കുന്നു",
+      ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ
+മഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ
+ഹല്ലേലൂയാ... ഹല്ലേലൂയാ...
+മണ്ണിലും വിണ്ണിലും മന്ദഹാസം പെയ്യും
+മധുരമനോഹര ഗാനം
+ഹല്ലേലൂയാ... ഹല്ലേലൂയാ...
+
+(ദൈവം പിറക്കുന്നു)
+
+പാതിരാവിൽ മഞ്ഞേറ്റീറനായ്
+പാരിൻ്റെ നാഥൻ പിറക്കുകയായ് ×2
+പാടിയാർക്കൂ വീണ മീട്ടൂ
+ദൈവത്തിൻ ദാസരേ ഒന്നു ചേരൂ ×2
+
+(ദൈവം പിറക്കുന്നു)
+
+പകലോനു മുൻപേ പിതാവിൻ്റെ ഹൃത്തിലെ
+ശ്രീയേക സൂനുവാമുദയസൂര്യൻ ×2
+പ്രാഭവപൂർണ്ണനായ് ഉയരുന്നിതാ
+പ്രതാപമോടിന്നേശുനാഥൻ ×2
+
+(ദൈവം പിറക്കുന്നു)`,
+      en: `Daivam pirakkunnu manushyanaayi bethlehemil
+Manju peyyunna malamadakkil
+Hallelujah hallelujah
+Mannilum vinnilum mandhahaasam peyyum
+Madhura manohara gaanam
+(Daivam pirakkunnu)
+
+Hallelujah hallelujah hallelujah hallelujah
+(Daivam pirakkunnu)
+
+Paathiraavin manjetteeranay
+Paarinte naathan pirakkukayay
+Paadiyaarkkoo veenameettoo
+Daivathin daasare onnu cheroo ×2
+(Daivam pirakkunnu)
+
+Pakalonu munpe pithavinte hruthile
+Thriyeka soonuvam udhaya sooryan
+Praabhava poornanay uyarunnitha
+Prethavamodinneshu naathan ×2
+(Daivam pirakkunnu)`
+    },
+    song2: {
+      title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
+      ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി
+കാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്
+
+കണ്ണും കണ്ണും കാത്തിരുന്ന്
+
+ആകാശവീഥിയിൽ മാലാഖമാരവർ സ്നേഹത്തിൻ
+നിറകുടമായി
+താരാട്ടുപാടി ഉറക്കിടുവാനായി
+മനത്തരിയിൽ നിനച്ചിരുന്നു ×2
+
+ഇത്ര നല്ല സ്നേഹത്തെ തന്ന നല്ല നാഥനെ
+മെല്ലെ രാവിൽ പാടി സ്തുതിക്കാം ×2
+
+(കണ്ണും കണ്ണും കാത്തിരുന്ന്)
+
+ജീവൻ്റെ പാതയിൽ കാരുണ്യകനവായി
+കരുണാർദ്രം അലിഞ്ഞാദിനം
+ആലോലമാട്ടി ലാളിച്ചിടുവാനായി
+കൃപയിൽ നിറഞ്ഞിരുന്നു ×2
+
+(കണ്ണും കണ്ണും കാത്തിരുന്ന്)
+
+ഇത്ര നല്ല സ്നേഹത്തെ തന്ന നല്ല നാഥനെ
+മെല്ലെ രാവിൽ പാടി സ്തുതിക്കാം ×2
+
+(കണ്ണും കണ്ണും കാത്തിരുന്ന്)`,
+      en: `Kannum kannum kaathirunnu
+Manniloru paithalinaay
+Kaathodu kaathoram kettirunnoo
+Daivaputhran pirakkumennu ×2
+(Kannum kannum)
+
+Aakashaveedhiyil maalakhamaaravar
+Snehathin nirakudamaay
+Thaaraattu paadi urakkiduvaanaayi
+Manathaaril ninachirunnu ×2
+
+Ithra nalla snehathe thanna nalla naathane
+Melle raavil paadi sthuthikkaam
+(Kannum kannum)
+
+Jeevante paathayil kaarunyakanavaayi
+Karunaardramalinja dinam
+Aalolam meetti laalicheeduvanaayi
+Kripayil niranjirunnoo ×2
+
+Ithra nalla snehathe thanna nalla naathane
+Melle raavil paadi sthuthikkaam
+(Kannum kannum)`
+    },
+    song3: {
+      title: "ഗോശാലയതിൽ",
+      ml: `ഗോശാലയതിൽ
+(ലലല)
+
+ചിരിതൂകും പൈതലിതാ ×2
+
+സന്തോഷത്തോടെ വന്നു കൂടുവിൻ
+സംഗീതത്തോടെ സ്തുതി പാടുവിൻ ×2
+
+അവൻ മന്നിൽ മന്നൻ രാജരാജാധിരാജൻ
+ഇന്നീ പാരിൻ രക്ഷക്കായ് അവൻ വന്നു പിറന്നു ×2
+(ഗോശാലയതിൽ)
+
+മനുജർക്കു ഭൂവിൽ സന്തോഷം നൽകാൻ
+രക്ഷകനവതരിച്ചു ×2
+
+അവൻ ലോകപാലകൻ അവൻ ലോകരക്ഷകൻ
+അവനെ വാഴ്ത്തിടുവിൻ ×2
+(ഗോശാലയതിൽ)`,
+      en: `Goshaalayathil
+(Lalalaa)
+
+Chirithookum paithalithaa lalalaa ×2
+
+Santhoshathode vannu kooduvin
+Sangeethathode sthuthi paaduvin ×2
+
+Avan mannil mannan raaja rajadhiraajan
+Innee paarin rakshakkaay avan vannu pirannu ×2
+(Goshaalayathil)
+
+Manujarkku bhoovil santhosham nalkaan
+Rakshakanavatharichu ×2
+
+Avan loka paalakan avan loka rakshakan
+Avane vaazhthiduvin ×2
+(Goshaalayathil)`
+    }
+  };
+
+  function showPage(pageId) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(pageId).classList.add('active');
+    window.scrollTo(0, 0);
+  }
+
+  function loadSong(songKey) {
+    const song = songsData[songKey];
+    document.getElementById('songTitle').innerText = song.title;
+    document.getElementById('tab-ml').innerText = song.ml;
+    document.getElementById('tab-en').innerText = song.en;
+    
+    // എപ്പോഴും പാട്ട് തുറക്കുമ്പോൾ മലയാളം ടാബ് ആദ്യം കാണിക്കാൻ
+    switchTab('ml');
+    showPage('lyrics');
+  }
+
+  function switchTab(lang) {
+    document.getElementById('btn-ml').classList.remove('active');
+    document.getElementById('btn-en').classList.remove('active');
+    document.getElementById('tab-ml').classList.remove('active');
+    document.getElementById('tab-en').classList.remove('active');
+
+    if (lang === 'ml') {
+      document.getElementById('btn-ml').classList.add('active');
+      document.getElementById('tab-ml').classList.add('active');
+    } else {
+      document.getElementById('btn-en').classList.add('active');
+      document.getElementById('tab-en').classList.add('active');
+    }
+  }
+</script>
 
 </body>
 </html>
