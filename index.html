@@ -6,7 +6,7 @@
   <title>Christmas Carol House Visit 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@500;700&family=Noto+Serif+Malayalam:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;700&family=Noto+Serif+Malayalam:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-primary: #050d1a;
@@ -129,11 +129,6 @@
       color: #ffd700;
       margin: 0;
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
-    }
-    .organizer {
-      font-size: 13px;
-      color: #ebd399;
-      margin-top: 4px;
     }
 
     /* Poster Container */
@@ -275,7 +270,7 @@
     .song-title-ml {
       font-family: 'Noto Serif Malayalam', serif;
       font-size: 16px;
-      font-weight: 700;
+      font-weight: 600;
       color: #3b2c1e;
       margin-top: 2px;
     }
@@ -299,9 +294,8 @@
     /* Lyrics Page Styling */
     .lyrics-header {
       display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 15px;
+      justify-content: center;
+      margin-bottom: 20px;
     }
     .song-badge {
       background: var(--accent-red);
@@ -312,7 +306,6 @@
       font-size: 14px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
-      margin: 0 auto;
     }
 
     .tabs-container {
@@ -343,7 +336,8 @@
       box-shadow: 0 2px 10px rgba(0,0,0,0.3);
     }
 
-    .lyrics-box {
+    .lyrics-frame {
+      position: relative;
       background: #fdfaf3;
       color: #2a1f10;
       border: 8px solid;
@@ -359,28 +353,95 @@
         #ffffff 60px
       ) 10;
       border-radius: 20px;
-      padding: 30px 24px;
-      text-align: center;
-      white-space: pre-wrap;
-      line-height: 2.0;
-      font-size: 17px;
+      padding: 40px 24px 30px;
       box-shadow: 0 8px 30px rgba(0,0,0,0.6), inset 0 0 15px rgba(230, 200, 150, 0.4);
-      min-height: 350px;
-      font-weight: 500;
+      min-height: 480px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      box-sizing: border-box;
     }
+
+    /* Inner Border Star Decoration */
+    .frame-top-star {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 32px;
+      color: #ffd700;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.7));
+    }
+
+    /* Inner Border Corner Corner Deco */
+    .frame-corner {
+      position: absolute;
+      width: 40px;
+      height: 40px;
+      pointer-events: none;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8b0000;
+    }
+    .corner-tl { top: 5px; left: 5px; }
+    .corner-tr { top: 5px; right: 5px; }
+    .corner-bl { bottom: 5px; left: 5px; }
+    .corner-br { bottom: 5px; right: 5px; }
 
     .bracket-highlight {
       color: #cc0000;
-      font-weight: bold;
+      font-weight: 700;
+    }
+
+    .repeat-badge {
+      background-color: #007a3e;
+      color: #ffffff;
+      padding: 1px 7px;
+      border-radius: 10px;
+      font-size: 0.85em;
+      font-weight: 700;
+      display: inline-block;
+      margin: 0 3px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
     }
 
     .song-title-display {
       font-family: 'Cinzel', serif;
       font-size: 24px;
-      color: #ffd700;
-      margin: 10px 0 20px 0;
-      text-shadow: 1px 1px 4px rgba(0,0,0,0.9);
+      color: #8b0000;
+      margin: 10px 0 5px 0;
       font-weight: 700;
+    }
+
+    .song-subtitle-display {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      color: #555555;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .divider-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      color: #d4af37;
+      margin-bottom: 25px;
+      font-size: 18px;
+    }
+
+    .lyrics-content {
+      width: 100%;
+      text-align: center;
+      white-space: pre-wrap;
+      line-height: 2.1;
+      font-size: 17px;
+      flex-grow: 1;
     }
 
     .navigation-buttons {
@@ -509,15 +570,25 @@
         <span class="song-badge" id="songBadge">SONG 1</span>
       </div>
 
-      <h2 id="songTitle" class="song-title-display"></h2>
-
       <div class="tabs-container">
         <button id="btn-ml" class="tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
         <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
       </div>
 
-      <div id="tab-ml" class="lyrics-box" style="font-family: 'Noto Serif Malayalam', serif;"></div>
-      <div id="tab-en" class="lyrics-box" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
+      <div class="lyrics-frame">
+        <div class="frame-top-star">★</div>
+        <div class="frame-corner corner-tl">🌿</div>
+        <div class="frame-corner corner-tr">🌿</div>
+        <div class="frame-corner corner-bl">🔔</div>
+        <div class="frame-corner corner-br">🔔</div>
+
+        <h2 id="songTitleDisplay" class="song-title-display"></h2>
+        <div id="songSubtitleDisplay" class="song-subtitle-display"></div>
+        <div class="divider-line">◈ ★ ◈</div>
+
+        <div id="tab-ml" class="lyrics-content" style="font-family: 'Noto Serif Malayalam', serif;"></div>
+        <div id="tab-en" class="lyrics-content" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
+      </div>
 
       <div class="navigation-buttons">
         <button class="nav-btn secondary" onclick="prevSong()">← മുമ്പത്തെ പാട്ട്</button>
@@ -576,6 +647,7 @@
       song1: {
         number: "SONG 1 / 3",
         title: "ദൈവം പിറക്കുന്നു",
+        subtitle: "Daivam Pirakkunnu",
         ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ
 മഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ
 ഹല്ലേലൂയാ... ഹല്ലേലൂയാ...
@@ -623,6 +695,7 @@ Prethavamodinneshu naathan ×2
       song2: {
         number: "SONG 2 / 3",
         title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
+        subtitle: "Kannum Kannum Kaathirunnu",
         ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി
 കാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്
 
@@ -639,7 +712,7 @@ Prethavamodinneshu naathan ×2
 (കണ്ണും കണ്ണും കാത്തിരുന്ന്)
 
 ജീവൻ്റെ പാതയിൽ കാരുണ്യകനവായി
-കരുണാർദ്രം അലിഞ്ഞാദിനം
+കരുണാർദ്രം അലിഴുമാദിനം
 ആലോലമാട്ടി ലാളിച്ചിടുവാനായി
 കൃപയിൽ നിറഞ്ഞിരുന്നു ×2
 
@@ -676,6 +749,7 @@ Melle raavil paadi sthuthikkaam
       song3: {
         number: "SONG 3 / 3",
         title: "ഗോശാലയതിൽ",
+        subtitle: "Goshaalayathil",
         ml: `ഗോശാലയതിൽ
 (ലലല)
 
@@ -715,8 +789,12 @@ Avane vaazhthiduvin ×2
       }
     };
 
-    function highlightBrackets(text) {
-      return text.replace(/\(([^)]+)\)/g, '<span class="bracket-highlight">($1)</span>');
+    function processLyrics(text) {
+      // Highlight bracketed text
+      let highlighted = text.replace(/\(([^)]+)\)/g, '<span class="bracket-highlight">($1)</span>');
+      // Wrap '×2' in green green badges
+      highlighted = highlighted.replace(/×2/g, '<span class="repeat-badge">×2</span>');
+      return highlighted;
     }
 
     function loadSong(songKey) {
@@ -730,10 +808,11 @@ Avane vaazhthiduvin ×2
       
       document.getElementById('navSongNo').innerText = song.number;
       document.getElementById('songBadge').innerText = song.number;
-      document.getElementById('songTitle').innerText = song.title;
+      document.getElementById('songTitleDisplay').innerText = song.title;
+      document.getElementById('songSubtitleDisplay').innerText = song.subtitle;
       
-      document.getElementById('tab-ml').innerHTML = highlightBrackets(song.ml);
-      document.getElementById('tab-en').innerHTML = highlightBrackets(song.en);
+      document.getElementById('tab-ml').innerHTML = processLyrics(song.ml);
+      document.getElementById('tab-en').innerHTML = processLyrics(song.en);
       
       switchTab('ml');
       showPage('lyricsPage');
