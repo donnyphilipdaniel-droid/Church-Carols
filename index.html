@@ -80,12 +80,12 @@
     .top-header {
       background: var(--accent-red);
       color: var(--text-white);
-      padding: 14px 20px;
+      padding: 12px 20px;
       border-radius: 50px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 25px;
+      margin-bottom: 20px;
       border: 2px solid var(--accent-gold);
       box-shadow: 0 4px 15px rgba(0,0,0,0.6);
       font-family: 'Cinzel', serif;
@@ -112,38 +112,54 @@
 
     /* Main Title Section */
     .title-section {
-      margin: 15px 0 25px;
+      margin: 10px 0;
     }
     .title-sub {
-      font-size: 14px;
+      font-size: 13px;
       color: var(--accent-gold);
       text-transform: uppercase;
       letter-spacing: 2px;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
     .main-title {
       font-family: 'Cinzel', serif;
-      font-size: 28px;
+      font-size: 24px;
       color: #ffd700;
       margin: 0;
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
     }
 
+    /* Home Page specific layout */
+    #homePage {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 10px 0;
+      box-sizing: border-box;
+    }
+
     /* Poster Container */
     .poster-box {
       background: rgba(10, 23, 46, 0.6);
-      padding: 10px;
-      border-radius: 25px;
+      padding: 8px;
+      border-radius: 20px;
       border: 2px solid var(--accent-gold);
       box-shadow: 0 8px 30px rgba(0,0,0,0.7), inset 0 0 10px rgba(212, 175, 55, 0.2);
-      margin-bottom: 30px;
+      margin: 15px 0;
+      width: 100%;
+      max-width: 380px;
     }
     .poster {
       width: 100%;
-      border-radius: 18px;
+      max-height: 42vh;
+      object-fit: contain;
+      border-radius: 15px;
       display: block;
+      margin: 0 auto;
     }
 
     /* Start Button */
@@ -151,31 +167,32 @@
       background: linear-gradient(135deg, #d4af37, #b8860b);
       color: #0d0600;
       border: 2px solid #fff;
-      padding: 16px 45px;
+      padding: 14px 40px;
       font-family: 'Cinzel', serif;
-      font-size: 20px;
+      font-size: 18px;
       font-weight: 700;
-      border-radius: 45px;
+      border-radius: 40px;
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
-      box-shadow: 0 6px 25px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
       transition: all 0.3s;
+      margin-top: 10px;
     }
     .btn-start:hover {
       transform: scale(1.05);
-      box-shadow: 0 8px 30px rgba(212, 175, 55, 0.6);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
       background: #ffd700;
     }
 
     /* Search Bar */
     .search-container {
       position: relative;
-      margin-bottom: 25px;
+      margin-bottom: 20px;
     }
     .search-box {
       width: 100%;
-      padding: 16px 20px;
+      padding: 14px 20px;
       border-radius: 35px;
       border: 2px solid var(--accent-gold);
       background: rgba(10, 23, 46, 0.9);
@@ -196,49 +213,49 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 15px;
-      margin: 25px 0 15px;
+      gap: 12px;
+      margin: 20px 0 10px;
       color: var(--accent-gold);
       font-family: 'Cinzel', serif;
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 700;
     }
     .divider::before, .divider::after {
       content: "★";
-      font-size: 14px;
+      font-size: 12px;
     }
 
     /* Song List */
-    ul { list-style: none; padding: 0; margin-bottom: 30px; }
+    ul { list-style: none; padding: 0; margin-bottom: 25px; }
     li {
       background: #fcf8ee;
       color: #2c1e14;
       border: 2px solid var(--accent-gold);
       border-radius: 20px;
-      margin: 16px 0;
-      padding: 14px;
+      margin: 14px 0;
+      padding: 12px;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      box-shadow: 0 6px 15px rgba(0,0,0,0.4), inset 0 2px 4px rgba(255,255,255,0.8);
+      box-shadow: 0 5px 12px rgba(0,0,0,0.4), inset 0 2px 4px rgba(255,255,255,0.8);
       position: relative;
       transition: all 0.2s;
     }
     li:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3), inset 0 2px 4px rgba(255,255,255,0.9);
+      transform: translateY(-2px);
+      box-shadow: 0 7px 18px rgba(212, 175, 55, 0.3), inset 0 2px 4px rgba(255,255,255,0.9);
     }
 
     /* Christmas Bauble Icons */
     .ornament {
-      width: 48px;
-      height: 48px;
+      width: 44px;
+      height: 44px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 24px;
+      font-size: 22px;
       color: #fff;
       box-shadow: 0 4px 8px rgba(0,0,0,0.3);
       flex-shrink: 0;
@@ -248,8 +265,8 @@
     .ornament::before {
       content: "∩";
       position: absolute;
-      top: -8px;
-      font-size: 16px;
+      top: -7px;
+      font-size: 14px;
       color: var(--accent-gold);
       line-height: 1;
     }
@@ -260,16 +277,16 @@
     .song-info {
       text-align: left;
       flex-grow: 1;
-      margin: 0 15px;
+      margin: 0 12px;
     }
     .song-title-en {
       font-weight: 700;
-      font-size: 17px;
+      font-size: 16px;
       color: #7a0000;
     }
     .song-title-ml {
       font-family: 'Noto Serif Malayalam', serif;
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 600;
       color: #3b2c1e;
       margin-top: 2px;
@@ -278,7 +295,7 @@
     .heart-btn {
       background: none;
       border: none;
-      font-size: 25px;
+      font-size: 22px;
       cursor: pointer;
       color: #d1cbc0;
       transition: all 0.3s;
@@ -295,15 +312,15 @@
     .lyrics-header {
       display: flex;
       justify-content: center;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
     }
     .song-badge {
       background: var(--accent-red);
       color: var(--accent-gold);
       border: 1px solid var(--accent-gold);
-      padding: 6px 16px;
+      padding: 5px 14px;
       border-radius: 20px;
-      font-size: 14px;
+      font-size: 12px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
@@ -311,21 +328,21 @@
     .tabs-container {
       display: flex;
       background: var(--accent-red);
-      padding: 6px;
+      padding: 5px;
       border-radius: 40px;
       border: 1.5px solid var(--accent-gold);
-      margin-bottom: 20px;
+      margin-bottom: 15px;
       box-shadow: inset 0 2px 6px rgba(0,0,0,0.5);
     }
     .tab-btn {
       flex: 1;
-      padding: 12px;
+      padding: 10px;
       border: none;
       background: transparent;
       color: var(--text-gold);
       font-family: inherit;
       font-weight: 700;
-      font-size: 15px;
+      font-size: 14px;
       border-radius: 30px;
       cursor: pointer;
       transition: all 0.3s;
@@ -353,43 +370,42 @@
         #ffffff 60px
       ) 10;
       border-radius: 20px;
-      padding: 40px 24px 30px;
+      padding: 35px 20px 25px;
       box-shadow: 0 8px 30px rgba(0,0,0,0.6), inset 0 0 15px rgba(230, 200, 150, 0.4);
-      min-height: 480px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: flex-start;
       box-sizing: border-box;
+      margin-bottom: 20px;
     }
 
     /* Inner Border Star Decoration */
     .frame-top-star {
       position: absolute;
-      top: -22px;
+      top: -20px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 32px;
+      font-size: 28px;
       color: #ffd700;
       filter: drop-shadow(0 2px 4px rgba(0,0,0,0.7));
     }
 
-    /* Inner Border Corner Corner Deco */
+    /* Inner Border Corner Decoration */
     .frame-corner {
       position: absolute;
-      width: 40px;
-      height: 40px;
+      width: 35px;
+      height: 35px;
       pointer-events: none;
-      font-size: 20px;
+      font-size: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #8b0000;
     }
-    .corner-tl { top: 5px; left: 5px; }
-    .corner-tr { top: 5px; right: 5px; }
-    .corner-bl { bottom: 5px; left: 5px; }
-    .corner-br { bottom: 5px; right: 5px; }
+    .corner-tl { top: 6px; left: 6px; }
+    .corner-tr { top: 6px; right: 6px; }
+    .corner-bl { bottom: 6px; left: 6px; }
+    .corner-br { bottom: 6px; right: 6px; }
 
     .bracket-highlight {
       color: #cc0000;
@@ -399,28 +415,28 @@
     .repeat-badge {
       background-color: #007a3e;
       color: #ffffff;
-      padding: 1px 7px;
-      border-radius: 10px;
-      font-size: 0.85em;
+      padding: 1px 6px;
+      border-radius: 8px;
+      font-size: 0.8em;
       font-weight: 700;
       display: inline-block;
-      margin: 0 3px;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+      margin: 0 2px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.2);
     }
 
     .song-title-display {
       font-family: 'Cinzel', serif;
-      font-size: 24px;
+      font-size: 22px;
       color: #8b0000;
-      margin: 10px 0 5px 0;
+      margin: 5px 0 2px 0;
       font-weight: 700;
     }
 
     .song-subtitle-display {
       font-family: 'Montserrat', sans-serif;
-      font-size: 14px;
-      color: #555555;
-      margin-bottom: 20px;
+      font-size: 13px;
+      color: #666666;
+      margin-bottom: 15px;
       text-transform: uppercase;
       letter-spacing: 1px;
     }
@@ -429,50 +445,54 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 8px;
       color: #d4af37;
-      margin-bottom: 25px;
-      font-size: 18px;
+      margin-bottom: 15px;
+      font-size: 14px;
     }
 
     .lyrics-content {
       width: 100%;
       text-align: center;
       white-space: pre-wrap;
-      line-height: 2.1;
-      font-size: 17px;
-      flex-grow: 1;
+      line-height: 1.9;
+      font-size: 16px;
     }
 
     .navigation-buttons {
       display: flex;
       justify-content: space-between;
-      gap: 15px;
-      margin-top: 25px;
+      gap: 12px;
     }
     .nav-btn.secondary {
       flex: 1;
-      padding: 14px 20px;
-      border-radius: 30px;
+      padding: 12px 15px;
+      border-radius: 25px;
       border: 1.5px solid var(--accent-gold);
       background: var(--accent-red);
       color: var(--text-gold);
       font-family: inherit;
       font-weight: 700;
-      font-size: 15px;
+      font-size: 14px;
       cursor: pointer;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
       transition: all 0.2s;
     }
-    .nav-btn.secondary:hover {
+    .nav-btn.secondary:hover:not(:disabled) {
       background: #600000;
       transform: translateY(-2px);
     }
+    .nav-btn.secondary:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      border-color: #555555;
+      color: #888888;
+    }
 
     .footer {
-      margin-top: 40px;
+      margin-top: 30px;
       font-family: 'Cinzel', serif;
-      font-size: 12px;
+      font-size: 11px;
       color: var(--accent-gold);
       opacity: 0.9;
     }
@@ -487,24 +507,24 @@
     <!-- HOME PAGE -->
     <div id="homePage" class="page active">
       <div class="lights-border"></div>
-      <div class="top-header">
+      <div class="top-header" style="width: 100%; max-width: 380px; box-sizing: border-box;">
         <span>🎄 Christmas Special</span>
         <span>Carol 2026</span>
       </div>
 
       <div class="title-section">
-        <div class="title-sub">Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam</div>
+        <div class="title-sub">St. Ignatius JSO Church • K R Puram</div>
         <h1 class="main-title">Christmas Carol 2026</h1>
       </div>
 
       <div class="poster-box">
-        <img src="IMG_5888.png" alt="Christmas Poster" class="poster">
+        <img src="IMG.5888.png" alt="Christmas Poster" class="poster">
       </div>
 
       <button class="btn-start" onclick="showPage('indexPage')">തുടങ്ങാം / Start</button>
 
       <div class="footer">
-        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
+        ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
       </div>
     </div>
 
@@ -513,7 +533,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('homePage')">← Home</button>
-        <span style="font-family: 'Cinzel', serif; font-size: 20px; color: #ffd700;">Song Index</span>
+        <span style="font-family: 'Cinzel', serif; font-size: 18px; color: #ffd700;">Song Index</span>
         <span>3 Songs</span>
       </div>
 
@@ -553,7 +573,7 @@
       </ul>
 
       <div class="footer">
-        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
+        ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
       </div>
     </div>
 
@@ -562,7 +582,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('indexPage')">← Index</button>
-        <span id="navSongNo" style="font-size: 14px; font-weight: bold;">Song</span>
+        <span id="navSongNo" style="font-size: 13px; font-weight: bold;">Song</span>
         <button onclick="showPage('homePage')">Home</button>
       </div>
 
@@ -591,12 +611,12 @@
       </div>
 
       <div class="navigation-buttons">
-        <button class="nav-btn secondary" onclick="prevSong()">← മുമ്പത്തെ പാട്ട്</button>
-        <button class="nav-btn secondary" onclick="nextSong()">അടുത്ത പാട്ട് →</button>
+        <button id="prevBtn" class="nav-btn secondary" onclick="prevSong()">← മുമ്പത്തെ</button>
+        <button id="nextBtn" class="nav-btn secondary" onclick="nextSong()">അടുത്തത് →</button>
       </div>
 
       <div class="footer">
-        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
+        ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
       </div>
     </div>
 
@@ -790,9 +810,7 @@ Avane vaazhthiduvin ×2
     };
 
     function processLyrics(text) {
-      // Highlight bracketed text
       let highlighted = text.replace(/\(([^)]+)\)/g, '<span class="bracket-highlight">($1)</span>');
-      // Wrap '×2' in green green badges
       highlighted = highlighted.replace(/×2/g, '<span class="repeat-badge">×2</span>');
       return highlighted;
     }
@@ -814,6 +832,10 @@ Avane vaazhthiduvin ×2
       document.getElementById('tab-ml').innerHTML = processLyrics(song.ml);
       document.getElementById('tab-en').innerHTML = processLyrics(song.en);
       
+      // Update Navigation Buttons
+      document.getElementById('prevBtn').disabled = (currentSongIndex === 0);
+      document.getElementById('nextBtn').disabled = (currentSongIndex === songsKeys.length - 1);
+
       switchTab('ml');
       showPage('lyricsPage');
     }
