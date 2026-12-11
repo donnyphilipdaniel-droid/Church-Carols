@@ -27,6 +27,7 @@
       overflow-x: hidden;
       display: flex;
       justify-content: center;
+      align-items: center;
     }
 
     /* Snow Animation */
@@ -55,7 +56,8 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-width: 480px;
+      max-width: 450px;
+      padding: 10px;
       box-sizing: border-box;
       text-align: center;
       display: flex;
@@ -66,72 +68,63 @@
     .page { 
       display: none; 
       width: 100%;
-      max-width: 480px;
-      padding: 0 20px 30px;
       box-sizing: border-box;
+      padding: 10px 15px;
     }
     .page.active { display: block; }
 
     /* Christmas Lights Header Banner */
     .lights-border {
-      height: 20px;
+      height: 15px;
       width: 100%;
       background-image: radial-gradient(circle, #ff0055 30%, transparent 31%),
                         radial-gradient(circle, #00ffaa 30%, transparent 31%),
                         radial-gradient(circle, #ffcc00 30%, transparent 31%),
                         radial-gradient(circle, #0088ff 30%, transparent 31%);
-      background-size: 20px 20px;
-      margin-bottom: -10px;
-      position: relative;
+      background-size: 15px 15px;
+      margin-bottom: 5px;
     }
 
     /* Top Navigation Header */
     .top-header {
       background: var(--accent-red);
       color: var(--text-white);
-      padding: 12px 20px;
-      border-radius: 50px;
+      padding: 8px 15px;
+      border-radius: 40px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-top: 15px;
-      margin-bottom: 15px;
-      border: 2px solid var(--accent-gold);
-      box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+      margin-bottom: 10px;
+      border: 1.5px solid var(--accent-gold);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
       font-family: 'Cinzel', serif;
       font-weight: 700;
-      letter-spacing: 0.5px;
       box-sizing: border-box;
       width: 100%;
     }
 
     .top-header button {
-      background: rgba(0,0,0,0.2);
+      background: rgba(0,0,0,0.3);
       border: 1px solid var(--accent-gold);
       color: var(--text-gold);
-      padding: 6px 14px;
-      border-radius: 20px;
+      padding: 4px 10px;
+      border-radius: 15px;
       cursor: pointer;
       font-family: inherit;
       font-weight: 600;
-      transition: all 0.2s;
-    }
-
-    .top-header button:hover {
-      background: var(--accent-gold);
-      color: #000;
+      font-size: 11px;
     }
 
     /* Main Title Section */
     .title-section {
-      margin: 10px 0;
+      margin-bottom: 10px;
     }
     .title-sub {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--accent-gold);
       text-transform: uppercase;
-      letter-spacing: 2px;
-      margin-bottom: 4px;
+      letter-spacing: 1.5px;
+      margin-bottom: 2px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
@@ -143,14 +136,14 @@
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
     }
 
-    /* Home Page specific layout */
+    /* Home Page Layout */
     #homePage {
-      min-height: 100vh;
+      min-height: 95vh;
       display: flex;
       flex-direction: column;
-      justify-content: flex-start;
+      justify-content: space-between;
       align-items: center;
-      padding: 0 20px 20px;
+      padding: 5px 10px;
       box-sizing: border-box;
     }
 
@@ -160,18 +153,17 @@
       padding: 6px;
       border-radius: 20px;
       border: 2px solid var(--accent-gold);
-      box-shadow: 0 8px 30px rgba(0,0,0,0.7), inset 0 0 10px rgba(212, 175, 55, 0.2);
-      margin: 10px 0;
-      flex-grow: 1;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
       display: flex;
       align-items: center;
       justify-content: center;
+      max-height: 55vh;
+      width: 100%;
       overflow: hidden;
-      max-height: 48vh;
       box-sizing: border-box;
     }
     .poster {
-      max-height: 45vh;
+      max-height: 52vh;
       width: auto;
       max-width: 100%;
       object-fit: contain;
@@ -184,110 +176,77 @@
       background: linear-gradient(135deg, #d4af37, #b8860b);
       color: #0d0600;
       border: 2px solid #fff;
-      padding: 14px 40px;
+      padding: 12px 35px;
       font-family: 'Cinzel', serif;
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 700;
-      border-radius: 40px;
+      border-radius: 35px;
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
-      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
-      transition: all 0.3s;
+      box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
       margin-top: 10px;
-      margin-bottom: auto;
+      margin-bottom: 10px;
     }
     .btn-start:hover {
       transform: scale(1.05);
-      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.6);
       background: #ffd700;
     }
 
     /* Search Bar */
     .search-container {
-      position: relative;
-      margin-bottom: 20px;
+      margin-bottom: 10px;
       width: 100%;
     }
     .search-box {
       width: 100%;
-      padding: 14px 20px;
-      border-radius: 35px;
-      border: 2px solid var(--accent-gold);
+      padding: 10px 15px;
+      border-radius: 30px;
+      border: 1.5px solid var(--accent-gold);
       background: rgba(10, 23, 46, 0.9);
       color: var(--text-white);
       font-family: inherit;
-      font-size: 15px;
+      font-size: 13px;
       box-sizing: border-box;
-      outline: none;
       text-align: center;
-      box-shadow: inset 0 2px 10px rgba(0,0,0,0.5);
-    }
-    .search-box::placeholder {
-      color: #a09580;
     }
 
     /* Section Divider */
     .divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      margin: 15px 0 10px;
       color: var(--accent-gold);
       font-family: 'Cinzel', serif;
-      font-size: 15px;
+      font-size: 13px;
       font-weight: 700;
-    }
-    .divider::before, .divider::after {
-      content: "★";
-      font-size: 12px;
+      margin-bottom: 5px;
     }
 
     /* Song List */
-    ul { list-style: none; padding: 0; margin-bottom: 25px; width: 100%; }
+    ul { list-style: none; padding: 0; margin: 0 0 15px 0; width: 100%; max-height: 58vh; overflow-y: auto; }
     li {
       background: #fcf8ee;
       color: #2c1e14;
       border: 2px solid var(--accent-gold);
-      border-radius: 20px;
-      margin: 14px 0;
-      padding: 12px;
+      border-radius: 16px;
+      margin: 10px 0;
+      padding: 8px 12px;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      box-shadow: 0 5px 12px rgba(0,0,0,0.4), inset 0 2px 4px rgba(255,255,255,0.8);
-      position: relative;
-      transition: all 0.2s;
-    }
-    li:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 7px 18px rgba(212, 175, 55, 0.3), inset 0 2px 4px rgba(255,255,255,0.9);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
 
-    /* Christmas Bauble Icons */
     .ornament {
-      width: 44px;
-      height: 44px;
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 22px;
+      font-size: 18px;
       color: #fff;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      border: 1.5px solid rgba(255,255,255,0.4);
       flex-shrink: 0;
-      position: relative;
-      border: 2px solid rgba(255,255,255,0.3);
-    }
-    .ornament::before {
-      content: "∩";
-      position: absolute;
-      top: -7px;
-      font-size: 14px;
-      color: var(--accent-gold);
-      line-height: 1;
     }
     .ornament.red { background: linear-gradient(135deg, #cc0000, #880000); }
     .ornament.green { background: linear-gradient(135deg, #008833, #004411); }
@@ -296,50 +255,29 @@
     .song-info {
       text-align: left;
       flex-grow: 1;
-      margin: 0 12px;
+      margin: 0 10px;
     }
-    .song-title-en {
-      font-weight: 700;
-      font-size: 16px;
-      color: #7a0000;
-    }
-    .song-title-ml {
-      font-family: 'Noto Serif Malayalam', serif;
-      font-size: 15px;
-      font-weight: 600;
-      color: #3b2c1e;
-      margin-top: 2px;
-    }
+    .song-title-en { font-weight: 700; font-size: 14px; color: #7a0000; }
+    .song-title-ml { font-family: 'Noto Serif Malayalam', serif; font-size: 13px; color: #3b2c1e; }
 
     .heart-btn {
-      background: none;
-      border: none;
-      font-size: 22px;
-      cursor: pointer;
-      color: #d1cbc0;
-      transition: all 0.3s;
+      background: none; border: none; font-size: 18px; cursor: pointer; color: #d1cbc0;
     }
-    .heart-btn:hover {
-      transform: scale(1.1);
-    }
-    .heart-btn.liked {
-      color: #ff1a3c;
-      text-shadow: 0 0 8px rgba(255, 26, 60, 0.6);
-    }
+    .heart-btn.liked { color: #ff1a3c; }
 
     /* Lyrics Page Styling */
     .lyrics-header {
       display: flex;
       justify-content: center;
-      margin-bottom: 15px;
+      margin-bottom: 8px;
     }
     .song-badge {
       background: var(--accent-red);
       color: var(--accent-gold);
       border: 1px solid var(--accent-gold);
-      padding: 5px 14px;
-      border-radius: 20px;
-      font-size: 12px;
+      padding: 3px 12px;
+      border-radius: 15px;
+      font-size: 11px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
@@ -347,173 +285,77 @@
     .tabs-container {
       display: flex;
       background: var(--accent-red);
-      padding: 5px;
-      border-radius: 40px;
-      border: 1.5px solid var(--accent-gold);
-      margin-bottom: 15px;
-      box-shadow: inset 0 2px 6px rgba(0,0,0,0.5);
+      padding: 4px;
+      border-radius: 30px;
+      border: 1px solid var(--accent-gold);
+      margin-bottom: 8px;
     }
     .tab-btn {
       flex: 1;
-      padding: 10px;
+      padding: 6px;
       border: none;
       background: transparent;
       color: var(--text-gold);
-      font-family: inherit;
       font-weight: 700;
-      font-size: 14px;
-      border-radius: 30px;
+      font-size: 12px;
+      border-radius: 25px;
       cursor: pointer;
-      transition: all 0.3s;
     }
     .tab-btn.active {
-      background: linear-gradient(135deg, #ffd700, #e6c85c);
+      background: #ffd700;
       color: #050505;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.3);
     }
 
     .lyrics-frame {
       position: relative;
       background: #fdfaf3;
       color: #2a1f10;
-      border: 8px solid;
+      border: 6px solid;
       border-image: repeating-linear-gradient(
-        -45deg,
-        #b81d24,
-        #b81d24 15px,
-        #ffffff 15px,
-        #ffffff 30px,
-        #008037 30px,
-        #008037 45px,
-        #ffffff 45px,
-        #ffffff 60px
-      ) 10;
-      border-radius: 20px;
-      padding: 35px 20px 25px;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.6), inset 0 0 15px rgba(230, 200, 150, 0.4);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
+        -45deg, #b81d24, #b81d24 10px, #ffffff 10px, #ffffff 20px, #008037 20px, #008037 30px, #ffffff 30px, #ffffff 40px
+      ) 8;
+      border-radius: 15px;
+      padding: 20px 15px 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      max-height: 55vh;
+      overflow-y: auto;
       box-sizing: border-box;
-      margin-bottom: 20px;
+      margin-bottom: 10px;
     }
 
     .frame-top-star {
       position: absolute;
-      top: -20px;
+      top: -16px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 28px;
+      font-size: 22px;
       color: #ffd700;
-      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.7));
+      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
     }
 
-    .frame-corner {
-      position: absolute;
-      width: 35px;
-      height: 35px;
-      pointer-events: none;
-      font-size: 18px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .corner-tl { top: 6px; left: 6px; }
-    .corner-tr { top: 6px; right: 6px; }
-    .corner-bl { bottom: 6px; left: 6px; }
-    .corner-br { bottom: 6px; right: 6px; }
-
-    .bracket-highlight {
-      color: #cc0000;
-      font-weight: 700;
-    }
-
-    .repeat-badge {
-      background-color: #007a3e;
-      color: #ffffff;
-      padding: 1px 6px;
-      border-radius: 8px;
-      font-size: 0.8em;
-      font-weight: 700;
-      display: inline-block;
-      margin: 0 2px;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.2);
-    }
+    .bracket-highlight { color: #cc0000; font-weight: 700; }
+    .repeat-badge { background-color: #007a3e; color: #fff; padding: 1px 5px; border-radius: 6px; font-size: 0.8em; font-weight: 700; }
 
     .song-title-display {
       font-family: 'Cinzel', serif;
-      font-size: 22px;
+      font-size: 18px;
       color: #8b0000;
-      margin: 5px 0 2px 0;
-      font-weight: 700;
+      margin: 0;
     }
-
     .song-subtitle-display {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 13px;
-      color: #666666;
-      margin-bottom: 15px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
+      font-size: 11px; color: #666; margin-bottom: 8px; text-transform: uppercase;
     }
 
-    .divider-line {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      color: #d4af37;
-      margin-bottom: 15px;
-      font-size: 14px;
-    }
+    .lyrics-content { width: 100%; text-align: center; white-space: pre-wrap; line-height: 1.8; font-size: 14px; }
 
-    .lyrics-content {
-      width: 100%;
-      text-align: center;
-      white-space: pre-wrap;
-      line-height: 1.9;
-      font-size: 16px;
+    .navigation-buttons { display: flex; gap: 8px; width: 100%; }
+    .nav-btn {
+      flex: 1; padding: 8px; border-radius: 20px; border: 1px solid var(--accent-gold);
+      background: var(--accent-red); color: var(--text-gold); font-weight: 700; font-size: 12px; cursor: pointer;
     }
+    .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
-    .navigation-buttons {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      width: 100%;
-    }
-    .nav-btn.secondary {
-      flex: 1;
-      padding: 12px 15px;
-      border-radius: 25px;
-      border: 1.5px solid var(--accent-gold);
-      background: var(--accent-red);
-      color: var(--text-gold);
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 14px;
-      cursor: pointer;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
-      transition: all 0.2s;
-    }
-    .nav-btn.secondary:hover:not(:disabled) {
-      background: #600000;
-      transform: translateY(-2px);
-    }
-    .nav-btn.secondary:disabled {
-      opacity: 0.4;
-      cursor: not-allowed;
-      border-color: #555555;
-      color: #888888;
-    }
-
-    .footer {
-      margin-top: 30px;
-      font-family: 'Cinzel', serif;
-      font-size: 11px;
-      color: var(--accent-gold);
-      opacity: 0.9;
-    }
+    .footer { font-family: 'Cinzel', serif; font-size: 9px; color: var(--accent-gold); }
   </style>
 </head>
 <body>
@@ -524,10 +366,12 @@
 
     <!-- HOME PAGE -->
     <div id="homePage" class="page active">
-      <div class="lights-border"></div>
-      <div class="top-header">
-        <span>🎄 Christmas Special</span>
-        <span>Carol 2026</span>
+      <div>
+        <div class="lights-border"></div>
+        <div class="top-header">
+          <span>🎄 Christmas Special</span>
+          <span>Carol 2026</span>
+        </div>
       </div>
 
       <div class="title-section">
@@ -539,11 +383,11 @@
         <img src="kayamkulamchurch.png" alt="Christmas Poster" class="poster">
       </div>
 
-      <button class="btn-start" onclick="showPage('indexPage')">തുടങ്ങാം / Start</button>
-
-      <div class="footer">
-        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
+      <div>
+        <button class="btn-start" onclick="showPage('indexPage')">തുടങ്ങാം / Start</button>
       </div>
+
+      <div class="footer">★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★</div>
     </div>
 
     <!-- INDEX PAGE -->
@@ -551,7 +395,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('homePage')">← Home</button>
-        <span style="font-family: 'Cinzel', serif; font-size: 18px; color: #ffd700;">Song Index</span>
+        <span style="font-family: 'Cinzel', serif; font-size: 16px; color: #ffd700;">Song Index</span>
         <span>3 Songs</span>
       </div>
 
@@ -570,7 +414,6 @@
           </div>
           <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
         </li>
-
         <li onclick="loadSong('song2')">
           <div class="ornament green">🎅</div>
           <div class="song-info">
@@ -579,7 +422,6 @@
           </div>
           <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
         </li>
-
         <li onclick="loadSong('song3')">
           <div class="ornament gold">⭐</div>
           <div class="song-info">
@@ -590,9 +432,7 @@
         </li>
       </ul>
 
-      <div class="footer">
-        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
-      </div>
+      <div class="footer">★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★</div>
     </div>
 
     <!-- LYRICS PAGE -->
@@ -600,7 +440,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('indexPage')">← Index</button>
-        <span id="navSongNo" style="font-size: 13px; font-weight: bold;">Song</span>
+        <span id="navSongNo" style="font-size: 12px; font-weight: bold;">Song</span>
         <button onclick="showPage('homePage')">Home</button>
       </div>
 
@@ -615,41 +455,32 @@
 
       <div class="lyrics-frame">
         <div class="frame-top-star">★</div>
-        <div class="frame-corner corner-tl">🌿</div>
-        <div class="frame-corner corner-tr">🌿</div>
-        <div class="frame-corner corner-bl">🔔</div>
-        <div class="frame-corner corner-br">🔔</div>
-
         <h2 id="songTitleDisplay" class="song-title-display"></h2>
         <div id="songSubtitleDisplay" class="song-subtitle-display"></div>
-        <div class="divider-line">◈ ★ ◈</div>
 
         <div id="tab-ml" class="lyrics-content" style="font-family: 'Noto Serif Malayalam', serif;"></div>
         <div id="tab-en" class="lyrics-content" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
       </div>
 
       <div class="navigation-buttons">
-        <button id="prevBtn" class="nav-btn secondary" onclick="prevSong()">← മുമ്പത്തെ</button>
-        <button id="nextBtn" class="nav-btn secondary" onclick="nextSong()">അടുത്തത് →</button>
+        <button id="prevBtn" class="nav-btn" onclick="prevSong()">← മുമ്പത്തെ</button>
+        <button id="nextBtn" class="nav-btn" onclick="nextSong()">അടുത്തത് →</button>
       </div>
 
-      <div class="footer">
-        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
-      </div>
+      <div class="footer">★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★</div>
     </div>
 
   </div>
 
   <script>
-    // Snow Effect
     function createSnow() {
       const container = document.getElementById('snowContainer');
-      for (let i = 0; i < 70; i++) {
+      for (let i = 0; i < 50; i++) {
         const flake = document.createElement('div');
         flake.className = 'snowflake';
         flake.style.left = Math.random() * 100 + 'vw';
-        flake.style.width = flake.style.height = Math.random() * 6 + 3 + 'px';
-        flake.style.animationDuration = Math.random() * 6 + 5 + 's';
+        flake.style.width = flake.style.height = Math.random() * 5 + 2 + 'px';
+        flake.style.animationDuration = Math.random() * 5 + 5 + 's';
         flake.style.animationDelay = Math.random() * 5 + 's';
         container.appendChild(flake);
       }
@@ -658,7 +489,8 @@
 
     function showPage(pageId) {
       document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
-      document.getElementById(pageId).classList.add('active');
+      const activePage = document.getElementById(pageId);
+      activePage.classList.add('active');
       window.scrollTo(0, 0);
     }
 
@@ -671,7 +503,6 @@
       const input = document.getElementById('searchInput').value.toLowerCase();
       const list = document.getElementById('songList');
       const items = list.getElementsByTagName('li');
-
       for (let i = 0; i < items.length; i++) {
         const text = items[i].innerText.toLowerCase();
         items[i].style.display = text.includes(input) ? 'flex' : 'none';
@@ -686,144 +517,22 @@
         number: "SONG 1 / 3",
         title: "ദൈവം പിറക്കുന്നു",
         subtitle: "Daivam Pirakkunnu",
-        ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ
-മഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ
-ഹല്ലേലൂയാ... ഹല്ലേലൂയാ...
-മണ്ണിലും വിണ്ണിലും മന്ദഹാസം പെയ്യും
-മധുരമനോഹര ഗാനം
-ഹല്ലേലൂയാ... ഹല്ലേലൂയാ...
-
-(ദൈവം പിറക്കുന്നു)
-
-പാതിരാവിൽ മഞ്ഞേറ്റീറനായ്
-പാരിൻ്റെ നാഥൻ പിറക്കുകയായ് ×2
-പാടിയാർക്കൂ വീണ മീട്ടൂ
-ദൈവത്തിൻ ദാസരേ ഒന്നു ചേരൂ ×2
-
-(ദൈവം പിറക്കുന്നു)
-
-പകലോനു മുൻപേ പിതാവിൻ്റെ ഹൃത്തിലെ
-ശ്രീയേക സൂനുവാമുദയസൂര്യൻ ×2
-പ്രാഭവപൂർണ്ണനായ് ഉയരുന്നിതാ
-പ്രതാപമോടിന്നേശുനാഥൻ ×2
-
-(ദൈവം പിറക്കുന്നു)`,
-        en: `Daivam pirakkunnu manushyanaayi bethlehemil
-Manju peyyunna malamadakkil
-Hallelujah hallelujah
-Mannilum vinnilum mandhahaasam peyyum
-Madhura manohara gaanam
-(Daivam pirakkunnu)
-
-Hallelujah hallelujah hallelujah hallelujah
-(Daivam pirakkunnu)
-
-Paathiraavin manjetteeranay
-Paarinte naathan pirakkukayay
-Paadiyaarkkoo veenameettoo
-Daivathin daasare onnu cheroo ×2
-(Daivam pirakkunnu)
-
-Pakalonu munpe pithavinte hruthile
-Thriyeka soonuvam udhaya sooryan
-Praabhava poornanay uyarunnitha
-Prethavamodinneshu naathan ×2
-(Daivam pirakkunnu)`
+        ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ\nമഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ\nഹല്ലേലൂയാ... ഹല്ലേലൂയാ...\nമണ്ണിലും വിണ്ണിലും മന്ദഹാസം പെയ്യും\nമധുരമനോഹര ഗാനം\nഹല്ലേലൂയാ... ഹല്ലേലൂയാ...\n\n(ദൈവം പിറക്കുന്നു)\n\nപാതിരാവിൽ മഞ്ഞേറ്റീറനായ്\nപാരിൻ്റെ നാഥൻ പിറക്കുകയായ് ×2\nപാടിയാർക്കൂ വീണ മീട്ടൂ\nദൈവത്തിൻ ദാസരേ ഒന്നു ചേരൂ ×2\n\n(ദൈവം പിറക്കുന്നു)`.trim(),
+        en: `Daivam pirakkunnu manushyanaayi bethlehemil\nManju peyyunna malamadakkil\nHallelujah hallelujah\nMannilum vinnilum mandhahaasam peyyum\nMadhura manohara gaanam\n(Daivam pirakkunnu)\n\nHallelujah hallelujah hallelujah hallelujah\n(Daivam pirakkunnu)\n\nPaathiraavin manjetteeranay\nPaarinte naathan pirakkukayay\nPaadiyaarkkoo veenameettoo\nDaivathin daasare onnu cheroo ×2`.trim()
       },
       song2: {
         number: "SONG 2 / 3",
         title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
         subtitle: "Kannum Kannum Kaathirunnu",
-        ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി
-കാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്
-
-(കണ്ണും കണ്ണും കാത്തിരുന്ന്)
-
-ആകാശവീഥിയിൽ മാലാഖമാരവർ സ്നേഹത്തിൻ
-നിറകുടമായി
-താരാട്ടുപാടി ഉറക്കിടുവാനായി
-മനത്തരിയിൽ നിനച്ചിരുന്നു ×2
-
-ഇത്ര നല്ല സ്നേഹത്തെ തന്ന നല്ല നാഥനെ
-മെല്ലെ രാവിൽ പാടി സ്തുതിക്കാം ×2
-
-(കണ്ണും കണ്ണും കാത്തിരുന്ന്)
-
-ജീവൻ്റെ പാതയിൽ കാരുണ്യകനവായി
-കരുണാർദ്രം അലിഴുമാദിനം
-ആലോലമാട്ടി ലാളിച്ചിടുവാനായി
-കൃപയിൽ നിറഞ്ഞിരുന്നു ×2
-
-(കണ്ണും കണ്ണും കാത്തിരുന്ന്)
-
-ഇത്ര നല്ല സ്നേഹത്തെ തന്ന നല്ല നാഥനെ
-മെല്ലെ രാവിൽ പാടി സ്തുതിക്കാം ×2
-
-(കണ്ണും കണ്ണും കാത്തിരുന്ന്)`,
-        en: `Kannum kannum kaathirunnu
-Manniloru paithalinaay
-Kaathodu kaathoram kettirunnoo
-Daivaputhran pirakkumennu ×2
-(Kannum kannum)
-
-Aakashaveedhiyil maalakhamaaravar
-Snehathin nirakudamaay
-Thaaraattu paadi urakkiduvaanaayi
-Manathaaril ninachirunnu ×2
-
-Ithra nalla snehathe thanna naathane
-Melle raavil paadi sthuthikkaam
-(Kannum kannum)
-
-Jeevante paathayil kaarunyakanavaayi
-Karunaardramalinja dinam
-Aalolam meetti laalicheeduvanaayi
-Kripayil niranjirunnoo ×2
-
-Ithra nalla snehathe thanna naathane
-Melle raavil paadi sthuthikkaam
-(Kannum kannum)`
+        ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി\nകാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്\n\n(കണ്ണും കണ്ണും കാത്തിരുന്ന്)\n\nആകാശവീഥിയിൽ മാലാഖമാരവർ സ്നേഹത്തിൻ\nനിറകുടമായി\nതാരാട്ടുപാടി ഉറക്കിടുവാനായി\nമനത്തരിയിൽ നിനച്ചിരുന്നു ×2`.trim(),
+        en: `Kannum kannum kaathirunnu\nManniloru paithalinaay\nKaathodu kaathoram kettirunnoo\nDaivaputhran pirakkumennu ×2\n\n(Kannum kannum)\n\nAakashaveedhiyil maalakhamaaravar\nSnehathin nirakudamaay`.trim()
       },
       song3: {
         number: "SONG 3 / 3",
         title: "ഗോശാലയതിൽ",
         subtitle: "Goshaalayathil",
-        ml: `ഗോശാലയതിൽ
-(ലലല)
-
-ചിരിതൂകും പൈതലിതാ ×2
-
-സന്തോഷത്തോടെ വന്നു കൂടുവിൻ
-സംഗീതത്തോടെ സ്തുതി പാടുവിൻ ×2
-
-അവൻ മന്നിൽ മന്നൻ രാജരാജാധിരാജൻ
-ഇന്നീ പാരിൻ രക്ഷക്കായ് അവൻ വന്നു പിറന്നു ×2
-(ഗോശാലയതിൽ)
-
-മനുജർക്കു ഭൂവിൽ സന്തോഷം നൽകാൻ
-രക്ഷകനവതരിച്ചു ×2
-
-അവൻ ലോകപാലകൻ അവൻ ലോകരക്ഷകൻ
-അവനെ വാഴ്ത്തിടുവിൻ ×2
-(ഗോശാലയതിൽ)`,
-        en: `Goshaalayathil
-(Lalalaa)
-
-Chirithookum paithalithaa lalalaa ×2
-
-Santhoshathode vannu kooduvin
-Sangeethathode sthuthi paaduvin ×2
-
-Avan mannil mannan raaja rajadhiraajan
-Innee paarin rakshakkaay avan vannu pirannu ×2
-(Goshaalayathil)
-
-Manujarkku bhoovil santhosham nalkaan
-Rakshakanavatharichu ×2
-
-Avan loka paalakan avan loka rakശകൻ
-Avane vaazhthiduvin ×2
-(Goshaalayathil)`
+        ml: `ഗോശാലയതിൽ\n(ലലല)\n\nചിരിതൂകും പൈതലിതാ ×2\n\nസന്തോഷത്തോടെ വന്നു കൂടുവിൻ\nസംഗീതത്തോടെ സ്തുതി പാടുവിൻ ×2`.trim(),
+        en: `Goshaalayathil\n(Lalalaa)\n\nChirithookum paithalithaa lalalaa ×2\n\nSanthoshathode vannu kooduvin\nSangeethathode sthuthi paaduvin ×2`.trim()
       }
     };
 
