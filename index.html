@@ -31,7 +31,6 @@
       align-items: center;
     }
 
-    /* Snow Animation */
     .snow-container {
       position: fixed;
       top: 0;
@@ -76,11 +75,10 @@
       padding: 0;
       flex-direction: column;
       align-items: center;
-      justify-content: space-between;
+      justify-content: flex-start;
     }
     .page.active { display: flex; }
 
-    /* Christmas Lights Header Banner */
     .lights-border {
       height: 10px;
       width: 100%;
@@ -91,12 +89,11 @@
       background-size: 15px 15px;
     }
 
-    /* Top Navigation Header */
     .top-header {
       background: var(--accent-red);
       color: var(--text-white);
       padding: 8px 18px;
-      margin: 5px 0;
+      margin: 10px 15px;
       border-radius: 40px;
       display: flex;
       justify-content: space-between;
@@ -106,7 +103,7 @@
       font-family: 'Cinzel', serif;
       font-weight: 700;
       box-sizing: border-box;
-      width: 90%;
+      width: calc(100% - 30px);
     }
 
     .top-header button {
@@ -121,12 +118,11 @@
       font-size: 11px;
     }
 
-    /* Main Title Section */
     .title-section {
       width: 100%;
       padding: 2px 20px;
       box-sizing: border-box;
-      margin-bottom: 2px;
+      margin-top: 5px;
     }
     .title-sub {
       font-size: 10px;
@@ -145,7 +141,6 @@
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
     }
 
-    /* Home Page Layout */
     #homePage {
       justify-content: flex-start;
       padding: 0;
@@ -155,50 +150,57 @@
       width: 100%;
     }
 
-    /* Poster Container */
     .poster-box {
       width: 100%;
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      max-height: 58vh;
-      margin-bottom: 2px; /* Minimal gap between poster and Santa/Button */
+      max-height: 55vh;
     }
     .poster {
       width: 100%;
-      max-height: 56vh;
-      object-fit: contain; 
+      height: 100%;
+      object-fit: cover; 
       display: block;
     }
 
-    /* Santa Claus Animation Container */
-    .santa-container {
-      height: 50px;
+    /* Santa and Start Button Row */
+    .action-row {
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-top: -10px;
-      margin-bottom: -5px;
-      position: relative;
-      z-index: 2;
-    }
-    .santa-emoji {
-      font-size: 32px;
-      animation: bounceSanta 1.5s infinite ease-in-out;
-      filter: drop-shadow(0 3px 3px rgba(0,0,0,0.5));
-    }
-    @keyframes bounceSanta {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-8px); }
+      gap: 15px;
+      margin-top: 15px;
+      margin-bottom: 15px;
+      padding: 0 20px;
+      width: 100%;
+      box-sizing: border-box;
     }
 
-    /* Start Button */
+    .santa-container {
+      position: relative;
+      width: 50px;
+      height: 60px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .santa-emoji {
+      font-size: 38px;
+      animation: pointSanta 2s infinite ease-in-out;
+      transform-origin: bottom center;
+    }
+    @keyframes pointSanta {
+      0%, 100% { transform: rotate(0deg) translateX(0); }
+      50% { transform: rotate(-15deg) translateX(-5px); }
+    }
+
     .btn-start {
       background: linear-gradient(135deg, #d4af37, #b8860b);
       color: #0d0600;
       border: 2px solid #fff;
-      padding: 14px 45px;
+      padding: 14px 35px;
       font-family: 'Cinzel', serif;
       font-size: 18px;
       font-weight: 700;
@@ -207,21 +209,17 @@
       text-decoration: none;
       display: inline-block;
       box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
-      margin-top: 5px;
-      margin-bottom: 10px;
     }
     .btn-start:hover {
       transform: scale(1.03);
       filter: brightness(1.1);
     }
 
-    /* Index Page Layout */
     #indexPage {
       justify-content: flex-start;
       padding: 10px 20px;
     }
 
-    /* Search Bar */
     .search-container {
       margin: 10px 0;
       width: 100%;
@@ -239,7 +237,6 @@
       text-align: center;
     }
 
-    /* Section Divider */
     .divider {
       color: var(--accent-gold);
       font-family: 'Cinzel', serif;
@@ -249,7 +246,6 @@
       width: 100%;
     }
 
-    /* Song List */
     ul { list-style: none; padding: 0; margin: 0; width: 100%; flex-grow: 1; }
     li {
       background: #fcf8ee;
@@ -294,7 +290,6 @@
     }
     .heart-btn.liked { color: #ff1a3c; }
 
-    /* Lyrics Page Styling */
     #lyricsPage {
       justify-content: flex-start;
       padding: 10px 20px;
@@ -391,7 +386,7 @@
     }
     .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
-    .footer { font-family: 'Cinzel', serif; font-size: 9px; color: var(--accent-gold); width: 100%; padding-bottom: 5px; margin-top: auto; }
+    .footer { font-family: 'Cinzel', serif; font-size: 9px; color: var(--accent-gold); width: 100%; padding-bottom: 10px; margin-top: auto; }
   </style>
 </head>
 <body>
@@ -419,12 +414,13 @@
         <h1 class="main-title">Christmas Carol 2026</h1>
       </div>
 
-      <div class="santa-container">
-        <span class="santa-emoji">🎅</span>
-      </div>
-
-      <div>
-        <button class="btn-start" onclick="showPage('indexPage')">START ></button>
+      <div class="action-row">
+        <div class="santa-container">
+          <span class="santa-emoji">🎅</span>
+        </div>
+        <div>
+          <button class="btn-start" onclick="showPage('indexPage')">START ></button>
+        </div>
       </div>
 
       <div class="footer">★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★</div>
