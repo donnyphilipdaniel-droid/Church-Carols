@@ -58,30 +58,32 @@
       z-index: 1;
       width: 100%;
       max-width: 480px;
-      min-height: 100vh;
+      height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: flex-start;
+      justify-content: space-between;
       box-sizing: border-box;
       text-align: center;
+      padding: 10px 0;
     }
 
     .page { 
       display: none; 
       width: 100%;
-      min-height: 100vh;
+      height: 100%;
       box-sizing: border-box;
       padding: 0;
       flex-direction: column;
       align-items: center;
       justify-content: space-between;
+      overflow: hidden;
     }
     .page.active { display: flex; }
 
     /* Christmas Lights Header Banner */
     .lights-border {
-      height: 12px;
+      height: 10px;
       width: 100%;
       background-image: radial-gradient(circle, #ff0055 30%, transparent 31%),
                         radial-gradient(circle, #00ffaa 30%, transparent 31%),
@@ -94,8 +96,8 @@
     .top-header {
       background: var(--accent-red);
       color: var(--text-white);
-      padding: 10px 20px;
-      margin: 10px 0;
+      padding: 6px 16px;
+      margin: 6px 0;
       border-radius: 40px;
       display: flex;
       justify-content: space-between;
@@ -112,32 +114,32 @@
       background: rgba(0,0,0,0.3);
       border: 1px solid var(--accent-gold);
       color: var(--text-gold);
-      padding: 5px 12px;
-      border-radius: 15px;
+      padding: 3px 10px;
+      border-radius: 12px;
       cursor: pointer;
       font-family: inherit;
       font-weight: 600;
-      font-size: 12px;
+      font-size: 11px;
     }
 
     /* Main Title Section */
     .title-section {
       width: 100%;
-      padding: 5px 20px;
+      padding: 2px 20px;
       box-sizing: border-box;
     }
     .title-sub {
-      font-size: 11px;
+      font-size: 10px;
       color: var(--accent-gold);
       text-transform: uppercase;
-      letter-spacing: 1.5px;
-      margin-bottom: 3px;
+      letter-spacing: 1.2px;
+      margin-bottom: 2px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
     .main-title {
       font-family: 'Cinzel', serif;
-      font-size: 24px;
+      font-size: 18px;
       color: #ffd700;
       margin: 0;
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
@@ -145,7 +147,7 @@
 
     /* Home Page Layout */
     #homePage {
-      justify-content: flex-start;
+      justify-content: space-between;
       padding: 0;
       width: 100%;
     }
@@ -153,18 +155,20 @@
       width: 100%;
     }
 
-    /* Edge to Edge Poster */
+    /* Compact Poster Container to fit all elements */
     .poster-box {
       width: 100%;
+      max-height: 48vh; /* Limits image height so button always fits */
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
+      background: rgba(10, 23, 46, 0.4);
     }
     .poster {
       width: 100%;
-      height: auto;
-      object-fit: cover;
+      max-height: 48vh;
+      object-fit: contain; /* Keeps entire image visible without cropping */
       display: block;
     }
 
@@ -173,19 +177,19 @@
       background: linear-gradient(135deg, #d4af37, #b8860b);
       color: #0d0600;
       border: 2px solid #fff;
-      padding: 14px 45px;
+      padding: 12px 35px;
       font-family: 'Cinzel', serif;
-      font-size: 18px;
+      font-size: 15px;
       font-weight: 700;
       border-radius: 35px;
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
       box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
-      margin: 20px 0;
+      margin: 8px 0;
     }
     .btn-start:hover {
-      transform: scale(1.05);
+      transform: scale(1.02);
       background: #ffd700;
     }
 
@@ -193,22 +197,23 @@
     #indexPage {
       justify-content: flex-start;
       padding: 10px 20px;
+      overflow-y: auto;
     }
 
     /* Search Bar */
     .search-container {
-      margin: 15px 0;
+      margin: 10px 0;
       width: 100%;
     }
     .search-box {
       width: 100%;
-      padding: 12px 15px;
+      padding: 10px 15px;
       border-radius: 30px;
       border: 1.5px solid var(--accent-gold);
       background: rgba(10, 23, 46, 0.9);
       color: var(--text-white);
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13px;
       box-sizing: border-box;
       text-align: center;
     }
@@ -217,9 +222,9 @@
     .divider {
       color: var(--accent-gold);
       font-family: 'Cinzel', serif;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
-      margin: 10px 0;
+      margin: 8px 0;
       width: 100%;
     }
 
@@ -230,8 +235,8 @@
       color: #2c1e14;
       border: 2px solid var(--accent-gold);
       border-radius: 16px;
-      margin: 12px 0;
-      padding: 10px 15px;
+      margin: 10px 0;
+      padding: 8px 12px;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -240,13 +245,13 @@
     }
 
     .ornament {
-      width: 40px;
-      height: 40px;
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
+      font-size: 18px;
       color: #fff;
       border: 1.5px solid rgba(255,255,255,0.4);
       flex-shrink: 0;
@@ -258,13 +263,13 @@
     .song-info {
       text-align: left;
       flex-grow: 1;
-      margin: 0 12px;
+      margin: 0 10px;
     }
-    .song-title-en { font-weight: 700; font-size: 15px; color: #7a0000; }
-    .song-title-ml { font-family: 'Noto Serif Malayalam', serif; font-size: 14px; color: #3b2c1e; }
+    .song-title-en { font-weight: 700; font-size: 14px; color: #7a0000; }
+    .song-title-ml { font-family: 'Noto Serif Malayalam', serif; font-size: 13px; color: #3b2c1e; }
 
     .heart-btn {
-      background: none; border: none; font-size: 20px; cursor: pointer; color: #d1cbc0;
+      background: none; border: none; font-size: 18px; cursor: pointer; color: #d1cbc0;
     }
     .heart-btn.liked { color: #ff1a3c; }
 
@@ -277,15 +282,15 @@
       display: flex;
       justify-content: center;
       width: 100%;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
     .song-badge {
       background: var(--accent-red);
       color: var(--accent-gold);
       border: 1px solid var(--accent-gold);
-      padding: 4px 14px;
+      padding: 3px 12px;
       border-radius: 15px;
-      font-size: 12px;
+      font-size: 11px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
@@ -296,17 +301,17 @@
       padding: 4px;
       border-radius: 30px;
       border: 1px solid var(--accent-gold);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       width: 100%;
     }
     .tab-btn {
       flex: 1;
-      padding: 8px;
+      padding: 6px;
       border: none;
       background: transparent;
       color: var(--text-gold);
       font-weight: 700;
-      font-size: 13px;
+      font-size: 12px;
       border-radius: 25px;
       cursor: pointer;
     }
@@ -324,48 +329,48 @@
         -45deg, #b81d24, #b81d24 10px, #ffffff 10px, #ffffff 20px, #008037 20px, #008037 30px, #ffffff 30px, #ffffff 40px
       ) 8;
       border-radius: 15px;
-      padding: 20px 15px 15px;
+      padding: 16px 15px 10px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.5);
       flex-grow: 1;
       width: 100%;
       overflow-y: auto;
       box-sizing: border-box;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .frame-top-star {
       position: absolute;
-      top: -16px;
+      top: -14px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 24px;
+      font-size: 20px;
       color: #ffd700;
       text-shadow: 0 1px 2px rgba(0,0,0,0.5);
     }
 
     .bracket-highlight { color: #cc0000; font-weight: 700; }
-    .repeat-badge { background-color: #007a3e; color: #fff; padding: 1px 6px; border-radius: 6px; font-size: 0.8em; font-weight: 700; }
+    .repeat-badge { background-color: #007a3e; color: #fff; padding: 1px 5px; border-radius: 6px; font-size: 0.8em; font-weight: 700; }
 
     .song-title-display {
       font-family: 'Cinzel', serif;
-      font-size: 18px;
+      font-size: 16px;
       color: #8b0000;
       margin: 0;
     }
     .song-subtitle-display {
-      font-size: 11px; color: #666; margin-bottom: 8px; text-transform: uppercase;
+      font-size: 10px; color: #666; margin-bottom: 5px; text-transform: uppercase;
     }
 
-    .lyrics-content { width: 100%; text-align: center; white-space: pre-wrap; line-height: 1.8; font-size: 15px; }
+    .lyrics-content { width: 100%; text-align: center; white-space: pre-wrap; line-height: 1.8; font-size: 14px; }
 
-    .navigation-buttons { display: flex; gap: 10px; width: 100%; margin-top: auto; }
+    .navigation-buttons { display: flex; gap: 8px; width: 100%; margin-top: auto; }
     .nav-btn {
-      flex: 1; padding: 10px; border-radius: 20px; border: 1px solid var(--accent-gold);
-      background: var(--accent-red); color: var(--text-gold); font-weight: 700; font-size: 13px; cursor: pointer;
+      flex: 1; padding: 8px; border-radius: 20px; border: 1px solid var(--accent-gold);
+      background: var(--accent-red); color: var(--text-gold); font-weight: 700; font-size: 12px; cursor: pointer;
     }
     .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
-    .footer { font-family: 'Cinzel', serif; font-size: 10px; color: var(--accent-gold); width: 100%; margin-top: 15px; }
+    .footer { font-family: 'Cinzel', serif; font-size: 9px; color: var(--accent-gold); width: 100%; padding-bottom: 5px; }
   </style>
 </head>
 <body>
@@ -401,7 +406,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('homePage')">← Home</button>
-        <span style="font-family: 'Cinzel', serif; font-size: 16px; color: #ffd700;">Song Index</span>
+        <span style="font-family: 'Cinzel', serif; font-size: 15px; color: #ffd700;">Song Index</span>
         <span>3 Songs</span>
       </div>
 
@@ -446,7 +451,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('indexPage')">← Index</button>
-        <span id="navSongNo" style="font-size: 12px; font-weight: bold;">Song</span>
+        <span id="navSongNo" style="font-size: 11px; font-weight: bold;">Song</span>
         <button onclick="showPage('homePage')">Home</button>
       </div>
 
