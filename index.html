@@ -24,13 +24,14 @@
       margin: 0;
       padding: 0;
       width: 100%;
-      min-height: 100vh;
-      overflow: hidden; /* Prevent body scroll */
+      height: 100vh;
+      overflow: hidden;
       display: flex;
       justify-content: center;
       align-items: center;
     }
 
+    /* Snow Animation */
     .snow-container {
       position: fixed;
       top: 0;
@@ -56,12 +57,12 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-width: 480px;
+      max-width: 450px;
       height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: flex-start;
+      justify-content: space-between;
       box-sizing: border-box;
       padding: 0;
       overflow: hidden;
@@ -75,12 +76,14 @@
       padding: 0;
       flex-direction: column;
       align-items: center;
-      justify-content: flex-start;
+      justify-content: space-between;
+      overflow: hidden;
     }
     .page.active { display: flex; }
 
+    /* Christmas Lights Header Banner */
     .lights-border {
-      height: 8px;
+      height: 6px;
       width: 100%;
       background-image: radial-gradient(circle, #ff0055 30%, transparent 31%),
                         radial-gradient(circle, #00ffaa 30%, transparent 31%),
@@ -90,21 +93,21 @@
       flex-shrink: 0;
     }
 
+    /* Top Navigation Header */
     .top-header {
       background: var(--accent-red);
       color: var(--text-white);
-      padding: 6px 16px;
-      margin: 8px 15px;
+      padding: 5px 12px;
+      margin-top: 4px;
       border-radius: 40px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border: 1.5px solid var(--accent-gold);
-      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      border: 1px solid var(--accent-gold);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
       font-family: 'Cinzel', serif;
       font-weight: 700;
-      box-sizing: border-box;
-      width: calc(100% - 30px);
+      width: calc(100% - 24px);
       flex-shrink: 0;
     }
 
@@ -112,69 +115,60 @@
       background: rgba(0,0,0,0.3);
       border: 1px solid var(--accent-gold);
       color: var(--text-gold);
-      padding: 3px 10px;
-      border-radius: 12px;
+      padding: 2px 8px;
+      border-radius: 10px;
       cursor: pointer;
       font-family: inherit;
       font-weight: 600;
-      font-size: 11px;
+      font-size: 9px;
+    }
+
+    /* Home Page Layout */
+    #homePage {
+      height: 100%;
+      justify-content: flex-start;
+      gap: 2px;
+    }
+
+    /* Strict Flex-based Poster Container */
+    .poster-box {
+      width: 100%;
+      flex-grow: 1; /* Occupies available space dynamically */
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1px 0;
+      flex-shrink: 0;
+    }
+    .poster {
+      width: 100%;
+      height: auto;
+      max-height: 52vh; /* Ensures it never pushes content off screen */
+      object-fit: contain; 
+      display: block;
     }
 
     .title-section {
       width: 100%;
-      padding: 2px 20px;
+      padding: 2px 10px;
       box-sizing: border-box;
-      margin-top: 2px;
       flex-shrink: 0;
     }
     .title-sub {
-      font-size: 9px;
+      font-size: 8px;
       color: var(--accent-gold);
       text-transform: uppercase;
-      letter-spacing: 1.2px;
-      margin-bottom: 2px;
+      letter-spacing: 1px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
     .main-title {
       font-family: 'Cinzel', serif;
-      font-size: 16px;
+      font-size: 14px;
       color: #ffd700;
-      margin: 0;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.8);
-    }
-
-    #homePage {
-      justify-content: flex-start;
-      padding: 0;
-      width: 100%;
-      height: 100%;
-      box-sizing: border-box;
-    }
-    .home-top {
-      width: 100%;
-      flex-shrink: 0;
-    }
-
-    /* Fixed height box for the poster to ensure it fits in screen */
-    .poster-box {
-      width: 100%;
-      flex-grow: 1;
-      max-height: 48vh; 
-      min-height: 250px;
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(10, 23, 46, 0.4);
-    }
-    .poster {
-      max-width: 100%;
-      max-height: 100%;
-      width: auto;
-      height: auto;
-      object-fit: contain; 
-      display: block;
+      margin: 1px 0;
+      text-shadow: 0 1px 8px rgba(0,0,0,0.8);
     }
 
     /* Santa and Start Button Row */
@@ -182,81 +176,81 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 12px;
-      margin-top: 10px;
-      margin-bottom: auto;
+      gap: 10px;
       padding: 0 20px;
       width: 100%;
       box-sizing: border-box;
       flex-shrink: 0;
+      margin-bottom: 2px;
     }
 
     .santa-container {
       position: relative;
-      width: 45px;
-      height: 55px;
+      width: 38px;
+      height: 48px;
       display: flex;
       align-items: flex-end;
       justify-content: center;
     }
     .santa-emoji {
-      font-size: 34px;
+      font-size: 30px;
       animation: pointSanta 2s infinite ease-in-out;
       transform-origin: bottom center;
     }
     @keyframes pointSanta {
       0%, 100% { transform: rotate(0deg) translateX(0); }
-      50% { transform: rotate(-15deg) translateX(-5px); }
+      50% { transform: rotate(-15deg) translateX(-4px); }
     }
 
     .btn-start {
       background: linear-gradient(135deg, #d4af37, #b8860b);
       color: #0d0600;
       border: 2px solid #fff;
-      padding: 12px 30px;
+      padding: 8px 22px;
       font-family: 'Cinzel', serif;
-      font-size: 16px;
+      font-size: 14px;
       font-weight: 700;
-      border-radius: 35px;
+      border-radius: 30px;
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
-      box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+      box-shadow: 0 4px 10px rgba(212, 175, 55, 0.4);
     }
     .btn-start:hover {
-      transform: scale(1.03);
+      transform: scale(1.02);
       filter: brightness(1.1);
     }
 
     .footer { 
       font-family: 'Cinzel', serif; 
-      font-size: 8px; 
+      font-size: 7px; 
       color: var(--accent-gold); 
       width: 100%; 
-      padding-bottom: 5px; 
-      margin-top: auto;
+      padding-bottom: 4px; 
       flex-shrink: 0;
+      text-align: center;
     }
 
+    /* Index Page Layout */
     #indexPage {
       justify-content: flex-start;
-      padding: 10px 20px;
+      padding: 8px 15px;
       overflow-y: auto;
     }
 
     .search-container {
-      margin: 8px 0;
+      margin: 4px 0;
       width: 100%;
     }
     .search-box {
       width: 100%;
-      padding: 8px 15px;
-      border-radius: 30px;
-      border: 1.5px solid var(--accent-gold);
+      padding: 6px 12px;
+      border-radius: 25px;
+      border: 1px solid var(--accent-gold);
       background: rgba(10, 23, 46, 0.9);
       color: var(--text-white);
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11px;
       box-sizing: border-box;
       text-align: center;
     }
@@ -264,9 +258,9 @@
     .divider {
       color: var(--accent-gold);
       font-family: 'Cinzel', serif;
-      font-size: 12px;
+      font-size: 10px;
       font-weight: 700;
-      margin: 6px 0;
+      margin: 4px 0;
       width: 100%;
     }
 
@@ -274,27 +268,27 @@
     li {
       background: #fcf8ee;
       color: #2c1e14;
-      border: 2px solid var(--accent-gold);
-      border-radius: 14px;
-      margin: 8px 0;
-      padding: 7px 12px;
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 12px;
+      margin: 6px 0;
+      padding: 5px 10px;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
     }
 
     .ornament {
-      width: 32px;
-      height: 32px;
+      width: 28px;
+      height: 28px;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 16px;
+      font-size: 14px;
       color: #fff;
-      border: 1.5px solid rgba(255,255,255,0.4);
+      border: 1px solid rgba(255,255,255,0.4);
       flex-shrink: 0;
     }
     .ornament.red { background: linear-gradient(135deg, #cc0000, #880000); }
@@ -304,33 +298,34 @@
     .song-info {
       text-align: left;
       flex-grow: 1;
-      margin: 0 10px;
+      margin: 0 8px;
     }
-    .song-title-en { font-weight: 700; font-size: 13px; color: #7a0000; }
-    .song-title-ml { font-family: 'Noto Serif Malayalam', serif; font-size: 12px; color: #3b2c1e; }
+    .song-title-en { font-weight: 700; font-size: 12px; color: #7a0000; }
+    .song-title-ml { font-family: 'Noto Serif Malayalam', serif; font-size: 10px; color: #3b2c1e; }
 
     .heart-btn {
-      background: none; border: none; font-size: 16px; cursor: pointer; color: #d1cbc0;
+      background: none; border: none; font-size: 14px; cursor: pointer; color: #d1cbc0;
     }
     .heart-btn.liked { color: #ff1a3c; }
 
+    /* Lyrics Page */
     #lyricsPage {
       justify-content: flex-start;
-      padding: 8px 20px;
+      padding: 4px 15px;
     }
     .lyrics-header {
       display: flex;
       justify-content: center;
       width: 100%;
-      margin-bottom: 6px;
+      margin-bottom: 2px;
     }
     .song-badge {
       background: var(--accent-red);
       color: var(--accent-gold);
       border: 1px solid var(--accent-gold);
-      padding: 2px 10px;
-      border-radius: 12px;
-      font-size: 10px;
+      padding: 2px 8px;
+      border-radius: 8px;
+      font-size: 8px;
       font-family: 'Cinzel', serif;
       font-weight: 700;
     }
@@ -338,21 +333,21 @@
     .tabs-container {
       display: flex;
       background: var(--accent-red);
-      padding: 3px;
-      border-radius: 25px;
+      padding: 2px;
+      border-radius: 15px;
       border: 1px solid var(--accent-gold);
-      margin-bottom: 6px;
+      margin-bottom: 4px;
       width: 100%;
     }
     .tab-btn {
       flex: 1;
-      padding: 5px;
+      padding: 3px;
       border: none;
       background: transparent;
       color: var(--text-gold);
       font-weight: 700;
-      font-size: 11px;
-      border-radius: 20px;
+      font-size: 9px;
+      border-radius: 12px;
       cursor: pointer;
     }
     .tab-btn.active {
@@ -364,49 +359,49 @@
       position: relative;
       background: #fdfaf3;
       color: #2a1f10;
-      border: 5px solid;
+      border: 3px solid;
       border-image: repeating-linear-gradient(
-        -45deg, #b81d24, #b81d24 8px, #ffffff 8px, #ffffff 16px, #008037 16px, #008037 24px, #ffffff 24px, #ffffff 32px
+        -45deg, #b81d24, #b81d24 6px, #ffffff 6px, #ffffff 12px, #008037 12px, #008037 18px, #ffffff 18px, #ffffff 24px
       ) 6;
-      border-radius: 12px;
-      padding: 12px 12px 6px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      border-radius: 8px;
+      padding: 8px 8px 2px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.5);
       flex-grow: 1;
       width: 100%;
       overflow-y: auto;
       box-sizing: border-box;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
     }
 
     .frame-top-star {
       position: absolute;
-      top: -12px;
+      top: -8px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 18px;
+      font-size: 14px;
       color: #ffd700;
       text-shadow: 0 1px 2px rgba(0,0,0,0.5);
     }
 
     .bracket-highlight { color: #cc0000; font-weight: 700; }
-    .repeat-badge { background-color: #007a3e; color: #fff; padding: 1px 4px; border-radius: 5px; font-size: 0.75em; font-weight: 700; }
+    .repeat-badge { background-color: #007a3e; color: #fff; padding: 1px 3px; border-radius: 4px; font-size: 0.65em; font-weight: 700; }
 
     .song-title-display {
       font-family: 'Cinzel', serif;
-      font-size: 15px;
+      font-size: 13px;
       color: #8b0000;
       margin: 0;
     }
     .song-subtitle-display {
-      font-size: 9px; color: #666; margin-bottom: 4px; text-transform: uppercase;
+      font-size: 7px; color: #666; margin-bottom: 2px; text-transform: uppercase;
     }
 
-    .lyrics-content { width: 100%; text-align: center; white-space: pre-wrap; line-height: 1.6; font-size: 13px; }
+    .lyrics-content { width: 100%; text-align: center; white-space: pre-wrap; line-height: 1.4; font-size: 11px; }
 
-    .navigation-buttons { display: flex; gap: 6px; width: 100%; margin-top: auto; }
+    .navigation-buttons { display: flex; gap: 4px; width: 100%; margin-top: auto; }
     .nav-btn {
-      flex: 1; padding: 7px; border-radius: 16px; border: 1px solid var(--accent-gold);
-      background: var(--accent-red); color: var(--text-gold); font-weight: 700; font-size: 11px; cursor: pointer;
+      flex: 1; padding: 4px; border-radius: 10px; border: 1px solid var(--accent-gold);
+      background: var(--accent-red); color: var(--text-gold); font-weight: 700; font-size: 9px; cursor: pointer;
     }
     .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
   </style>
@@ -419,14 +414,14 @@
 
     <!-- HOME PAGE -->
     <div id="homePage" class="page active">
-      <div class="home-top">
-        <div class="lights-border"></div>
-        <div class="top-header">
-          <span>🎄 Christmas Special</span>
-          <span>Carol 2026</span>
-        </div>
+      <div class="lights-border"></div>
+      
+      <div class="top-header">
+        <span>🎄 Christmas Special</span>
+        <span>Carol 2026</span>
       </div>
 
+      <!-- Poster Box constrained to prevent cropping -->
       <div class="poster-box">
         <img src="kayamkulamchurch.png" alt="Christmas Poster" class="poster">
       </div>
@@ -453,7 +448,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('homePage')">← Home</button>
-        <span style="font-family: 'Cinzel', serif; font-size: 14px; color: #ffd700;">Song Index</span>
+        <span style="font-family: 'Cinzel', serif; font-size: 12px; color: #ffd700;">Song Index</span>
         <span>3 Songs</span>
       </div>
 
@@ -498,7 +493,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('indexPage')">← Index</button>
-        <span id="navSongNo" style="font-size: 10px; font-weight: bold;">Song</span>
+        <span id="navSongNo" style="font-size: 8px; font-weight: bold;">Song</span>
         <button onclick="showPage('homePage')">Home</button>
       </div>
 
