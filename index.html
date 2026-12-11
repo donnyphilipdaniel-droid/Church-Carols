@@ -31,7 +31,6 @@
       align-items: center;
     }
 
-    /* Snow Animation */
     .snow-container {
       position: fixed;
       top: 0;
@@ -62,7 +61,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: space-between;
+      justify-content: flex-start;
       box-sizing: border-box;
       padding: 0;
       overflow: hidden;
@@ -81,7 +80,6 @@
     }
     .page.active { display: flex; }
 
-    /* Christmas Lights Header Banner */
     .lights-border {
       height: 6px;
       width: 100%;
@@ -93,7 +91,6 @@
       flex-shrink: 0;
     }
 
-    /* Top Navigation Header */
     .top-header {
       background: var(--accent-red);
       color: var(--text-white);
@@ -123,17 +120,15 @@
       font-size: 9px;
     }
 
-    /* Home Page Layout */
     #homePage {
       height: 100%;
       justify-content: flex-start;
       gap: 2px;
     }
 
-    /* Strict Flex-based Poster Container */
     .poster-box {
       width: 100%;
-      flex-grow: 1; /* Occupies available space dynamically */
+      flex-grow: 1;
       min-height: 0;
       display: flex;
       align-items: center;
@@ -144,7 +139,7 @@
     .poster {
       width: 100%;
       height: auto;
-      max-height: 52vh; /* Ensures it never pushes content off screen */
+      max-height: 54vh;
       object-fit: contain; 
       display: block;
     }
@@ -171,7 +166,6 @@
       text-shadow: 0 1px 8px rgba(0,0,0,0.8);
     }
 
-    /* Santa and Start Button Row */
     .action-row {
       display: flex;
       align-items: center;
@@ -231,7 +225,6 @@
       text-align: center;
     }
 
-    /* Index Page Layout */
     #indexPage {
       justify-content: flex-start;
       padding: 8px 15px;
@@ -308,7 +301,6 @@
     }
     .heart-btn.liked { color: #ff1a3c; }
 
-    /* Lyrics Page */
     #lyricsPage {
       justify-content: flex-start;
       padding: 4px 15px;
@@ -421,7 +413,6 @@
         <span>Carol 2026</span>
       </div>
 
-      <!-- Poster Box constrained to prevent cropping -->
       <div class="poster-box">
         <img src="kayamkulamchurch.png" alt="Christmas Poster" class="poster">
       </div>
