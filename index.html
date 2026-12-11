@@ -56,17 +56,26 @@
       z-index: 1;
       width: 100%;
       max-width: 480px;
-      padding: 15px 20px 50px;
       box-sizing: border-box;
       text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
-    .page { display: none; }
+    .page { 
+      display: none; 
+      width: 100%;
+      max-width: 480px;
+      padding: 0 20px 30px;
+      box-sizing: border-box;
+    }
     .page.active { display: block; }
 
     /* Christmas Lights Header Banner */
     .lights-border {
       height: 20px;
+      width: 100%;
       background-image: radial-gradient(circle, #ff0055 30%, transparent 31%),
                         radial-gradient(circle, #00ffaa 30%, transparent 31%),
                         radial-gradient(circle, #ffcc00 30%, transparent 31%),
@@ -85,12 +94,15 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 20px;
+      margin-top: 15px;
+      margin-bottom: 15px;
       border: 2px solid var(--accent-gold);
       box-shadow: 0 4px 15px rgba(0,0,0,0.6);
       font-family: 'Cinzel', serif;
       font-weight: 700;
       letter-spacing: 0.5px;
+      box-sizing: border-box;
+      width: 100%;
     }
 
     .top-header button {
@@ -115,7 +127,7 @@
       margin: 10px 0;
     }
     .title-sub {
-      font-size: 13px;
+      font-size: 12px;
       color: var(--accent-gold);
       text-transform: uppercase;
       letter-spacing: 2px;
@@ -125,7 +137,7 @@
     }
     .main-title {
       font-family: 'Cinzel', serif;
-      font-size: 24px;
+      font-size: 22px;
       color: #ffd700;
       margin: 0;
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
@@ -136,30 +148,35 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      justify-content: center;
+      justify-content: flex-start;
       align-items: center;
-      padding: 10px 0;
+      padding: 0 20px 20px;
       box-sizing: border-box;
     }
 
     /* Poster Container */
     .poster-box {
       background: rgba(10, 23, 46, 0.6);
-      padding: 8px;
+      padding: 6px;
       border-radius: 20px;
       border: 2px solid var(--accent-gold);
       box-shadow: 0 8px 30px rgba(0,0,0,0.7), inset 0 0 10px rgba(212, 175, 55, 0.2);
-      margin: 15px 0;
-      width: 100%;
-      max-width: 380px;
+      margin: 10px 0;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      max-height: 48vh;
+      box-sizing: border-box;
     }
     .poster {
-      width: 100%;
-      max-height: 42vh;
+      max-height: 45vh;
+      width: auto;
+      max-width: 100%;
       object-fit: contain;
       border-radius: 15px;
       display: block;
-      margin: 0 auto;
     }
 
     /* Start Button */
@@ -178,6 +195,7 @@
       box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
       transition: all 0.3s;
       margin-top: 10px;
+      margin-bottom: auto;
     }
     .btn-start:hover {
       transform: scale(1.05);
@@ -189,6 +207,7 @@
     .search-container {
       position: relative;
       margin-bottom: 20px;
+      width: 100%;
     }
     .search-box {
       width: 100%;
@@ -214,7 +233,7 @@
       align-items: center;
       justify-content: center;
       gap: 12px;
-      margin: 20px 0 10px;
+      margin: 15px 0 10px;
       color: var(--accent-gold);
       font-family: 'Cinzel', serif;
       font-size: 15px;
@@ -226,7 +245,7 @@
     }
 
     /* Song List */
-    ul { list-style: none; padding: 0; margin-bottom: 25px; }
+    ul { list-style: none; padding: 0; margin-bottom: 25px; width: 100%; }
     li {
       background: #fcf8ee;
       color: #2c1e14;
@@ -380,7 +399,6 @@
       margin-bottom: 20px;
     }
 
-    /* Inner Border Star Decoration */
     .frame-top-star {
       position: absolute;
       top: -20px;
@@ -391,7 +409,6 @@
       filter: drop-shadow(0 2px 4px rgba(0,0,0,0.7));
     }
 
-    /* Inner Border Corner Decoration */
     .frame-corner {
       position: absolute;
       width: 35px;
@@ -463,6 +480,7 @@
       display: flex;
       justify-content: space-between;
       gap: 12px;
+      width: 100%;
     }
     .nav-btn.secondary {
       flex: 1;
@@ -507,24 +525,24 @@
     <!-- HOME PAGE -->
     <div id="homePage" class="page active">
       <div class="lights-border"></div>
-      <div class="top-header" style="width: 100%; max-width: 380px; box-sizing: border-box;">
+      <div class="top-header">
         <span>🎄 Christmas Special</span>
         <span>Carol 2026</span>
       </div>
 
       <div class="title-section">
-        <div class="title-sub">St. Ignatius JSO Church • K R Puram</div>
+        <div class="title-sub">Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam</div>
         <h1 class="main-title">Christmas Carol 2026</h1>
       </div>
 
       <div class="poster-box">
-        <img src="IMG.5888.png" alt="Christmas Poster" class="poster">
+        <img src="kayamkulamchurch.png" alt="Christmas Poster" class="poster">
       </div>
 
       <button class="btn-start" onclick="showPage('indexPage')">തുടങ്ങാം / Start</button>
 
       <div class="footer">
-        ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
+        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
       </div>
     </div>
 
@@ -573,7 +591,7 @@
       </ul>
 
       <div class="footer">
-        ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
+        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
       </div>
     </div>
 
@@ -616,7 +634,7 @@
       </div>
 
       <div class="footer">
-        ★ St. Ignatius JSO Church • K R Puram • Christmas Carol House Visit 2026 ★
+        ★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★
       </div>
     </div>
 
@@ -832,7 +850,6 @@ Avane vaazhthiduvin ×2
       document.getElementById('tab-ml').innerHTML = processLyrics(song.ml);
       document.getElementById('tab-en').innerHTML = processLyrics(song.en);
       
-      // Update Navigation Buttons
       document.getElementById('prevBtn').disabled = (currentSongIndex === 0);
       document.getElementById('nextBtn').disabled = (currentSongIndex === songsKeys.length - 1);
 
