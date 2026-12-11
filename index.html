@@ -23,8 +23,8 @@
       color: var(--text-white);
       margin: 0;
       padding: 0;
-      min-height: 100vh;
-      overflow-x: hidden;
+      height: 100vh;
+      overflow: hidden;
       display: flex;
       justify-content: center;
       align-items: center;
@@ -57,32 +57,38 @@
       z-index: 1;
       width: 100%;
       max-width: 450px;
-      padding: 10px;
-      box-sizing: border-box;
-      text-align: center;
+      height: 98vh;
       display: flex;
       flex-direction: column;
       align-items: center;
+      justify-content: center;
+      padding: 5px;
+      box-sizing: border-box;
+      text-align: center;
     }
 
     .page { 
       display: none; 
       width: 100%;
+      height: 96vh;
       box-sizing: border-box;
       padding: 10px 15px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      overflow-y: auto;
     }
-    .page.active { display: block; }
+    .page.active { display: flex; }
 
     /* Christmas Lights Header Banner */
     .lights-border {
-      height: 15px;
+      height: 12px;
       width: 100%;
       background-image: radial-gradient(circle, #ff0055 30%, transparent 31%),
                         radial-gradient(circle, #00ffaa 30%, transparent 31%),
                         radial-gradient(circle, #ffcc00 30%, transparent 31%),
                         radial-gradient(circle, #0088ff 30%, transparent 31%);
       background-size: 15px 15px;
-      margin-bottom: 5px;
     }
 
     /* Top Navigation Header */
@@ -94,7 +100,6 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 10px;
       border: 1.5px solid var(--accent-gold);
       box-shadow: 0 4px 10px rgba(0,0,0,0.5);
       font-family: 'Cinzel', serif;
@@ -117,10 +122,10 @@
 
     /* Main Title Section */
     .title-section {
-      margin-bottom: 10px;
+      margin: 5px 0;
     }
     .title-sub {
-      font-size: 11px;
+      font-size: 10px;
       color: var(--accent-gold);
       text-transform: uppercase;
       letter-spacing: 1.5px;
@@ -130,7 +135,7 @@
     }
     .main-title {
       font-family: 'Cinzel', serif;
-      font-size: 22px;
+      font-size: 20px;
       color: #ffd700;
       margin: 0;
       text-shadow: 0 2px 10px rgba(0,0,0,0.8);
@@ -138,13 +143,8 @@
 
     /* Home Page Layout */
     #homePage {
-      min-height: 95vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      padding: 5px 10px;
-      box-sizing: border-box;
+      justify-content: space-around;
+      padding: 10px;
     }
 
     /* Poster Container */
@@ -157,13 +157,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      max-height: 55vh;
+      max-height: 50vh;
       width: 100%;
       overflow: hidden;
       box-sizing: border-box;
     }
     .poster {
-      max-height: 52vh;
+      max-height: 48vh;
       width: auto;
       max-width: 100%;
       object-fit: contain;
@@ -185,17 +185,20 @@
       text-decoration: none;
       display: inline-block;
       box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
-      margin-top: 10px;
-      margin-bottom: 10px;
     }
     .btn-start:hover {
       transform: scale(1.05);
       background: #ffd700;
     }
 
+    /* Index Page Layout */
+    #indexPage {
+      justify-content: flex-start;
+    }
+
     /* Search Bar */
     .search-container {
-      margin-bottom: 10px;
+      margin: 10px 0;
       width: 100%;
     }
     .search-box {
@@ -217,11 +220,11 @@
       font-family: 'Cinzel', serif;
       font-size: 13px;
       font-weight: 700;
-      margin-bottom: 5px;
+      margin: 5px 0;
     }
 
     /* Song List */
-    ul { list-style: none; padding: 0; margin: 0 0 15px 0; width: 100%; max-height: 58vh; overflow-y: auto; }
+    ul { list-style: none; padding: 0; margin: 0; width: 100%; flex-grow: 1; overflow-y: auto; }
     li {
       background: #fcf8ee;
       color: #2c1e14;
@@ -266,10 +269,14 @@
     .heart-btn.liked { color: #ff1a3c; }
 
     /* Lyrics Page Styling */
+    #lyricsPage {
+      justify-content: flex-start;
+    }
     .lyrics-header {
       display: flex;
       justify-content: center;
-      margin-bottom: 8px;
+      width: 100%;
+      margin-bottom: 5px;
     }
     .song-badge {
       background: var(--accent-red);
@@ -288,7 +295,8 @@
       padding: 4px;
       border-radius: 30px;
       border: 1px solid var(--accent-gold);
-      margin-bottom: 8px;
+      margin-bottom: 5px;
+      width: 100%;
     }
     .tab-btn {
       flex: 1;
@@ -315,20 +323,21 @@
         -45deg, #b81d24, #b81d24 10px, #ffffff 10px, #ffffff 20px, #008037 20px, #008037 30px, #ffffff 30px, #ffffff 40px
       ) 8;
       border-radius: 15px;
-      padding: 20px 15px 15px;
+      padding: 15px 15px 10px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.5);
-      max-height: 55vh;
+      flex-grow: 1;
+      width: 100%;
       overflow-y: auto;
       box-sizing: border-box;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .frame-top-star {
       position: absolute;
-      top: -16px;
+      top: -14px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 22px;
+      font-size: 20px;
       color: #ffd700;
       text-shadow: 0 1px 2px rgba(0,0,0,0.5);
     }
@@ -338,24 +347,24 @@
 
     .song-title-display {
       font-family: 'Cinzel', serif;
-      font-size: 18px;
+      font-size: 16px;
       color: #8b0000;
       margin: 0;
     }
     .song-subtitle-display {
-      font-size: 11px; color: #666; margin-bottom: 8px; text-transform: uppercase;
+      font-size: 10px; color: #666; margin-bottom: 5px; text-transform: uppercase;
     }
 
     .lyrics-content { width: 100%; text-align: center; white-space: pre-wrap; line-height: 1.8; font-size: 14px; }
 
-    .navigation-buttons { display: flex; gap: 8px; width: 100%; }
+    .navigation-buttons { display: flex; gap: 8px; width: 100%; margin-top: auto; }
     .nav-btn {
       flex: 1; padding: 8px; border-radius: 20px; border: 1px solid var(--accent-gold);
       background: var(--accent-red); color: var(--text-gold); font-weight: 700; font-size: 12px; cursor: pointer;
     }
     .nav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
 
-    .footer { font-family: 'Cinzel', serif; font-size: 9px; color: var(--accent-gold); }
+    .footer { font-family: 'Cinzel', serif; font-size: 9px; color: var(--accent-gold); width: 100%; }
   </style>
 </head>
 <body>
@@ -395,7 +404,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('homePage')">← Home</button>
-        <span style="font-family: 'Cinzel', serif; font-size: 16px; color: #ffd700;">Song Index</span>
+        <span style="font-family: 'Cinzel', serif; font-size: 15px; color: #ffd700;">Song Index</span>
         <span>3 Songs</span>
       </div>
 
@@ -440,7 +449,7 @@
       <div class="lights-border"></div>
       <div class="top-header">
         <button onclick="showPage('indexPage')">← Index</button>
-        <span id="navSongNo" style="font-size: 12px; font-weight: bold;">Song</span>
+        <span id="navSongNo" style="font-size: 11px; font-weight: bold;">Song</span>
         <button onclick="showPage('homePage')">Home</button>
       </div>
 
@@ -491,7 +500,6 @@
       document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
       const activePage = document.getElementById(pageId);
       activePage.classList.add('active');
-      window.scrollTo(0, 0);
     }
 
     function toggleHeart(event) {
@@ -564,6 +572,9 @@
 
       switchTab('ml');
       showPage('lyricsPage');
+      
+      // Scroll lyric frame to top
+      document.querySelector('.lyrics-frame').scrollTop = 0;
     }
 
     function prevSong() {
