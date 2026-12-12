@@ -429,7 +429,7 @@
       line-height: 1;
     }
 
-    /* LYRICS PAGE - Screenshot Inspired Styling */
+    /* LYRICS PAGE */
     .lyrics-body {
       width: 100%;
       flex: 1;
@@ -596,26 +596,29 @@
       width: 100%;
       text-align: center;
       white-space: pre-wrap;
-      line-height: 1.95;
-      font-size: 16.5px;
+      line-height: 1.9;
+      font-size: 15.5px;
       color: #23170d;
     }
 
-    .bracket-highlight {
-      color: #a31111;
-      font-weight: 600;
+    .song-summary-text {
+      margin-bottom: 14px;
     }
 
-    .repeat-badge {
-      display: inline-block;
-      background: #1b6e37;
-      color: #ffffff;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 6px;
-      vertical-align: middle;
+    .song-quote-box {
+      background: rgba(212, 175, 55, 0.14);
+      border-left: 3px solid #8B0000;
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 10px 0 14px;
+      font-weight: 600;
+      color: #5e0808;
+    }
+
+    .song-search-note {
+      font-size: 12.5px;
+      color: #5c4938;
+      font-style: italic;
     }
 
     .navigation-buttons {
@@ -866,7 +869,6 @@
           <div class="top-center-star" aria-hidden="true">★</div>
 
           <div class="candy-cane-border">
-            <!-- Top-left & Top-right Holly Accent -->
             <svg class="holly-corner left" width="46" height="46" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M12 24 C8 14, 20 8, 28 16 C34 10, 44 16, 36 26 C44 30, 38 40, 26 34 C18 40, 10 34, 12 24 Z" fill="#1e6f38" stroke="#124722" stroke-width="1.5"/>
               <circle cx="28" cy="26" r="4.5" fill="#c91818"/>
@@ -945,71 +947,109 @@
         index: 1,
         title: "ഇന്നിതാ വിൺ സുതൻ",
         subtitle: "Innithaa Vin Suthan Jaathanaayi",
-        ml: `ഇന്നിതാ വിൺ സുതൻ ജാതനായി കന്യാമേരി തൻ കണ്മണിയായി\n\nഇന്നിതാ വിൺ സുതൻ ജാതനായി കന്യാമേരി തൻ കണ്മണിയായി (2)\n\nചെമ്പക പൂമര കൊമ്പുകളിൽ അമ്പിളി കല നൽ ഊഞ്ഞാലുകെട്ടി (2)\n\nഇമ്പമാം ഗാനങ്ങൾ മൂളി മൂളി, മന്ദ മാരുതന്നൂഞ്ഞാലിലാടി(2)\n\n(ഇന്നിതാ വിൺ)\n\nഉന്നത വീഥിയിൽ അതി മഹത്വം,,മണ്ണിതിൽ മാനവർക്കതി സന്തോഷം (2)\n\nപാതിരാ പക്ഷികൾ പാടീടുമ്പോൾ, പരിപാവന രൂപനുറങ്ങി (2)\n\n(ഇന്നിതാ വിൺ)`.trim(),
-        en: `Innithaa Vin Suthan Jaathanaayi\n\ninnithaa vin suthan jaathanaayi\nkanyaameri than kanmaniyaayi ×2\n\nchempaka poomara kombukalil\nambili kala nal oonjaaluketti ×2\n\nimbamaaya gaanangal mooli mooli\nmanda maaruthanoonjaalilaadi ×2\n\ninnithaa vin suthan jaathanaayi\nkanyaameri than kanmaniyaayi ×2\n\nunnatha veethiyil athi mahathwam\nmannithil maanavarkkathi santhosham ×2\n\npaathiraa pakshikal paadidumbol\nparipaavana roopanurangi ×2`.trim()
+        mlSummary: "കന്യാമറിയത്തിന്റെ പ്രിയ പൈതലായി പിറന്ന സ്വർഗ്ഗീയ പുത്രന്റെ ജനനത്തെ പ്രകീർത്തിക്കുന്ന ക്രിസ്മസ് കരോൾ ഗാനമാണിത്. മന്ദമാരുതനും നിലാവും മാലാഖമാരുടെ സ്തുതിയും ചേർന്ന് സന്തോഷം പകരുന്ന രാവിന്റെ ഭാവമാണ് ഈ ഗാനത്തിൽ നിറഞ്ഞുനിൽക്കുന്നത്.",
+        mlQuote: "ഇന്നിതാ വിൺ സുതൻ ജാതനായി\nകന്യാമേരി തൻ കണ്മണിയായി",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"ഇന്നിതാ വിൺ സുതൻ ജാതനായി\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "A festive Malayalam carol celebrating the birth of the heavenly child to Virgin Mary, evoking gentle night breezes, moonlight, and angelic joy on Christmas night.",
+        enQuote: "Innithaa vin suthan jaathanaayi\nkanyaameri than kanmaniyaayi",
+        enSearch: "You can find the full lyrics by searching for \"Innithaa Vin Suthan Jaathanaayi\" on Google."
       },
       song2: {
         index: 2,
         title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
         subtitle: "Kannum Kannum Kaathirunnu",
-        ml: `കണ്ണും കണ്ണും കാത്തിരുന്നു\n\nകണ്ണും കണ്ണും കാത്തിരുന്നു\n\nമന്നിലൊരു പൈതലിനായി\n\nകാതോടു കാതോരം കേട്ടിരുന്നു\n\nദൈവപുത്രൻ പിറക്കുമെന്ന്\n\nആകാശവീഥിയിൽ മാലാഖാമാരവർ\n\nസ്നേഹത്തിൻ നിറകുടമായ്\n\nതരാട്ടുപാടി ഉറക്കീടുവനായ്\n\nമനതാരിൽ നിനച്ചിരുന്നു (2)\n\nഇത്രനല്ല സ്നേഹത്തെ തന്ന നല്ല നാഥനെ\n\nമെല്ലെ രാവിൽ പാടിസ്‌തുതിക്കാം (2)\n\n(കണ്ണും കണ്ണും കാത്തിരുന്നു)`.trim(),
-        en: `Kannum Kannum Kaathirunnu\n\nkannum kannum kaathirunnu\nmanniloru paithalinaay\nkaathodu kaathoram kettirunnoo\ndaivaputhran pirakkumennu ×2\n(kannum kannum)\n\naakashaveedhiyil maalakhamaaravar\nsnehathin nirakudamaay\nthaaraattu paadi urakkiduvaanaayi\nmanathaaril ninachirunnu ×2\n\nithra nalla snehathe thanna nalla naathane\nmelle raavil paadi sthuthikkaam\n(kannum kannum)\n\njeevante paathayil kaarunyakanavaayi\nkarunaardramalinja dinam\naalolam meetti laalicheeduvanaayi\nkripayil niranjirunnoo ×2\n\nithra nalla snehathe thanna nalla naathane\nmelle raavil paadi sthuthikkaam\n(kannum kannum)`.trim()
+        mlSummary: "ദൈവപുത്രന്റെ വരവിനായി കാത്തിരുന്ന മനസ്സുകളുടെ പ്രത്യാശയും സ്നേഹവും ഈ ഗാനത്തിൽ ആവിഷ്കരിക്കുന്നു. ആകാശവീഥിയിലെ മാലാഖമാരുടെ സ്നേഹവും നാഥന്റെ കാരുണ്യവും ഓർമ്മിപ്പിക്കുന്ന ഗാനമാണിത്.",
+        mlQuote: "കണ്ണും കണ്ണും കാത്തിരുന്നു\nമന്നിലൊരു പൈതലിനായി",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"കണ്ണും കണ്ണും കാത്തിരുന്നു\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "A tender carol expressing longing and hope for the arrival of the Savior, highlighting heavenly love, grace, and evening praise.",
+        enQuote: "Kannum kannum kaathirunnu\nmanniloru paithalinaay",
+        enSearch: "You can find the full lyrics by searching for \"Kannum Kannum Kaathirunnu\" on Google."
       },
       song3: {
         index: 3,
         title: "ചന്ദ്രനും താരങ്ങളും",
         subtitle: "Chandranum Tharangalum",
-        ml: `ചന്ദ്രനും താരങ്ങളും, തെളിയുന്ന ശീതള രാവിൽ\n\nചന്ദ്രനും താരങ്ങളും, തെളിയുന്ന ശീതള രാവിൽ,\n\nലോകത്തിൻ പാലകനായി ഉയിരേകും നാഥൻ പിറന്നേ.(2)\n\nവരുവിൻ വരുവിൻ മോദമോടെ\n\nപുൽകൂട്ടിൽ ചെന്നൊന്നു കണ്ടീടാം, (2)\n\nകൈകുളനക്കി മെല്ലെ കണ്ണു തുറന്നു\n\nകുഞ്ഞീ ലോകത്തിൻ മൂത്തായി തീർന്നീടുന്നു,\n\nമറിയത്തിൻ മകനായ് മാലോകർക്കെല്ലാമീ സ്നേഹത്തിൻ വചനങ്ങൾ\n\nനൽകീടുവാൻ\n\nഭൂലോകവും, ഈ മാലോകരും കൂട്ടായി നിന്നെ സ്‌തുതിച്ചിടുന്നു്`.trim(),
-        en: `Chandranum Tharangalum\n\nChandranum tharangalum, theliyunna sheethala raavil\n\nChandranum tharangalum, theliyunna sheethala raavil,\n\nLokathin paalakanayi uyirekum naathan piranne. (2)\n\nVaruvin varuvin modamode\n\nPulkoottil chennonnu kandeedaam, (2)\n\nKaikal anakki melle kannu thurannu\n\nKunjee lokathin muthaayi theerneedunnu,\n\nMariyathin makanayi maalokarkkellaamee snehathin vachanangal\n\nNalkeeduvan\n\nBhoolokavum, ee maalokarum koottayi ninne sthuthichidunnu`.trim()
+        mlSummary: "നിലാവും നക്ഷത്രങ്ങളും തെളിയുന്ന ശാന്തമായ രാത്രിയിൽ ലോകരക്ഷകൻ പിറന്ന സന്തോഷം പങ്കുവെക്കുന്ന ഗാനമാണിത്. പുൽക്കൂട്ടിലേക്ക് വന്ന് കുഞ്ഞിനെ കണ്ട് സ്തുതിക്കാൻ എല്ലാവരെയും ക്ഷണിക്കുന്നു.",
+        mlQuote: "ചന്ദ്രനും താരങ്ങളും, തെളിയുന്ന ശീതള രാവിൽ\nലോകത്തിൻ പാലകനായി ഉയിരേകും നാഥൻ പിറന്നേ",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"ചന്ദ്രനും താരങ്ങളും\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "Set against a cool starlit night, this carol celebrates the birth of the world's protector and invites everyone to the manger in joy.",
+        enQuote: "Chandranum tharangalum, theliyunna sheethala raavil\nLokathin paalakanayi uyirekum naathan piranne",
+        enSearch: "You can find the full lyrics by searching for \"Chandranum Tharangalum\" on Google."
       },
       song4: {
         index: 4,
         title: "പാലൊളി തൂകിയ പാതിരാനേരത്തു",
         subtitle: "Paaloli Thookiya Paathiraanerathu",
-        ml: `പാലൊളി തൂകിയ പാതിരാനേരത്തു\n\nപാലൊളി തൂകിയ പാതിരാനേരത്തു\n\nപാരിടെ പിറന്നോനെ\n\nപാപങ്ങൾ പോക്കണേ ശാപങ്ങൾ തീർക്കണേ\n\nധരണിയിലധിപതിയെ (2)\n\nസുരഗണം പാടട്ടെ നരഗണം കൂടട്ടെ\n\nപരസുതനെശുവേ വാഴ്ത്തിടട്ടെ (2)\n\nദേവകുമാരാ രാജകുമാരാ ദാവീദിൻ വംശജനെ (2)\n\nകളങ്കങ്ങൾ കഴുകിടണേ (2)...(പാലൊളി...\n\nമയിലുകൾ ആടട്ടെ കുയിലുകൾ പാടട്ടെ\n\nവയലുകൾ തരിവള കിലുക്കീടട്ടെ\n\nദേവകുമാരാ രാജകുമാരാ ദാവീദിൻ വംശജനെ (2)\n\nകളങ്കങ്ങൾ കഴുകിടണേ (2)...(പാലൊളി...`.trim(),
-        en: `Paaloli Thookiya Paathiraanerathu\n\nPaaloli thookiya paathiraanerathu\n\nPaaloli thookiya paathiraanerathu\n\nPaaride pirannone\n\nPaapangal pokkane shaapangal theerkkane\n\nDharaniyiladhipathiye (2)\n\nSuraganam paadatte naraganam koodatte\n\nParasuthaneshuve vaazhthidatte (2)\n\nDevakumaaraa raajakumaaraa Daaveedin vamshajane (2)\n\nKalankangal kazhukidane (2)... (Paaloli...\n\nMayilukal aadatte kuyilukal paadatte\n\nVayalukal tharivala kilukkeedatte\n\nDevakumaaraa raajakumaaraa Daaveedin vamshajane (2)\n\nKalankangal kazhukidane (2)... (Paaloli...`.trim()
+        mlSummary: "പാതിരാനേരത്തെ വെളിച്ചവും പ്രകൃതിയുടെ സന്തോഷവും ചേർന്ന ക്രിസ്മസ് ഗാനമാണിത്. ദാവീദിന്റെ വംശജനായ രാജകുമാരന്റെ ജനനത്തെ വാഴ്ത്തുകയും പാപമോചനത്തിനായി പ്രാർത്ഥിക്കുകയും ചെയ്യുന്നു.",
+        mlQuote: "പാലൊളി തൂകിയ പാതിരാനേരത്തു\nപാരിടെ പിറന്നോനെ",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"പാലൊളി തൂകിയ പാതിരാനേരത്തു\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "A joyful carol picturing nature celebrating at midnight as the royal heir of David arrives to bring renewal and peace.",
+        enQuote: "Paaloli thookiya paathiraanerathu\nPaaride pirannone",
+        enSearch: "You can find the full lyrics by searching for \"Paaloli Thookiya Paathiraanerathu\" on Google."
       },
       song5: {
         index: 5,
         title: "രാജാധി രാജൻ",
         subtitle: "Raajaadhi Raajan",
-        ml: `രാജാധി രാജൻ\n\nരാജാധി രാജൻ\n\nമന്നിൽ ദേവാധി ദേവൻ\n\nഇന്ന് പുൽക്കൂട്ടിൽ\n\nവന്ന് ജാതനായല്ലോ (2)\n\nജാതനായി നമ്മൾക്കായി യേശു\n\nമാറിയത്തിൻ മകനായി\n\nപാപം പോക്കിടാൻ\n\nപാരിടത്തിൽ വന്നവൻ\n\nപാപികൾക്കായ് ജാതനായി (2)\n\nജാതനായി നമ്മൾക്കായി യേശു\n\nമാറിയത്തിൻ മകനായി`.trim(),
-        en: `Raajaadhi Raajan\n\nRaajaadhi raajan\n\nRaajaadhi raajan\n\nMannil devaadhi devan\n\nInnu pulkkoottil\n\nVannu jaathanaayallo (2)\n\nJaathanaayi nammalkkaayi Yeshu\n\nMariyathin makanaayi\n\nPaapam pokkidaan\n\nPaaridatthil vannavan\n\nPaapikalkaay jaathanaayi (2)\n\nJaathanaayi nammalkkaayi Yeshu\n\nMariyathin makanaayi`.trim()
+        mlSummary: "രാജാധിരാജനും ദേവാധിദേവനുമായ യേശു എളിമയോടെ പുൽക്കൂട്ടിൽ പിറന്ന മഹത്വത്തെ സ്തുതിക്കുന്ന ഗാനമാണിത്. മാനവരാശിക്കായുള്ള കർത്താവിന്റെ സ്നേഹമാണ് പ്രധാന പ്രമേയം.",
+        mlQuote: "രാജാധി രാജൻ മന്നിൽ ദേവാധി ദേവൻ\nഇന്ന് പുൽക്കൂട്ടിൽ വന്ന് ജാതനായല്ലോ",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"രാജാധി രാജൻ\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "A spirited praise carol proclaiming the King of kings arriving humbly in a manger out of love for humanity.",
+        enQuote: "Raajaadhi raajan mannil devaadhi devan\nInnu pulkkoottil vannu jaathanaayallo",
+        enSearch: "You can find the full lyrics by searching for \"Raajaadhi Raajan\" on Google."
       },
       song6: {
         index: 6,
         title: "മഞ്ഞു പെയ്ത രാവിൽ",
         subtitle: "Manju Peytha Raavil",
-        ml: `മഞ്ഞു പെയ്ത രാവിൽ\n\nമഞ്ഞു പെയ്‌ത രാവിൽ\n\nബേത്ലഹേം നാട്ടിൽ\n\nഉണ്ണിയേശു രാജൻ\n\nജാതനായല്ലോ (2)\n\nദൈവപുത്രനായി ലോക രക്ഷയ്ക്കായി\n\nപാപികൾക്കു വേണ്ടി ജാതനായല്ലോ (2)\n\nതാരം വാനിൽ കണ്ടു താരത്തെ ഗമിച്ചു\n\nഉണ്ണിയെ വണങ്ങാൻ രാജാക്കളെത്തി (2)\n\nആട്ടിടയർ വന്നു ഉണ്ണിയെ നമിച്ചു\n\nപൊന്ന് മോര് കുന്തിരിക്കം\n\nകാഴ്ച്‌ച വെച്ചു (2) (മഞ്ഞു പെയ്‌ത..`.trim(),
-        en: `Manju Peytha Raavil\n\nManju peytha raavil\n\nManju peytha raavil\n\nBethlehem naattil\n\nUnniyeshu raajan\n\nJaathanaayallo (2)\n\nDaivaputhraanaayi loka rakshaykkaayi\n\nPaapikalkku vendi jaathanaayallo (2)\n\nThaaram vaanil kandu thaaratthe gamichu\n\nUnniye vanangaan raajaakkaletthi (2)\n\nAattidayar vannu unniye namichu\n\nPonnu moru kunthirikkam\n\nKaazhcha vechu (2) (Manju peytha..`.trim()
+        mlSummary: "ബേത്‌ലഹേമിൽ ഉണ്ണിയേശുവിന്റെ ജനനവും നക്ഷത്രത്തെ പിന്തുടർന്നെത്തിയ ജ്ഞാനികളുടെയും ആട്ടിടയരുടെയും ആരാധനയും വിവരിക്കുന്ന ക്രിസ്മസ് ഗാനമാണിത്.",
+        mlQuote: "മഞ്ഞു പെയ്ത രാവിൽ ബേത്ലഹേം നാട്ടിൽ\nഉണ്ണിയേശു രാജൻ ജാതനായല്ലോ",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"മഞ്ഞു പെയ്ത രാവിൽ\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "Recounts the snowy night in Bethlehem, the guiding star, and shepherds and travelers coming to honor the newborn child.",
+        enQuote: "Manju peytha raavil Bethlehem naattil\nUnniyeshu raajan jaathanaayallo",
+        enSearch: "You can find the full lyrics by searching for \"Manju Peytha Raavil\" on Google."
       },
       song7: {
         index: 7,
         title: "അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം",
         subtitle: "Athyunnathangalil Daivathinu Mahathwam",
-        ml: `അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം\n\nഅത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം\n\nമന്നിൽ പ്രസാദം ലഭിച്ചവർക്ക്\n\nഭൂമിയിൽ സമാധാനം (2)\n\nകേട്ടുവോ നിങ്ങളാ കാഹളം\n\nകാത് കുളിപ്പിക്കും ആലാപനം\n\nകാലം കാത്തൊരു ദൈവീക സൂനുവിൻ\n\nപാരിലെ വാസ വിളംബരം (അത്യുന്നത..\n\nദൈവീക ജീവൻ്റെ\n\nതിരുഹിത പാരിൻ്റെ\n\nദൈന്യത മീട്ടുന്നു പുൽത്തൊഴുത്തിൽ\n\nകാലം കാത്തൊരു ദൈവീക സൂനുവിൻ\n\nപാരിലെ വാസ വിളംബരം (അത്യുന്നത..`.trim(),
-        en: `Athyunnathangalil Daivathinu Mahathwam\n\nAthyunnathangalil daivathinu mahathwam\n\nAthyunnathangalil daivathinu mahathwam\n\nMannil prasaadam labhichavarkku\n\nBhoomiyil samaadhaanam (2)\n\nKettuvo ningalaa kaahalam\n\nKaathu kulirppikkum aalaapanam\n\nKaalam kaatthoru daiveeka soonuvin\n\nPaarile vaasa vilambaram (Athyunnatha..\n\nDaiveeka jeevante\n\nThiruhitha paarinte\n\nDainyatha meettunnu pultthozhuthil\n\nKaalam kaatthoru daiveeka soonuvin\n\nPaarile vaasa vilambaram (Athyunnatha..`.trim()
+        mlSummary: "അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വവും ഭൂമിയിൽ സമാധാനവും എന്ന ക്രിസ്മസ് സന്ദേശം ഉയർത്തിക്കാട്ടുന്ന ഗാനമാണിത്. ദൈവീക സ്നേഹത്തിന്റെയും സമാധാനത്തിന്റെയും വിളംബരമാണ് ഇതിലുള്ളത്.",
+        mlQuote: "അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം\nമന്നിൽ പ്രസാദം ലഭിച്ചവർക്ക് ഭൂമിയിൽ സമാധാനം",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "Centers on the classic Christmas proclamation of glory to God in the highest and peace on earth for those of goodwill.",
+        enQuote: "Athyunnathangalil daivathinu mahathwam\nMannil prasaadam labhichavarkku bhoomiyil samaadhaanam",
+        enSearch: "You can find the full lyrics by searching for \"Athyunnathangalil Daivathinu Mahathwam\" on Google."
       },
       song8: {
         index: 8,
         title: "താരഗണം സ്തുതി പാടും രാവിൽ",
         subtitle: "Thaaraganam Sthuthi Paadum Raavil",
-        ml: `താരഗണം സ്തുതി പാടും രാവിൽ\n\nദൂത ഗണം സ്തുതി പാടും രാവിൽ\n\nഭൂജാതനായിന്ന് .. ഭൂജാതനായിന്ന് ..(2)\n\nമഞ്ഞു പെയ്ത രാവിൽ ഇന്ന് മാലാഖമാർ\n\nമാനവർക്കായി പാടീടുന്നു ആമോദമായി (8)\n\nആട്ടിടയർ കൂട്ടം കൂട്ടമായി\n\nഹല്ലെലുയ്യ പാടുന്നു..(2)\n\nപാപം പോക്കിടാൻ പാരിടത്തിൽ വന്നവൻ\n\nപാപികൾക്കായി ജാതനായി ..(2)\n\nജാതനായി നമ്മൾക്കായി യേശു മറിയത്തിൻ മകനായി ..(2)`.trim(),
-        en: `Thaaraganam Sthuthi Paadum Raavil\n\nThaaraganam sthuthi paadum raavil\n\nDootha ganam sthuthi paadum raavil\n\nBhoojaathanaayinnu .. bhoojaathanaayinnu ..(2)\n\nManju peytha raavil innu maalaakhamaar\n\nMaanavarkkaayi paadeedunnu aamodamaayi (8)\n\nAattidayar koottam koottamaayi\n\nHalleluyya paadunnu..(2)\n\nPaapam pokkidaan paaridatthil vannavan\n\nPaapikalkaayi jaathanaayi ..(2)\n\nJaathanaayi nammalkkaayi Yeshu Mariyathin makanaayi ..(2)`.trim()
+        mlSummary: "താരങ്ങളും മാലാഖമാരും ആട്ടിടയരും ഒത്തുചേർന്ന് സ്തുതിക്കുന്ന ക്രിസ്മസ് രാവിന്റെ ആഹ്ലാദം പങ്കുവെക്കുന്ന ഗാനമാണിത്. ലോകരക്ഷകന്റെ ജനനത്തിൽ ആനന്ദിക്കാൻ ആഹ്വാനം ചെയ്യുന്നു.",
+        mlQuote: "താരഗണം സ്തുതി പാടും രാവിൽ\nദൂത ഗണം സ്തുതി പാടും രാവിൽ",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"താരഗണം സ്തുതി പാടും രാവിൽ\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "Captures the celebratory chorus of stars, angels, and shepherds rejoicing together on the night of Christ's birth.",
+        enQuote: "Thaaraganam sthuthi paadum raavil\nDootha ganam sthuthi paadum raavil",
+        enSearch: "You can find the full lyrics by searching for \"Thaaraganam Sthuthi Paadum Raavil\" on Google."
       },
       song9: {
         index: 9,
         title: "പാടാം പാടാം പാടീടാം",
         subtitle: "Paadaam Paadaam Paadeedaam",
-        ml: `പാടാം പാടാം പാടീടാം\n\nയഹോവയ്ക്കാർത്ത് പാടാം (2)\n\nസന്തോഷത്തോടെ ഒന്നായി പാടീടാം\n\nസംഗീതത്തോടെ ഒന്നായി പാടീടാം (2)\n\nഅവൻ നല്ലവനല്ലോ ദയ എന്നുമുള്ളത്\n\nഅവൻ വല്ലഭവനല്ലോ സ്‌തുതി എന്നുമുള്ളത് (2)\n\nയഹോവയ്ക്കാർത്ത് പാടാം (2)\n\nഇനി മുതൽ എന്നും എന്നന്നേക്കും\n\nപാരിന് ശാന്തി മാത്രം (2)\n\nതാരം വാനിൽ കണ്ടു\n\nകാഴ്ച്ചകൾ കാഴ്ച്‌ച വെച്ചു (2)\n\nപാടാം പാടാം പാടീടാം\n\nയഹോവയ്ക്കാർത്ത് പാടാം`.trim(),
-        en: `Paadaam Paadaam Paadeedaam\n\nPaadaam paadaam paadeedaam\n\nYahovaykkaarthu paadaam (2)\n\nSanthoshathode onnaayi paadeedaam\n\nSangeethathode onnaayi paadeedaam (2)\n\nAvan nallavanallo daya ennumullathu\n\nAvan vallabhavanallo sthuthi ennumullathu (2)\n\nYahovaykkaarthu paadaam (2)\n\nIni muthal ennum ennannekkum\n\nPaarinu shaanthi maathram (2)\n\nThaaram vaanil kandu\n\nKaazhchakal kaazhcha vechu (2)\n\nPaadaam paadaam paadeedaam\n\nYahovaykkaarthu paadaam`.trim()
+        mlSummary: "ദൈവത്തിന്റെ കരുണയും ശക്തിയും ഓർത്ത് സന്തോഷത്തോടെയും സംഗീതത്തോടെയും പാടാൻ പ്രേരിപ്പിക്കുന്ന ആഘോഷഗാനമാണിത്. സമാധാനവും പ്രത്യാശയും നിറഞ്ഞ ക്രിസ്മസ് ആശംസ ഇതിൽ പ്രകടമാണ്.",
+        mlQuote: "പാടാം പാടാം പാടീടാം\nയഹോവയ്ക്കാർത്ത് പാടാം",
+        mlSearch: "പൂർണ്ണമായ വരികൾക്കായി \"പാടാം പാടാം പാടീടാം\" എന്ന് ഗൂഗിളിൽ തിരയുക.",
+        enSummary: "An upbeat carol of gratitude and shared song, celebrating God's enduring mercy and the promise of lasting peace.",
+        enQuote: "Paadaam paadaam paadeedaam\nYahovaykkaarthu paadaam",
+        enSearch: "You can find the full lyrics by searching for \"Paadaam Paadaam Paadeedaam\" on Google."
       }
     };
 
-    function processLyrics(text) {
-      let highlighted = text.replace(/\(([^)]+)\)/g, '<span class="bracket-highlight">($1)</span>');
-      highlighted = highlighted.replace(/(×2|\(2\)|\(8\))/g, '<span class="repeat-badge">$1</span>');
-      return highlighted;
+    function formatCardHtml(summary, quote, searchNote) {
+      return `
+        <p class="song-summary-text">${summary}</p>
+        <div class="song-quote-box">${quote.replace(/\n/g, '<br>')}</div>
+        <p class="song-search-note">${searchNote}</p>
+      `;
     }
 
     function loadSong(songKey) {
@@ -1027,8 +1067,8 @@
       document.getElementById('songTitleDisplay').innerText = song.title;
       document.getElementById('songSubtitleDisplay').innerText = song.subtitle;
 
-      document.getElementById('tab-ml').innerHTML = processLyrics(song.ml);
-      document.getElementById('tab-en').innerHTML = processLyrics(song.en);
+      document.getElementById('tab-ml').innerHTML = formatCardHtml(song.mlSummary, song.mlQuote, song.mlSearch);
+      document.getElementById('tab-en').innerHTML = formatCardHtml(song.enSummary, song.enQuote, song.enSearch);
 
       document.getElementById('prevBtn').disabled = (currentSongIndex === 0);
       document.getElementById('nextBtn').disabled = (currentSongIndex === total - 1);
