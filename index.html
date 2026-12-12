@@ -721,7 +721,7 @@
         <div class="top-header">
           <button class="pill-btn" onclick="showPage('homePage')">⌂ Home</button>
           <span class="header-center-title">Song Index</span>
-          <span class="header-count" id="songCountLabel">9 songs</span>
+          <span class="header-count" id="songCountLabel">10 songs</span>
         </div>
         <div class="garland-strip" aria-hidden="true">
           <span class="bulb" style="background:#ff4d6d;color:#ff4d6d;"></span>
@@ -830,6 +830,15 @@
             </div>
             <span class="card-arrow">›</span>
           </li>
+
+          <li class="song-card" onclick="loadSong('song10')">
+            <div class="ornament-badge red">10</div>
+            <div class="song-info">
+              <div class="song-title-en">Athyunnathan Innu Namukkaay</div>
+              <div class="song-title-ml">അത്യുന്നതൻ ഇന്ന് നമുക്കായ്</div>
+            </div>
+            <span class="card-arrow">›</span>
+          </li>
         </ul>
       </div>
 
@@ -842,7 +851,7 @@
         <div class="top-header">
           <button class="pill-btn" onclick="showPage('indexPage')">‹ Index</button>
           <button class="pill-btn" onclick="showPage('homePage')">⌂ Home</button>
-          <span class="header-count" id="navSongNo">1 / 9</span>
+          <span class="header-count" id="navSongNo">1 / 10</span>
         </div>
         <div class="garland-strip" aria-hidden="true">
           <span class="bulb" style="background:#ff4d6d;color:#ff4d6d;"></span>
@@ -936,7 +945,7 @@
       }
     }
 
-    const songsKeys = ['song1', 'song2', 'song3', 'song4', 'song5', 'song6', 'song7', 'song8', 'song9'];
+    const songsKeys = ['song1', 'song2', 'song3', 'song4', 'song5', 'song6', 'song7', 'song8', 'song9', 'song10'];
     let currentSongIndex = 0;
 
     const songsData = {
@@ -1002,6 +1011,13 @@
         subtitle: "Paadaam Paadaam Paadeedaam",
         ml: `പാടാം പാടാം പാടീടാം\n\nയഹോവയ്ക്കാർത്ത് പാടാം (2)\n\nസന്തോഷത്തോടെ ഒന്നായി പാടീടാം\n\nസംഗീതത്തോടെ ഒന്നായി പാടീടാം (2)\n\nഅവൻ നല്ലവനല്ലോ ദയ എന്നുമുള്ളത്\n\nഅവൻ വല്ലഭവനല്ലോ സ്‌തുതി എന്നുമുള്ളത് (2)\n\nയഹോവയ്ക്കാർത്ത് പാടാം (2)\n\nഇനി മുതൽ എന്നും എന്നന്നേക്കും\n\nപാരിന് ശാന്തി മാത്രം (2)\n\nതാരം വാനിൽ കണ്ടു\n\nകാഴ്ച്ചകൾ കാഴ്ച്‌ച വെച്ചു (2)\n\nപാടാം പാടാം പാടീടാം\n\nയഹോവയ്ക്കാർത്ത് പാടാം`.trim(),
         en: `Paadaam paadaam paadeedaam\n\nYahovaykkaarthu paadaam (2)\n\nSanthoshathode onnaayi paadeedaam\n\nSangeethathode onnaayi paadeedaam (2)\n\nAvan nallavanallo daya ennumullathu\n\nAvan vallabhavanallo sthuthi ennumullathu (2)\n\nYahovaykkaarthu paadaam (2)\n\nIni muthal ennum ennannekkum\n\nPaarinu shaanthi maathram (2)\n\nThaaram vaanil kandu\n\nKaazhchakal kaazhcha vechu (2)\n\nPaadaam paadaam paadeedaam\n\nYahovaykkaarthu paadaam`.trim()
+      },
+      song10: {
+        index: 10,
+        title: "അത്യുന്നതൻ ഇന്ന് നമുക്കായ്",
+        subtitle: "Athyunnathan Innu Namukkaay",
+        ml: `അത്യുന്നതൻ ഇന്ന് നമുക്കായ്...\nബേതലഹേമിൽ ജാതനായല്ലോ...\nഅജപാലകർ കൂട്ടമായ് നാഥനെ വാഴ്ത്തിടുന്നു.(2)\n\nപൂ പോലെ പുൽകൂട്ടിലായ്\nദേവനന്ദനൻ ജാതനായ്...\nപൊൻ താരം വഴികാട്ടിയായ്...\nഅന്ന് വാനതിൽ വന്നുദിച്ചു... (2)\n\nബേതലഹേമിൽ താഴ്വരയിൽ...\nഒരു ദിവ്യഗാനം നാം കേൾക്കുന്നു...\nഭൂവാകെ സ്തുതിച്ചിടുന്നു...\nനാഥനെ വാഴ്ത്തിടുന്നു... (2)\n(പൂ പോലെ.....)\n\nഭൂവിലെങ്ങും ശാന്തി പകരാൻ...\nമന്നൻ ശിശുവായി അവതരിച്ചു...\nപൊൻ പാദം പുകിടുവാൻ...\nഇനി പോയിടാം ഗോശാലയിൽ... (2)\n(പൂ പോലെ.....)`.trim(),
+        en: `Athyunnathan innu namukkaay...\nBethalahemil jaathanaayallo...\nAjapaalakar koottamaay naathane vaazhthidunnu.(2)\n\nPoo pole pulkoottilaay\nDevanandanan jaathanaay...\nPon thaaram vazhikaattiyaay...\nAnnu vaanathil vannudichu... (2)\n\nBethalahemil thaazhvarayil...\nOru divyagaanam naam kelkkunnu...\nBhoovaake sthuthichidunnu...\nNaathane vaazhthidunnu... (2)\n(Poo pole.....)\n\nBhoovilengum shaanthi pakaraan...\nMannan shishuvaayi avatharichu...\nPon paadam pukiduvaan...\nIni poyidaam goshaalayil... (2)\n(Poo pole.....)`.trim()
       }
     };
 
