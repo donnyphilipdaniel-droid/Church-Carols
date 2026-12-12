@@ -539,4 +539,182 @@
               <div class="song-title-en">Daivam Pirakkunnu</div>
               <div class="song-title-ml">ദൈവം പിറക്കുന്നു</div>
             </div>
-            <button class="heart-btn" onclick
+            <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
+          </li>
+          <li onclick="loadSong('song2')">
+            <div class="ornament green">🎅</div>
+            <div class="song-info">
+              <div class="song-title-en">Kannum Kannum Kaathirunnu</div>
+              <div class="song-title-ml">കണ്ണും കണ്ണും കാത്തിരുന്നു</div>
+            </div>
+            <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
+          </li>
+          <li onclick="loadSong('song3')">
+            <div class="ornament gold">⭐</div>
+            <div class="song-info">
+              <div class="song-title-en">Goshalayathil</div>
+              <div class="song-title-ml">ഗോശാലയതിൽ</div>
+            </div>
+            <button class="heart-btn" onclick="toggleHeart(event)">❤️</button>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer">★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★</div>
+    </div>
+
+    <!-- LYRICS PAGE -->
+    <div id="lyricsPage" class="page">
+      <div class="home-top">
+        <div class="lights-border"></div>
+        <div class="top-header">
+          <button onclick="showPage('indexPage')">← Index</button>
+          <span id="navSongNo" style="font-size: 11px;">Song</span>
+          <button onclick="showPage('homePage')">Home</button>
+        </div>
+      </div>
+
+      <div class="lyrics-body">
+        <div class="lyrics-header">
+          <span class="song-badge" id="songBadge">SONG 1</span>
+        </div>
+
+        <div class="tabs-container">
+          <button id="btn-ml" class="tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
+          <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
+        </div>
+
+        <div class="lyrics-frame">
+          <div class="frame-top-star">★</div>
+          <h2 id="songTitleDisplay" class="song-title-display"></h2>
+          <div id="songSubtitleDisplay" class="song-subtitle-display"></div>
+
+          <div id="tab-ml" class="lyrics-content" style="font-family: 'Noto Serif Malayalam', serif;"></div>
+          <div id="tab-en" class="lyrics-content" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
+        </div>
+
+        <div class="navigation-buttons">
+          <button id="prevBtn" class="nav-btn" onclick="prevSong()">← മുമ്പത്തെ</button>
+          <button id="nextBtn" class="nav-btn" onclick="nextSong()">അടുത്തത് →</button>
+        </div>
+      </div>
+
+      <div class="footer">★ Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam • Christmas Carol House Visit 2026 ★</div>
+    </div>
+
+  </div>
+
+  <script>
+    function createSnow() {
+      const container = document.getElementById('snowContainer');
+      for (let i = 0; i < 45; i++) {
+        const flake = document.createElement('div');
+        flake.className = 'snowflake';
+        flake.style.left = Math.random() * 100 + 'vw';
+        flake.style.width = flake.style.height = (Math.random() * 4 + 2) + 'px';
+        flake.style.animationDuration = (Math.random() * 5 + 5) + 's';
+        flake.style.animationDelay = (Math.random() * 5) + 's';
+        container.appendChild(flake);
+      }
+    }
+    createSnow();
+
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+    }
+
+    function toggleHeart(event) {
+      event.stopPropagation();
+      event.currentTarget.classList.toggle('liked');
+    }
+
+    function filterSongs() {
+      const input = document.getElementById('searchInput').value.toLowerCase();
+      const items = document.getElementById('songList').getElementsByTagName('li');
+      for (let i = 0; i < items.length; i++) {
+        const text = items[i].innerText.toLowerCase();
+        items[i].style.display = text.includes(input) ? 'flex' : 'none';
+      }
+    }
+
+    const songsKeys = ['song1', 'song2', 'song3'];
+    let currentSongIndex = 0;
+
+    const songsData = {
+      song1: {
+        number: "SONG 1 / 3",
+        title: "ദൈവം പിറക്കുന്നു",
+        subtitle: "Daivam Pirakkunnu",
+        ml: `ദൈവം പിറക്കുന്നു മനുഷ്യനായി ബെത്‌ലഹേമിൽ\nമഞ്ഞുപെയ്യുന്ന മലമടക്കിൽ\nഹല്ലേലൂയാ... ഹല്ലേലൂയാ...\nമണ്ണിലും വിണ്ണിലും മന്ദഹാസം പെയ്യും\nമധുരമനോഹര ഗാനം\nഹല്ലേലൂയാ... ഹല്ലേലൂയാ...\n\n(ദൈവം പിറക്കുന്നു)\n\nപാതിരാവിൽ മഞ്ഞേറ്റീറനായ്\nപാരിൻ്റെ നാഥൻ പിറക്കുകയായ് ×2\nപാടിയാർക്കൂ വീണ മീട്ടൂ\nദൈവത്തിൻ ദാസരേ ഒന്നു ചേരൂ ×2\n\n(ദൈവം പിറക്കുന്നു)`.trim(),
+        en: `Daivam pirakkunnu manushyanaayi bethlehemil\nManju peyyunna malamadakkil\nHallelujah hallelujah\nMannilum vinnilum mandhahaasam peyyum\nMadhura manohara gaanam\n(Daivam pirakkunnu)\n\nHallelujah hallelujah hallelujah hallelujah\n(Daivam pirakkunnu)\n\nPaathiraavin manjetteeranay\nPaarinte naathan pirakkukayay\nPaadiyaarkkoo veenameettoo\nDaivathin daasare onnu cheroo ×2`.trim()
+      },
+      song2: {
+        number: "SONG 2 / 3",
+        title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
+        subtitle: "Kannum Kannum Kaathirunnu",
+        ml: `കണ്ണും കണ്ണും കാത്തിരുന്ന് മന്നിലൊരു പൈതലിനായി\nകാതോടു കാതോരം കാത്തിരുന്നു ദൈവപുത്രൻ പിറക്കുമെന്ന്\n\n(കണ്ണും കണ്ണും കാത്തിരുന്ന്)\n\nആകാശവീഥിയിൽ മാലാഖമാരവർ സ്നേഹത്തിൻ\nനിറകുടമായി\nതാരാട്ടുപാടി ഉറക്കിടുവാനായി\nമനത്തരിയിൽ നിനച്ചിരുന്നു ×2`.trim(),
+        en: `Kannum kannum kaathirunnu\nManniloru paithalinaay\nKaathodu kaathoram kettirunnoo\nDaivaputhran pirakkumennu ×2\n\n(Kannum kannum)\n\nAakashaveedhiyil maalakhamaaravar\nSnehathin nirakudamaay`.trim()
+      },
+      song3: {
+        number: "SONG 3 / 3",
+        title: "ഗോശാലയതിൽ",
+        subtitle: "Goshaalayathil",
+        ml: `ഗോശാലയതിൽ\n(ലലല)\n\nചിരിതൂകും പൈതലിതാ ×2\n\nസന്തോഷത്തോടെ വന്നു കൂടുവിൻ\nസംഗീതത്തോടെ സ്തുതി പാടുവിൻ ×2`.trim(),
+        en: `Goshaalayathil\n(Lalalaa)\n\nChirithookum paithalithaa lalalaa ×2\n\nSanthoshathode vannu kooduvin\nSangeethathode sthuthi paaduvin ×2`.trim()
+      }
+    };
+
+    function processLyrics(text) {
+      let highlighted = text.replace(/\(([^)]+)\)/g, '<span class="bracket-highlight">($1)</span>');
+      highlighted = highlighted.replace(/×2/g, '<span class="repeat-badge">×2</span>');
+      return highlighted;
+    }
+
+    function loadSong(songKey) {
+      currentSongIndex = songsKeys.indexOf(songKey);
+      renderSong();
+    }
+
+    function renderSong() {
+      const songKey = songsKeys[currentSongIndex];
+      const song = songsData[songKey];
+      
+      document.getElementById('navSongNo').innerText = song.number;
+      document.getElementById('songBadge').innerText = song.number;
+      document.getElementById('songTitleDisplay').innerText = song.title;
+      document.getElementById('songSubtitleDisplay').innerText = song.subtitle;
+      
+      document.getElementById('tab-ml').innerHTML = processLyrics(song.ml);
+      document.getElementById('tab-en').innerHTML = processLyrics(song.en);
+      
+      document.getElementById('prevBtn').disabled = (currentSongIndex === 0);
+      document.getElementById('nextBtn').disabled = (currentSongIndex === songsKeys.length - 1);
+
+      switchTab('ml');
+      showPage('lyricsPage');
+    }
+
+    function prevSong() {
+      if (currentSongIndex > 0) {
+        currentSongIndex--;
+        renderSong();
+      }
+    }
+
+    function nextSong() {
+      if (currentSongIndex < songsKeys.length - 1) {
+        currentSongIndex++;
+        renderSong();
+      }
+    }
+
+    function switchTab(lang) {
+      document.getElementById('btn-ml').classList.toggle('active', lang === 'ml');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('tab-ml').style.display = (lang === 'ml') ? 'block' : 'none';
+      document.getElementById('tab-en').style.display = (lang === 'en') ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
