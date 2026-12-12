@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Carol Song – 2026 | Kadeesa Jacobite Syrian Orthodox Church</title>
+  <title>Christmas Carol 2026 | Kadeesa Jacobite Syrian Orthodox Church</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -89,7 +89,7 @@
     .top-header {
       background: linear-gradient(180deg, #9c0606 0%, #6d0000 100%);
       color: var(--text-white);
-      padding: 10px 16px;
+      padding: 9px 14px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -97,41 +97,41 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
     }
 
-    .home-pill-btn {
-      background: rgba(120, 10, 10, 0.85);
+    .pill-btn {
+      background: rgba(110, 8, 8, 0.88);
       border: 1.5px solid var(--accent-gold);
       color: #ffffff;
-      padding: 5px 14px;
+      padding: 5px 13px;
       border-radius: 999px;
       cursor: pointer;
       font-family: 'Montserrat', sans-serif;
       font-weight: 600;
-      font-size: 13px;
+      font-size: 12px;
       display: inline-flex;
       align-items: center;
       gap: 6px;
     }
-    .home-pill-btn:active {
+    .pill-btn:active {
       transform: scale(0.97);
     }
 
     .header-center-title {
       font-family: 'Cinzel', serif;
-      font-size: 17px;
+      font-size: 16px;
       font-weight: 700;
       color: #f7df8b;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
     }
 
     .header-count {
       font-size: 13px;
-      font-weight: 500;
+      font-weight: 600;
       color: #f3e5ab;
     }
 
     .garland-strip {
       width: 100%;
-      height: 28px;
+      height: 26px;
       background: repeating-linear-gradient(
         to right,
         #1e5631 0px,
@@ -148,8 +148,8 @@
     }
 
     .bulb {
-      width: 11px;
-      height: 14px;
+      width: 10px;
+      height: 13px;
       border-radius: 50% 50% 45% 45%;
       position: relative;
       transform: translateY(5px);
@@ -159,7 +159,7 @@
       content: "";
       position: absolute;
       top: -3px;
-      left: 3px;
+      left: 2.5px;
       width: 5px;
       height: 4px;
       background: #2b2b2b;
@@ -253,20 +253,20 @@
     /* INDEX PAGE */
     .index-hero {
       text-align: center;
-      padding: 12px 18px 8px;
+      padding: 10px 18px 6px;
       flex-shrink: 0;
     }
 
     .sparkle-row {
       color: #f4d36b;
-      font-size: 13px;
+      font-size: 12px;
       letter-spacing: 12px;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
 
     .index-main-title {
       font-family: 'Cinzel', serif;
-      font-size: 26px;
+      font-size: 25px;
       font-weight: 700;
       color: #f5d673;
       line-height: 1.2;
@@ -275,10 +275,9 @@
 
     .index-church-sub {
       font-family: 'Cinzel', serif;
-      font-size: 12px;
+      font-size: 11.5px;
       color: #e6e9f0;
       margin-top: 4px;
-      letter-spacing: 0.4px;
     }
 
     .gold-ornament-divider {
@@ -286,7 +285,7 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      margin: 8px auto 2px;
+      margin: 7px auto 2px;
       max-width: 240px;
       color: #d4af37;
       font-size: 12px;
@@ -363,7 +362,6 @@
       align-items: center;
       justify-content: space-between;
       box-shadow: 0 5px 14px rgba(0, 0, 0, 0.35);
-      transition: transform 0.15s ease;
     }
     .song-card:active {
       transform: scale(0.99);
@@ -412,7 +410,7 @@
     .song-title-en {
       font-family: 'Cinzel', serif;
       font-weight: 700;
-      font-size: 16px;
+      font-size: 15.5px;
       color: #261910;
       line-height: 1.25;
     }
@@ -431,117 +429,193 @@
       line-height: 1;
     }
 
-    /* LYRICS PAGE */
+    /* LYRICS PAGE - Screenshot Inspired Styling */
     .lyrics-body {
       width: 100%;
       flex: 1;
       min-height: 0;
-      padding: 8px 16px 6px;
+      padding: 10px 14px 6px;
       display: flex;
       flex-direction: column;
     }
 
-    .lyrics-header {
+    .lang-switcher {
       display: flex;
-      justify-content: center;
-      width: 100%;
-      margin-bottom: 6px;
-      flex-shrink: 0;
-    }
-    .song-badge {
-      background: var(--accent-red);
-      color: var(--accent-gold);
-      border: 1px solid var(--accent-gold);
-      padding: 3px 12px;
-      border-radius: 12px;
-      font-size: 11px;
-      font-family: 'Cinzel', serif;
-      font-weight: 700;
-    }
-
-    .tabs-container {
-      display: flex;
-      background: var(--accent-red);
+      align-items: center;
+      background: #4e0404;
+      border: 1.5px solid #a88224;
+      border-radius: 999px;
       padding: 3px;
-      border-radius: 25px;
-      border: 1.5px solid var(--accent-gold);
-      margin-bottom: 8px;
       width: 100%;
+      margin-bottom: 16px;
       flex-shrink: 0;
-    }
-    .tab-btn {
-      flex: 1;
-      padding: 6px;
-      border: none;
-      background: transparent;
-      color: var(--text-gold);
-      font-weight: 700;
-      font-size: 12px;
-      border-radius: 20px;
-      cursor: pointer;
-    }
-    .tab-btn.active {
-      background: #ffd700;
-      color: #140d00;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
     }
 
-    .lyrics-frame {
-      position: relative;
-      background: #fdfaf3;
-      color: #2a1f10;
-      border: 5px solid;
-      border-image: repeating-linear-gradient(
-        -45deg, #b81d24, #b81d24 8px, #ffffff 8px, #ffffff 16px, #008037 16px, #008037 24px, #ffffff 24px, #ffffff 32px
-      ) 6;
-      border-radius: 12px;
-      padding: 16px 12px 14px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    .lang-tab-btn {
       flex: 1;
+      padding: 9px 12px;
+      border: none;
+      border-radius: 999px;
+      background: transparent;
+      color: #f3df9e;
+      font-family: 'Noto Serif Malayalam', 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-tab-btn.active {
+      background: linear-gradient(180deg, #f3d678 0%, #cca037 100%);
+      color: #241502;
+      font-weight: 700;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    }
+
+    .lyrics-outer-wrap {
+      position: relative;
+      flex: 1;
+      min-height: 0;
       width: 100%;
-      overflow-y: auto;
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
       margin-bottom: 8px;
     }
 
-    .frame-top-star {
+    .top-center-star {
       position: absolute;
-      top: 2px;
+      top: -6px;
       left: 50%;
       transform: translateX(-50%);
-      font-size: 16px;
-      color: #d4af37;
+      z-index: 4;
+      font-size: 38px;
+      line-height: 1;
+      color: #f4d36b;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
     }
 
-    .bracket-highlight { color: #cc0000; font-weight: 700; }
-    .repeat-badge {
-      background-color: #007a3e;
-      color: #fff;
-      padding: 1px 5px;
-      border-radius: 5px;
-      font-size: 0.8em;
+    .candy-cane-border {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      border-radius: 22px;
+      padding: 11px;
+      background: repeating-linear-gradient(
+        -55deg,
+        #b81d24 0px,
+        #b81d24 11px,
+        #ffffff 11px,
+        #ffffff 22px
+      );
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.5);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .holly-corner {
+      position: absolute;
+      top: 4px;
+      z-index: 3;
+      pointer-events: none;
+    }
+    .holly-corner.left { left: 4px; }
+    .holly-corner.right { right: 4px; transform: scaleX(-1); }
+
+    .lyrics-paper {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      background-color: #fbf5e4;
+      background-image: radial-gradient(#e7dcc2 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+      border-radius: 14px;
+      border: 1.5px solid #d4af37;
+      padding: 20px 16px 18px;
+      overflow-y: auto;
+      color: #261a10;
+    }
+
+    .song-pill-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .song-num-pill {
+      background: #7c0606;
+      color: #f4d87c;
+      font-family: 'Cinzel', serif;
+      font-size: 11px;
       font-weight: 700;
+      letter-spacing: 1px;
+      padding: 4px 16px;
+      border-radius: 999px;
     }
 
     .song-title-display {
       font-family: 'Noto Serif Malayalam', 'Cinzel', serif;
-      font-size: 17px;
-      color: #8b0000;
+      font-size: 24px;
+      font-weight: 700;
+      color: #2b1a0e;
       text-align: center;
-      margin-top: 6px;
+      line-height: 1.3;
     }
+
     .song-subtitle-display {
-      font-size: 10px;
-      color: #666;
+      font-family: 'Cinzel', serif;
+      font-size: 14px;
+      color: #5c4938;
       text-align: center;
-      margin-bottom: 10px;
-      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .ornate-flourish {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin: 12px auto 16px;
+      max-width: 220px;
+      color: #9e1b1b;
+      font-size: 11px;
+    }
+    .ornate-flourish::before,
+    .ornate-flourish::after {
+      content: "";
+      height: 1.5px;
+      flex: 1;
+      background: #b83227;
     }
 
     .lyrics-content {
       width: 100%;
       text-align: center;
       white-space: pre-wrap;
-      line-height: 1.75;
-      font-size: 14px;
+      line-height: 1.95;
+      font-size: 16.5px;
+      color: #23170d;
+    }
+
+    .bracket-highlight {
+      color: #a31111;
+      font-weight: 600;
+    }
+
+    .repeat-badge {
+      display: inline-block;
+      background: #1b6e37;
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 6px;
+      vertical-align: middle;
     }
 
     .navigation-buttons {
@@ -553,9 +627,9 @@
     }
     .nav-btn {
       flex: 1;
-      padding: 9px;
-      border-radius: 16px;
-      border: 1px solid var(--accent-gold);
+      padding: 8px;
+      border-radius: 14px;
+      border: 1.5px solid var(--accent-gold);
       background: var(--accent-red);
       color: var(--text-gold);
       font-weight: 700;
@@ -607,7 +681,7 @@
       <div class="bottom-controls">
         <div class="title-section">
           <div class="title-sub">Kadeesa Jacobite Syrian Orthodox Church • Kayamkulam</div>
-          <h1 class="main-title">Carol Song – 2026</h1>
+          <h1 class="main-title">Christmas Carol 2026</h1>
         </div>
 
         <div class="action-row">
@@ -645,7 +719,7 @@
     <div id="indexPage" class="page">
       <div class="top-bar-wrap">
         <div class="top-header">
-          <button class="home-pill-btn" onclick="showPage('homePage')">⌂ Home</button>
+          <button class="pill-btn" onclick="showPage('homePage')">⌂ Home</button>
           <span class="header-center-title">Song Index</span>
           <span class="header-count" id="songCountLabel">9 songs</span>
         </div>
@@ -766,9 +840,9 @@
     <div id="lyricsPage" class="page">
       <div class="top-bar-wrap">
         <div class="top-header">
-          <button class="home-pill-btn" onclick="showPage('indexPage')">← Index</button>
-          <span class="header-center-title" id="navSongNo" style="font-size:14px;">Song 1 / 9</span>
-          <button class="home-pill-btn" onclick="showPage('homePage')">⌂ Home</button>
+          <button class="pill-btn" onclick="showPage('indexPage')">‹ Index</button>
+          <button class="pill-btn" onclick="showPage('homePage')">⌂ Home</button>
+          <span class="header-count" id="navSongNo">1 / 9</span>
         </div>
         <div class="garland-strip" aria-hidden="true">
           <span class="bulb" style="background:#ff4d6d;color:#ff4d6d;"></span>
@@ -783,22 +857,44 @@
       </div>
 
       <div class="lyrics-body">
-        <div class="lyrics-header">
-          <span class="song-badge" id="songBadge">SONG 1 / 9</span>
+        <div class="lang-switcher">
+          <button id="btn-ml" class="lang-tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
+          <button id="btn-en" class="lang-tab-btn" onclick="switchTab('en')">Manglish</button>
         </div>
 
-        <div class="tabs-container">
-          <button id="btn-ml" class="tab-btn active" onclick="switchTab('ml')">മലയാളം</button>
-          <button id="btn-en" class="tab-btn" onclick="switchTab('en')">Manglish</button>
-        </div>
+        <div class="lyrics-outer-wrap">
+          <div class="top-center-star" aria-hidden="true">★</div>
 
-        <div class="lyrics-frame" id="lyricsFrame">
-          <div class="frame-top-star">★</div>
-          <h2 id="songTitleDisplay" class="song-title-display"></h2>
-          <div id="songSubtitleDisplay" class="song-subtitle-display"></div>
+          <div class="candy-cane-border">
+            <!-- Top-left & Top-right Holly Accent -->
+            <svg class="holly-corner left" width="46" height="46" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 24 C8 14, 20 8, 28 16 C34 10, 44 16, 36 26 C44 30, 38 40, 26 34 C18 40, 10 34, 12 24 Z" fill="#1e6f38" stroke="#124722" stroke-width="1.5"/>
+              <circle cx="28" cy="26" r="4.5" fill="#c91818"/>
+              <circle cx="34" cy="29" r="4.5" fill="#e01e37"/>
+              <circle cx="24" cy="31" r="4.5" fill="#a41313"/>
+            </svg>
 
-          <div id="tab-ml" class="lyrics-content" style="font-family: 'Noto Serif Malayalam', serif;"></div>
-          <div id="tab-en" class="lyrics-content" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
+            <svg class="holly-corner right" width="46" height="46" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 24 C8 14, 20 8, 28 16 C34 10, 44 16, 36 26 C44 30, 38 40, 26 34 C18 40, 10 34, 12 24 Z" fill="#1e6f38" stroke="#124722" stroke-width="1.5"/>
+              <circle cx="28" cy="26" r="4.5" fill="#c91818"/>
+              <circle cx="34" cy="29" r="4.5" fill="#e01e37"/>
+              <circle cx="24" cy="31" r="4.5" fill="#a41313"/>
+            </svg>
+
+            <div class="lyrics-paper" id="lyricsPaper">
+              <div class="song-pill-wrap">
+                <span class="song-num-pill" id="songBadge">SONG 1</span>
+              </div>
+
+              <h2 id="songTitleDisplay" class="song-title-display"></h2>
+              <div id="songSubtitleDisplay" class="song-subtitle-display"></div>
+
+              <div class="ornate-flourish" aria-hidden="true">❖</div>
+
+              <div id="tab-ml" class="lyrics-content" style="font-family: 'Noto Serif Malayalam', serif;"></div>
+              <div id="tab-en" class="lyrics-content" style="display:none; font-family: 'Montserrat', sans-serif;"></div>
+            </div>
+          </div>
         </div>
 
         <div class="navigation-buttons">
@@ -846,63 +942,63 @@
 
     const songsData = {
       song1: {
-        number: "SONG 1 / 9",
+        index: 1,
         title: "ഇന്നിതാ വിൺ സുതൻ",
         subtitle: "Innithaa Vin Suthan Jaathanaayi",
         ml: `ഇന്നിതാ വിൺ സുതൻ ജാതനായി കന്യാമേരി തൻ കണ്മണിയായി\n\nഇന്നിതാ വിൺ സുതൻ ജാതനായി കന്യാമേരി തൻ കണ്മണിയായി (2)\n\nചെമ്പക പൂമര കൊമ്പുകളിൽ അമ്പിളി കല നൽ ഊഞ്ഞാലുകെട്ടി (2)\n\nഇമ്പമാം ഗാനങ്ങൾ മൂളി മൂളി, മന്ദ മാരുതന്നൂഞ്ഞാലിലാടി(2)\n\n(ഇന്നിതാ വിൺ)\n\nഉന്നത വീഥിയിൽ അതി മഹത്വം,,മണ്ണിതിൽ മാനവർക്കതി സന്തോഷം (2)\n\nപാതിരാ പക്ഷികൾ പാടീടുമ്പോൾ, പരിപാവന രൂപനുറങ്ങി (2)\n\n(ഇന്നിതാ വിൺ)`.trim(),
         en: `Innithaa Vin Suthan Jaathanaayi\n\ninnithaa vin suthan jaathanaayi\nkanyaameri than kanmaniyaayi ×2\n\nchempaka poomara kombukalil\nambili kala nal oonjaaluketti ×2\n\nimbamaaya gaanangal mooli mooli\nmanda maaruthanoonjaalilaadi ×2\n\ninnithaa vin suthan jaathanaayi\nkanyaameri than kanmaniyaayi ×2\n\nunnatha veethiyil athi mahathwam\nmannithil maanavarkkathi santhosham ×2\n\npaathiraa pakshikal paadidumbol\nparipaavana roopanurangi ×2`.trim()
       },
       song2: {
-        number: "SONG 2 / 9",
+        index: 2,
         title: "കണ്ണും കണ്ണും കാത്തിരുന്നു",
         subtitle: "Kannum Kannum Kaathirunnu",
         ml: `കണ്ണും കണ്ണും കാത്തിരുന്നു\n\nകണ്ണും കണ്ണും കാത്തിരുന്നു\n\nമന്നിലൊരു പൈതലിനായി\n\nകാതോടു കാതോരം കേട്ടിരുന്നു\n\nദൈവപുത്രൻ പിറക്കുമെന്ന്\n\nആകാശവീഥിയിൽ മാലാഖാമാരവർ\n\nസ്നേഹത്തിൻ നിറകുടമായ്\n\nതരാട്ടുപാടി ഉറക്കീടുവനായ്\n\nമനതാരിൽ നിനച്ചിരുന്നു (2)\n\nഇത്രനല്ല സ്നേഹത്തെ തന്ന നല്ല നാഥനെ\n\nമെല്ലെ രാവിൽ പാടിസ്‌തുതിക്കാം (2)\n\n(കണ്ണും കണ്ണും കാത്തിരുന്നു)`.trim(),
         en: `Kannum Kannum Kaathirunnu\n\nkannum kannum kaathirunnu\nmanniloru paithalinaay\nkaathodu kaathoram kettirunnoo\ndaivaputhran pirakkumennu ×2\n(kannum kannum)\n\naakashaveedhiyil maalakhamaaravar\nsnehathin nirakudamaay\nthaaraattu paadi urakkiduvaanaayi\nmanathaaril ninachirunnu ×2\n\nithra nalla snehathe thanna nalla naathane\nmelle raavil paadi sthuthikkaam\n(kannum kannum)\n\njeevante paathayil kaarunyakanavaayi\nkarunaardramalinja dinam\naalolam meetti laalicheeduvanaayi\nkripayil niranjirunnoo ×2\n\nithra nalla snehathe thanna nalla naathane\nmelle raavil paadi sthuthikkaam\n(kannum kannum)`.trim()
       },
       song3: {
-        number: "SONG 3 / 9",
+        index: 3,
         title: "ചന്ദ്രനും താരങ്ങളും",
         subtitle: "Chandranum Tharangalum",
         ml: `ചന്ദ്രനും താരങ്ങളും, തെളിയുന്ന ശീതള രാവിൽ\n\nചന്ദ്രനും താരങ്ങളും, തെളിയുന്ന ശീതള രാവിൽ,\n\nലോകത്തിൻ പാലകനായി ഉയിരേകും നാഥൻ പിറന്നേ.(2)\n\nവരുവിൻ വരുവിൻ മോദമോടെ\n\nപുൽകൂട്ടിൽ ചെന്നൊന്നു കണ്ടീടാം, (2)\n\nകൈകുളനക്കി മെല്ലെ കണ്ണു തുറന്നു\n\nകുഞ്ഞീ ലോകത്തിൻ മൂത്തായി തീർന്നീടുന്നു,\n\nമറിയത്തിൻ മകനായ് മാലോകർക്കെല്ലാമീ സ്നേഹത്തിൻ വചനങ്ങൾ\n\nനൽകീടുവാൻ\n\nഭൂലോകവും, ഈ മാലോകരും കൂട്ടായി നിന്നെ സ്‌തുതിച്ചിടുന്നു്`.trim(),
         en: `Chandranum Tharangalum\n\nChandranum tharangalum, theliyunna sheethala raavil\n\nChandranum tharangalum, theliyunna sheethala raavil,\n\nLokathin paalakanayi uyirekum naathan piranne. (2)\n\nVaruvin varuvin modamode\n\nPulkoottil chennonnu kandeedaam, (2)\n\nKaikal anakki melle kannu thurannu\n\nKunjee lokathin muthaayi theerneedunnu,\n\nMariyathin makanayi maalokarkkellaamee snehathin vachanangal\n\nNalkeeduvan\n\nBhoolokavum, ee maalokarum koottayi ninne sthuthichidunnu`.trim()
       },
       song4: {
-        number: "SONG 4 / 9",
+        index: 4,
         title: "പാലൊളി തൂകിയ പാതിരാനേരത്തു",
         subtitle: "Paaloli Thookiya Paathiraanerathu",
         ml: `പാലൊളി തൂകിയ പാതിരാനേരത്തു\n\nപാലൊളി തൂകിയ പാതിരാനേരത്തു\n\nപാരിടെ പിറന്നോനെ\n\nപാപങ്ങൾ പോക്കണേ ശാപങ്ങൾ തീർക്കണേ\n\nധരണിയിലധിപതിയെ (2)\n\nസുരഗണം പാടട്ടെ നരഗണം കൂടട്ടെ\n\nപരസുതനെശുവേ വാഴ്ത്തിടട്ടെ (2)\n\nദേവകുമാരാ രാജകുമാരാ ദാവീദിൻ വംശജനെ (2)\n\nകളങ്കങ്ങൾ കഴുകിടണേ (2)...(പാലൊളി...\n\nമയിലുകൾ ആടട്ടെ കുയിലുകൾ പാടട്ടെ\n\nവയലുകൾ തരിവള കിലുക്കീടട്ടെ\n\nദേവകുമാരാ രാജകുമാരാ ദാവീദിൻ വംശജനെ (2)\n\nകളങ്കങ്ങൾ കഴുകിടണേ (2)...(പാലൊളി...`.trim(),
         en: `Paaloli Thookiya Paathiraanerathu\n\nPaaloli thookiya paathiraanerathu\n\nPaaloli thookiya paathiraanerathu\n\nPaaride pirannone\n\nPaapangal pokkane shaapangal theerkkane\n\nDharaniyiladhipathiye (2)\n\nSuraganam paadatte naraganam koodatte\n\nParasuthaneshuve vaazhthidatte (2)\n\nDevakumaaraa raajakumaaraa Daaveedin vamshajane (2)\n\nKalankangal kazhukidane (2)... (Paaloli...\n\nMayilukal aadatte kuyilukal paadatte\n\nVayalukal tharivala kilukkeedatte\n\nDevakumaaraa raajakumaaraa Daaveedin vamshajane (2)\n\nKalankangal kazhukidane (2)... (Paaloli...`.trim()
       },
       song5: {
-        number: "SONG 5 / 9",
+        index: 5,
         title: "രാജാധി രാജൻ",
         subtitle: "Raajaadhi Raajan",
         ml: `രാജാധി രാജൻ\n\nരാജാധി രാജൻ\n\nമന്നിൽ ദേവാധി ദേവൻ\n\nഇന്ന് പുൽക്കൂട്ടിൽ\n\nവന്ന് ജാതനായല്ലോ (2)\n\nജാതനായി നമ്മൾക്കായി യേശു\n\nമാറിയത്തിൻ മകനായി\n\nപാപം പോക്കിടാൻ\n\nപാരിടത്തിൽ വന്നവൻ\n\nപാപികൾക്കായ് ജാതനായി (2)\n\nജാതനായി നമ്മൾക്കായി യേശു\n\nമാറിയത്തിൻ മകനായി`.trim(),
         en: `Raajaadhi Raajan\n\nRaajaadhi raajan\n\nRaajaadhi raajan\n\nMannil devaadhi devan\n\nInnu pulkkoottil\n\nVannu jaathanaayallo (2)\n\nJaathanaayi nammalkkaayi Yeshu\n\nMariyathin makanaayi\n\nPaapam pokkidaan\n\nPaaridatthil vannavan\n\nPaapikalkaay jaathanaayi (2)\n\nJaathanaayi nammalkkaayi Yeshu\n\nMariyathin makanaayi`.trim()
       },
       song6: {
-        number: "SONG 6 / 9",
+        index: 6,
         title: "മഞ്ഞു പെയ്ത രാവിൽ",
         subtitle: "Manju Peytha Raavil",
         ml: `മഞ്ഞു പെയ്ത രാവിൽ\n\nമഞ്ഞു പെയ്‌ത രാവിൽ\n\nബേത്ലഹേം നാട്ടിൽ\n\nഉണ്ണിയേശു രാജൻ\n\nജാതനായല്ലോ (2)\n\nദൈവപുത്രനായി ലോക രക്ഷയ്ക്കായി\n\nപാപികൾക്കു വേണ്ടി ജാതനായല്ലോ (2)\n\nതാരം വാനിൽ കണ്ടു താരത്തെ ഗമിച്ചു\n\nഉണ്ണിയെ വണങ്ങാൻ രാജാക്കളെത്തി (2)\n\nആട്ടിടയർ വന്നു ഉണ്ണിയെ നമിച്ചു\n\nപൊന്ന് മോര് കുന്തിരിക്കം\n\nകാഴ്ച്‌ച വെച്ചു (2) (മഞ്ഞു പെയ്‌ത..`.trim(),
         en: `Manju Peytha Raavil\n\nManju peytha raavil\n\nManju peytha raavil\n\nBethlehem naattil\n\nUnniyeshu raajan\n\nJaathanaayallo (2)\n\nDaivaputhraanaayi loka rakshaykkaayi\n\nPaapikalkku vendi jaathanaayallo (2)\n\nThaaram vaanil kandu thaaratthe gamichu\n\nUnniye vanangaan raajaakkaletthi (2)\n\nAattidayar vannu unniye namichu\n\nPonnu moru kunthirikkam\n\nKaazhcha vechu (2) (Manju peytha..`.trim()
       },
       song7: {
-        number: "SONG 7 / 9",
+        index: 7,
         title: "അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം",
         subtitle: "Athyunnathangalil Daivathinu Mahathwam",
         ml: `അത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം\n\nഅത്യുന്നതങ്ങളിൽ ദൈവത്തിന് മഹത്വം\n\nമന്നിൽ പ്രസാദം ലഭിച്ചവർക്ക്\n\nഭൂമിയിൽ സമാധാനം (2)\n\nകേട്ടുവോ നിങ്ങളാ കാഹളം\n\nകാത് കുളിപ്പിക്കും ആലാപനം\n\nകാലം കാത്തൊരു ദൈവീക സൂനുവിൻ\n\nപാരിലെ വാസ വിളംബരം (അത്യുന്നത..\n\nദൈവീക ജീവൻ്റെ\n\nതിരുഹിത പാരിൻ്റെ\n\nദൈന്യത മീട്ടുന്നു പുൽത്തൊഴുത്തിൽ\n\nകാലം കാത്തൊരു ദൈവീക സൂനുവിൻ\n\nപാരിലെ വാസ വിളംബരം (അത്യുന്നത..`.trim(),
         en: `Athyunnathangalil Daivathinu Mahathwam\n\nAthyunnathangalil daivathinu mahathwam\n\nAthyunnathangalil daivathinu mahathwam\n\nMannil prasaadam labhichavarkku\n\nBhoomiyil samaadhaanam (2)\n\nKettuvo ningalaa kaahalam\n\nKaathu kulirppikkum aalaapanam\n\nKaalam kaatthoru daiveeka soonuvin\n\nPaarile vaasa vilambaram (Athyunnatha..\n\nDaiveeka jeevante\n\nThiruhitha paarinte\n\nDainyatha meettunnu pultthozhuthil\n\nKaalam kaatthoru daiveeka soonuvin\n\nPaarile vaasa vilambaram (Athyunnatha..`.trim()
       },
       song8: {
-        number: "SONG 8 / 9",
+        index: 8,
         title: "താരഗണം സ്തുതി പാടും രാവിൽ",
         subtitle: "Thaaraganam Sthuthi Paadum Raavil",
         ml: `താരഗണം സ്തുതി പാടും രാവിൽ\n\nദൂത ഗണം സ്തുതി പാടും രാവിൽ\n\nഭൂജാതനായിന്ന് .. ഭൂജാതനായിന്ന് ..(2)\n\nമഞ്ഞു പെയ്ത രാവിൽ ഇന്ന് മാലാഖമാർ\n\nമാനവർക്കായി പാടീടുന്നു ആമോദമായി (8)\n\nആട്ടിടയർ കൂട്ടം കൂട്ടമായി\n\nഹല്ലെലുയ്യ പാടുന്നു..(2)\n\nപാപം പോക്കിടാൻ പാരിടത്തിൽ വന്നവൻ\n\nപാപികൾക്കായി ജാതനായി ..(2)\n\nജാതനായി നമ്മൾക്കായി യേശു മറിയത്തിൻ മകനായി ..(2)`.trim(),
         en: `Thaaraganam Sthuthi Paadum Raavil\n\nThaaraganam sthuthi paadum raavil\n\nDootha ganam sthuthi paadum raavil\n\nBhoojaathanaayinnu .. bhoojaathanaayinnu ..(2)\n\nManju peytha raavil innu maalaakhamaar\n\nMaanavarkkaayi paadeedunnu aamodamaayi (8)\n\nAattidayar koottam koottamaayi\n\nHalleluyya paadunnu..(2)\n\nPaapam pokkidaan paaridatthil vannavan\n\nPaapikalkaayi jaathanaayi ..(2)\n\nJaathanaayi nammalkkaayi Yeshu Mariyathin makanaayi ..(2)`.trim()
       },
       song9: {
-        number: "SONG 9 / 9",
+        index: 9,
         title: "പാടാം പാടാം പാടീടാം",
         subtitle: "Paadaam Paadaam Paadeedaam",
         ml: `പാടാം പാടാം പാടീടാം\n\nയഹോവയ്ക്കാർത്ത് പാടാം (2)\n\nസന്തോഷത്തോടെ ഒന്നായി പാടീടാം\n\nസംഗീതത്തോടെ ഒന്നായി പാടീടാം (2)\n\nഅവൻ നല്ലവനല്ലോ ദയ എന്നുമുള്ളത്\n\nഅവൻ വല്ലഭവനല്ലോ സ്‌തുതി എന്നുമുള്ളത് (2)\n\nയഹോവയ്ക്കാർത്ത് പാടാം (2)\n\nഇനി മുതൽ എന്നും എന്നന്നേക്കും\n\nപാരിന് ശാന്തി മാത്രം (2)\n\nതാരം വാനിൽ കണ്ടു\n\nകാഴ്ച്ചകൾ കാഴ്ച്‌ച വെച്ചു (2)\n\nപാടാം പാടാം പാടീടാം\n\nയഹോവയ്ക്കാർത്ത് പാടാം`.trim(),
@@ -924,9 +1020,10 @@
     function renderSong() {
       const songKey = songsKeys[currentSongIndex];
       const song = songsData[songKey];
+      const total = songsKeys.length;
 
-      document.getElementById('navSongNo').innerText = song.number;
-      document.getElementById('songBadge').innerText = song.number;
+      document.getElementById('navSongNo').innerText = `${song.index} / ${total}`;
+      document.getElementById('songBadge').innerText = `SONG ${song.index}`;
       document.getElementById('songTitleDisplay').innerText = song.title;
       document.getElementById('songSubtitleDisplay').innerText = song.subtitle;
 
@@ -934,11 +1031,11 @@
       document.getElementById('tab-en').innerHTML = processLyrics(song.en);
 
       document.getElementById('prevBtn').disabled = (currentSongIndex === 0);
-      document.getElementById('nextBtn').disabled = (currentSongIndex === songsKeys.length - 1);
+      document.getElementById('nextBtn').disabled = (currentSongIndex === total - 1);
 
       switchTab('ml');
       showPage('lyricsPage');
-      document.getElementById('lyricsFrame').scrollTop = 0;
+      document.getElementById('lyricsPaper').scrollTop = 0;
     }
 
     function prevSong() {
@@ -960,7 +1057,7 @@
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.getElementById('tab-ml').style.display = (lang === 'ml') ? 'block' : 'none';
       document.getElementById('tab-en').style.display = (lang === 'en') ? 'block' : 'none';
-      document.getElementById('lyricsFrame').scrollTop = 0;
+      document.getElementById('lyricsPaper').scrollTop = 0;
     }
   </script>
 </body>
