@@ -39,16 +39,18 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;borde
 
 /* ---------- HOME ---------- */
 #home{
-  display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;
-  padding:calc(12px + var(--safe-t)) 14px calc(18px + var(--safe-b));
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+  padding:calc(16px + var(--safe-t)) 16px calc(22px + var(--safe-b));
 }
 .poster-wrap{
-  position:relative;width:100%;max-width:440px;flex:1 1 auto;min-height:0;
+  position:relative;width:100%;max-width:440px;aspect-ratio:2072 / 1920;margin:0 auto;
   display:flex;align-items:center;justify-content:center;border-radius:18px;overflow:hidden;
   box-shadow:0 0 0 2px #e9c46f,0 0 0 6px #7a0f19,0 0 0 8px #e9c46f,0 16px 40px #000a;
   background:#07142b;
 }
-.poster-wrap img{width:100%;height:100%;max-height:66dvh;object-fit:contain;display:block}
+.poster-wrap img{
+  width:100%;height:100%;object-fit:cover;display:block;
+}
 .home-actions{display:flex;flex-direction:column;align-items:center;gap:8px;flex-shrink:0}
 .start{
   position:relative;display:inline-flex;align-items:center;gap:10px;padding:13px 40px;border-radius:40px;
@@ -113,7 +115,6 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;borde
 .b-2{background:radial-gradient(circle at 32% 30%,#fff0b8,#c98f2e 75%);color:#3a2318}
 .b-3{background:radial-gradient(circle at 32% 30%,#9cc8ff,#2556ad 75%)}
 .names{flex:1;min-width:0}
-/* Index: Malayalam highlighted on top, Manglish small below */
 .names .m-big{display:block;font-family:var(--mal);font-size:19px;font-weight:700;line-height:1.45;color:#5c0d15}
 .names .t-small{display:block;font-family:var(--text);font-size:13px;font-weight:500;line-height:1.3;color:var(--muted);margin-top:2px}
 .chev{flex:none;font-size:22px;color:#b8862f;font-weight:700}
@@ -165,7 +166,7 @@ button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;borde
 <!-- HOME -->
 <section id="home" class="page">
   <div class="poster-wrap">
-    <img src="Kayamkulamcarol.png" alt="Kadeesha Jacobite Syrian Orthodox Church, Kayamkulam – Christmas Carol 2026">
+    <img src="kayamkulamchurch.png" alt="Kadeesha Jacobite Syrian Orthodox Church, Kayamkulam – Christmas Carol 2026">
   </div>
   <div class="home-actions">
     <button class="start" id="start" aria-label="Start – open the list of songs">Start ›</button>
